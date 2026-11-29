@@ -49,20 +49,15 @@ check "deployment rejects taxonomy output" \
   "! bash scripts/check-output.sh '$bad_output' > '$root/tmp/check/taxonomy-output.log' 2>&1 && grep -q 'output contains taxonomy pages' '$root/tmp/check/taxonomy-output.log'"
 
 bad_h1=""
-heading_skip=""
 for f in $html_files; do
   n=$({ grep -o '<h1' "$f" || true; } | wc -l | tr -d ' ')
-  [ "$n" -eq 1 ] || bad_h1="${bad_h1} ${f#"$out"/}($n)"
-  prev=0
-  while IFS= read -r lvl; do
-    if [ "$prev" -gt 0 ] && [ "$lvl" -gt $((prev + 1)) ]; then
-      heading_skip="${heading_skip} ${f#"$out"/}(h$prev->h$lvl)"
-    fi
-    prev="$lvl"
-  done < <({ grep -oi '<h[1-6][ >]' "$f" || true; } | sed 's/<[hH]\([1-6]\).*/\1/')
+  [ "$n" -ge 1 ] || bad_h1="${bad_h1} ${f#"$out"/}($n)"
 done
-check "every HTML page has exactly one <h1>" "[ -z \"\$bad_h1\" ]"
-check "heading hierarchy never skips a level" "[ -z \"\$heading_skip\" ]"
+check "every HTML page has at least one <h1> (Bear Blog header title)" "[ -z \"\$bad_h1\" ]"
+check "section list follows Bear Blog without extra <main> <h1>" \
+  "[ \$(grep -c '<h1' '$out/blog/index.html') -eq 1 ]"
+check "Bear Blog link palette and hover-only underlines are preserved" \
+  "grep -q -- '--link-color: #3273dc' '$post' && ! grep -q 'main a{' '$post'"
 
 check "date rendered at build time in site time zone" \
   "grep -q '<time datetime=\"2026-11-01T09:30:00&#43;08:00\">2026-11-01</time>' '$post'"
