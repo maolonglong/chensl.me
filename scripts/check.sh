@@ -87,8 +87,8 @@ check "sitemap omits zero priority" \
   "! grep -q '<priority>0</priority>' '$out/sitemap.xml'"
 check "post list preserves list semantics for Safari" \
   "grep -q '<ul class=\"blog-posts\" role=\"list\">' '$out/blog/index.html'"
-check "responsive WebP images prioritize LCP and lazy-load later images" \
-  "grep -q 'type=\"image/webp\"' '$post' && grep -q '720w' '$post' && grep -q '1200w' '$post' && grep -q 'fetchpriority=\"high\"' '$post' && grep -q 'loading=\"eager\"' '$post' && grep -q 'loading=\"lazy\"' '$post'"
+check "responsive WebP images include 1x/2x breakpoints, prioritize LCP, and lazy-load later images" \
+  "grep -q 'type=\"image/webp\"' '$post' && grep -q '720w' '$post' && grep -q '1200w' '$post' && grep -q '1440w' '$post' && grep -q '2000w' '$post' && grep -q 'fetchpriority=\"high\"' '$post' && grep -q 'loading=\"eager\"' '$post' && grep -q 'loading=\"lazy\"' '$post'"
 check "tables use scroll wrapper, column scope, alignment classes, and no inline style" \
   "grep -q '<div class=\"table-wrapper\">' '$post' && grep -q '<th scope=\"col\" class=\"align-left\">' '$post' && grep -q '<td class=\"align-right\">' '$post' && ! grep -Eq '<(table|thead|tbody|tr|th|td)[^>]*style=' '$post'"
 check "GitHub-style blockquote alerts render semantic title instead of raw marker" \

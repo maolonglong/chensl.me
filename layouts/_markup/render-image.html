@@ -5,23 +5,40 @@
 {{- $imgSrcset := "" -}}
 {{- $pictureSrcset := "" -}}
 {{- with $r.target -}}
+  {{- $img := . -}}
   {{- $src = print .RelPermalink $r.suffix -}}
   {{- if reflect.IsImageResourceProcessable . -}}
     {{- $width = .Width -}}
     {{- $height = .Height -}}
     {{- if eq .MediaType.SubType "webp" -}}
-      {{- if gt .Width 720 -}}
-        {{- $small := .Resize "720x webp" -}}
-        {{- $imgSrcset = printf "%s 720w, %s %dw" $small.RelPermalink $src .Width -}}
+      {{- $origSize := len $img.Content -}}
+      {{- $entries := slice -}}
+      {{- range slice 720 1440 -}}
+        {{- if gt $img.Width . -}}
+          {{- $resized := $img.Resize (printf "%dx webp" .) -}}
+          {{- if lt (len $resized.Content) $origSize -}}
+            {{- $entries = $entries | append (printf "%s %dw" $resized.RelPermalink .) -}}
+          {{- end -}}
+        {{- end -}}
+      {{- end -}}
+      {{- if $entries -}}
+        {{- $entries = $entries | append (printf "%s %dw" $src .Width) -}}
+        {{- $imgSrcset = delimit $entries ", " -}}
       {{- end -}}
     {{- else if ne .MediaType.SubType "gif" -}}
       {{- $full := .Resize (printf "%dx webp" .Width) -}}
-      {{- if gt .Width 720 -}}
-        {{- $small := .Resize "720x webp" -}}
-        {{- $pictureSrcset = printf "%s 720w, %s %dw" $small.RelPermalink $full.RelPermalink .Width -}}
-      {{- else -}}
-        {{- $pictureSrcset = printf "%s %dw" $full.RelPermalink .Width -}}
+      {{- $fullSize := len $full.Content -}}
+      {{- $entries := slice -}}
+      {{- range slice 720 1440 -}}
+        {{- if gt $img.Width . -}}
+          {{- $resized := $img.Resize (printf "%dx webp" .) -}}
+          {{- if lt (len $resized.Content) $fullSize -}}
+            {{- $entries = $entries | append (printf "%s %dw" $resized.RelPermalink .) -}}
+          {{- end -}}
+        {{- end -}}
       {{- end -}}
+      {{- $entries = $entries | append (printf "%s %dw" $full.RelPermalink .Width) -}}
+      {{- $pictureSrcset = delimit $entries ", " -}}
     {{- end -}}
   {{- else if eq .MediaType.SubType "svg" -}}
     {{- with index (findRESubmatch `viewBox=["'][\d.-]+\s+[\d.-]+\s+([\d.]+)\s+([\d.]+)["']` .Content 1) 0 -}}
