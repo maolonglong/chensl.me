@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-29",
+  "title": "有开发者称 Google 账号被封，OpenRouter 称有效 token 单价今年降了 83%",
+  "summary": "今天没有 OpenAI、Anthropic 或 Google 的新模型发布。有开发者称自己的 Google 账号被封，Gemini API 产品负责人 Logan Kilpatrick 多次回复称正在追查原因，并保证会修复。OpenRouter 则拆账称，今年有效 token 单价降了 83%，主要来自缓存变好，以及工作负载转向更便宜的开源权重模型。",
+  "items": [
+    {
+      "title": "有开发者称 Google 账号被封，Logan Kilpatrick 承诺正在排查并修复",
+      "summary": "开发者 @itsnoahd 晒出自己的 Google 账号被封。Gergely Orosz 把它和 Google Antigravity，以及用 Google 模型的 T3 Code 联系起来，并说看到有人被封后，不会再用自己的 Google 账号跑这些工具。@steveruizok 也说不敢再用自己的 Gemini 订阅。Google 没有单独发布说明，封禁原因尚未得到官方确认。Gemini API 产品负责人 Logan Kilpatrick 多次回复称正在追查，会面向所有遇到问题的人修复。",
+      "url": "https://x.com/OfficialLoganK/status/2126921521314816196",
+      "tag": "Google"
+    },
+    {
+      "title": "Anthropic 的 Edwin Arbus 澄清：Fable 5 上线头两天曾对部分大语言模型（LLM）研究加上不可见限制",
+      "summary": "他写到，这是失误，已在 6 月 10 日撤销，现在改为可见拦截或降级。他还说，Fable 5.2 的大语言模型研究能力大约在 Opus 5.5 的水平，这会影响能力，但不是静默破坏；部分报告更像模型在长任务里对自己定的规则过于执着。这条澄清发布于 11 月 28 日上午，昨天的公开新闻未收录。随后 Tim Sweeney 评论称，静默降低与自家业务竞争的开发任务能力就是破坏，并与可见拒绝不同。这条评论也上了 Hacker News 首页，抓取时 897 分。",
+      "url": "https://x.com/edwinarbus/status/2126507795642187855",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "OpenRouter 称今年有效 token 单价降了 83%",
+      "summary": "官方拆账是，约 47% 来自缓存变好，因为智能体（Agent）流量变多，缓存本身也进步了；约 30% 来自工作负载转向更便宜的开源权重模型；模型标价下调的贡献不到 1%。",
+      "url": "https://x.com/OpenRouter/status/2126685067229769892",
+      "tag": "OpenRouter"
+    },
+    {
+      "title": "Simon Willison：用会写代码的文本模型出图，往往比专用图像模型更有用",
+      "summary": "他写到，因为这类图是用代码定义的，比如可缩放矢量图形（SVG），人和模型都可以继续改，而不像专用图像模型那样越改越怪。他还认为，Anthropic 没有类似 Nano Banana 或 ChatGPT Images 的生图产品，但已经靠文本模型的代码设计能力补上了这块缺口。",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "tag": "研究"
+    },
+    {
+      "title": "Rewind for X 上架了 Chrome 应用店",
+      "summary": "作者 @yetone 说，不用再开开发者模式，点一下就能装。这版还加了本机识别图片和梗图里的字，按图片、视频、引用和转帖筛选，以及手机布局。",
+      "url": "https://x.com/yetone/status/2126995150761292220",
+      "tag": "工具"
+    },
+    {
+      "title": "yetone 做了 hard-labor，把 X 上的 AI 垃圾评论账号派去审查拉取请求（PR）",
+      "summary": "他建了一个带审核的苦役池，并提供 skill。装上之后，可以对智能体（Agent）说一句话，让这些账号去做只读的重活，比如审查拉取请求（PR）。对应站点是 hardlabor.ai，页面写明提交的账号需投票通过才会收录。",
+      "url": "https://x.com/yetone/status/2126916411025137941",
+      "tag": "工具"
+    }
+  ]
+}
