@@ -1,0 +1,73 @@
+{
+  "date": "2026-11-17",
+  "title": "OpenAI 扩大科研人员免费名额，Claude Code 支持 iPhone Duo",
+  "summary": "OpenAI 扩大科研人员免费用 ChatGPT 的名额，项目目标是让最多 20 万名科研人员用上前沿模型，下一轮申请 11 月 23 日开放，先到先得发放 5 万份资助。Claude Code 桌面端开始支持 iPhone Duo 模拟器公测，团队也写了他们怎么做验证。",
+  "items": [
+    {
+      "title": "OpenAI 扩大科研人员免费用 ChatGPT 的名额",
+      "summary": "项目目标是让最多 20 万名科研人员用上前沿模型。下一轮申请 11 月 23 日开放，先到先得发放 5 万份资助，每份覆盖本人和最多两名合作者的 ChatGPT Plus，默认不用这些数据训练模型。同一天还发了对试点中 1819 名科研人员的研究，受访人估计同样质量的工作如果不用 AI，大约要花 1.9 倍时间。",
+      "url": "https://openai.com/index/expanding-chatgpt-for-academic-researchers",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "Claude Code 团队写了他们怎么做验证",
+      "summary": "团队约 90% 的代码由 Claude 编写并审查。有了验证环，就可以并行跑几十上百个智能体（Agent）。内部测试里，在结构化文件生成任务上，另外用评分器按量表检查 Claude 的结果，任务成功率最多提高 10 分。文章建议优先做端到端测试、属性测试和差分测试。",
+      "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Claude Code 桌面端支持 iPhone Duo 模拟器（公测）",
+      "summary": "可以在对话旁边跑应用，Claude 能折叠、展开设备来测布局，目前支持 macOS，需要 Xcode 27.1 或更高。官方插件市场也上了 Xcode 插件，可以编译、运行、测试，并看 SwiftUI 预览。",
+      "url": "https://x.com/ClaudeDevs/status/2122439098740674839",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Windows 11 会记录你用了哪些编程智能体（Agent）",
+      "summary": "Xusheng Li 逆向发现，系统组件 MissionControlAggregator 会检查是否运行过 claude、codex、cursor、copilot、antigravity 等，并生成用量位图。作者测试的环境里，「可选诊断数据」默认开启，开启后会上传给微软。上报内容不含提示词和源码。",
+      "url": "https://xusheng.dev/posts/windows-coding-agent-telemetry/",
+      "tag": "安全"
+    },
+    {
+      "title": "OpenAI 请外部团队做第一阶段嵌入式评估",
+      "summary": "OpenAI 请 Apollo Research、METR、Transluce 和 Goodfire 做第一阶段嵌入式评估，让外部团队深入查看内部模型和安全措施。",
+      "url": "https://openai.com/index/our-first-phase-of-embedded-assessments",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "ChatGPT for Healthcare 更新 computer-use 智能体，并新增 20 多个医疗插件",
+      "summary": "ChatGPT for Healthcare 更新了 computer-use 智能体（Agent），并新增 20 多个医疗插件。",
+      "url": "https://openai.com/index/more-ways-to-move-care-forward-with-chatgpt-for-healthcare",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "OpenAI 介绍与北约等机构用 Daybreak 做授权网络安全工作的进展",
+      "summary": "OpenAI 介绍了与北约通信信息局（NCIA）等机构用 Daybreak 做授权网络安全工作的进展，NCIA 称用量最高约每月 3000 亿 token。",
+      "url": "https://openai.com/index/strengthening-nato-allied-cyber-defences-ai",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "Antigravity 项目将向 1 万名科学家免费提供 Gemini 4 Carbon",
+      "summary": "Google DeepMind 说，面向 1 万名科学家的 Antigravity 项目将免费提供 Gemini 4 Carbon。",
+      "url": "https://x.com/GoogleDeepMind/status/2122366997501780327",
+      "tag": "Google"
+    },
+    {
+      "title": "Isomorphic Labs 宣布完成 50 亿美元 C 轮融资",
+      "summary": "Demis Hassabis 的 Isomorphic Labs 宣布完成 50 亿美元 C 轮，Greenoaks 和 Sequoia 领投，Alphabet 继续大额跟投。",
+      "url": "https://www.isomorphiclabs.com/articles/isomorphic-labs-announces-series-c-investment-round",
+      "tag": "Isomorphic Labs"
+    },
+    {
+      "title": "Perplexity 称年化经常性收入刚跨过 10 亿美元",
+      "summary": "Perplexity 首席执行官（CEO）Aravind Srinivas 在 Semafor 活动上说，公司年化经常性收入刚跨过 10 亿美元。",
+      "url": "https://www.semafor.com/article/11/16/2026/america-needs-to-have-more-jensens-perplexity-ceo-lauds-huang-as-industry-titan",
+      "tag": "Perplexity"
+    },
+    {
+      "title": "Artificial Analysis 的 PersonalityBench 显示，Claude Fable 5.2 比 5.1 更直接",
+      "summary": "第三方评测机构 Artificial Analysis 的 PersonalityBench 显示，Claude Fable 5.2 比 5.1 更直接、回复短约 43%，英文破折号（em dash）使用量下降 99%，Slop 分数从 24 降到 7。",
+      "url": "https://x.com/ArtificialAnlys/status/2122475355902546307",
+      "tag": "Anthropic"
+    }
+  ]
+}
