@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-30",
+  "title": "Google 官方称账号锁定是安全误报，通义发布实时语音模型 Qwen-Audio-3.1-Live",
+  "summary": "今天没有 OpenAI、Anthropic 或 Google 的新模型发布。Google 官方回应了昨天的账号被封事件，称开发者 @itsnoahd 的账号被临时锁定，是防盗号和防滥用系统的误报，与 Antigravity 或 Gemini 的使用无关，账号已经恢复。12 月 1 日起会扩大短信验证，让更多人可以自己解开。通义则发布了全双工实时语音模型 Qwen-Audio-3.1-Live。",
+  "items": [
+    {
+      "title": "Google 官方称账号被临时锁定是安全系统误报，与 Antigravity 无关",
+      "summary": "@NewsFromGoogle 说明，@itsnoahd 的账号被临时锁定是防盗号和防滥用系统的误判，与 Gemini 或 Antigravity 的使用无关，账号已经恢复。Sundar Pichai 也确认了这一点，并说 12 月 1 日起会扩大短信验证，让更多人可以自己在几秒内解开，不用等人工处理。Gemini API 产品负责人 Logan Kilpatrick 补充，用 Antigravity、Gemini 不会因此丢掉 Google 账号。官方还说，若有人违反禁止使用政策，常规做法是先警告，再关闭该项服务，不会影响账号里的其他服务。",
+      "url": "https://x.com/NewsFromGoogle/status/2127222026578563134",
+      "tag": "Google"
+    },
+    {
+      "title": "通义发布全双工实时语音模型 Qwen-Audio-3.1-Live",
+      "summary": "官方说它可以边聊边办事，并支持接自己的后端模型或业务智能体（Agent）。它能处理插话和误停，推理和工具调用也可以不停。试用页写明，前台语音模型负责听懂、应答和轮次，后台可配置推理模型负责任务规划和调用工具。可在 QwenCloud 试用。",
+      "url": "https://www.qwencloud.com/models/qwen-audio-3.1-live",
+      "tag": "Qwen"
+    },
+    {
+      "title": "Simon Willison 再上播客，聊编码智能体普及之后工程师还干什么",
+      "summary": "在 Lenny Rachitsky 的播客里，他认为写代码这件事在变淡，但判断该做什么、怎么权衡、怎样保证性能和安全，仍然是工程师的责任。他还说，没有技术判断的人，很难做出给别人用的软件。这是他今年第二次上这档节目，谈的是过去一年里编码智能体普及之后，软件工程发生了什么变化。",
+      "url": "https://simonwillison.net/2026/Nov/29/lennys-podcast/",
+      "tag": "研究"
+    },
+    {
+      "title": "OpenRouter 上架腾讯 HY-World Panorama，模型页支持交互式 360° 全景查看",
+      "summary": "这是腾讯混元世界（Hunyuan World）系列的 360 度全景生成模型，按文本提示生成一张 360 度乘 180 度的全景图。模型本身已在 11 月 13 日发布。OpenRouter 今天说，模型页现在会用交互式 360° 查看器打开全景图，可以环顾场景。",
+      "url": "https://x.com/OpenRouter/status/2127100998711972297",
+      "tag": "OpenRouter"
+    },
+    {
+      "title": "腾讯混元翻译浏览器插件可在 AMD Ryzen AI 的 NPU 上完全本地推理",
+      "summary": "官方说，这款浏览器插件可在搭载 XDNA 2 神经网络处理单元（NPU）的 Ryzen AI 300、400 和 Max 系列设备上本地运行，不用云。支持网页翻译、划词翻译和文本翻译，使用 Hy-MT2-1.8B 的 4-bit 模型，也支持 Hy-MT3-1.8B。Hy-MT3 模型和官方 GGUF 此前已经开源，这次是插件支持端侧 NPU。",
+      "url": "https://x.com/TencentHunyuan/status/2127316050689855497",
+      "tag": "腾讯"
+    },
+    {
+      "title": "有开发者写了如何在家里搭一套自托管的软件开发工厂",
+      "summary": "Dmitry Kudryavtsev 介绍，他把一台小型主机放在家里，用 Proxmox 跑虚拟机，在隔离环境里运行 Claude Code 这类编码智能体，自己再远程连回去查看。目标是不依赖公有云订阅，并尽量自动化重建。这篇文章也上了 Hacker News 首页。",
+      "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "tag": "开发实践"
+    }
+  ]
+}
