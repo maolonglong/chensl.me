@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-01",
+  "title": "Anthropic 发布格密码理论论文，Cursor 更名为 Grok Build",
+  "summary": "今天没有 OpenAI、Anthropic 或 Google 的新模型发布。Anthropic 发布了一组格密码理论论文，称用未发布的 Claude 模型，找到一种在量子计算机上渐近更快求解部分结构化格问题的算法；按现在实际使用的密钥长度，它仍远慢于已有方法，对现网没有实际影响。Cursor 的编程产品则统一到 Grok Build 品牌下，并重写了 Agents Window。同一天，OpenAI 和 Anthropic 的 Dario Amodei 都发文，讨论如何限制超智能、放缓前沿推进。",
+  "items": [
+    {
+      "title": "Anthropic 发布格密码理论论文，称对现网没有实际影响",
+      "summary": "官方说，他们用未发布的 Claude 模型，找到一种在量子计算机上渐近更快求解部分结构化格问题的算法，涉及后量子标准 ML-KEM 和 ML-DSA。不过它只适用于比实际使用大得多的密钥长度；按现在的密钥长度，这种方法仍远慢于已有方法，官方和外部的密码事件评估组（CIRG）都认为，对现网没有实际影响。这些结果降低了他们对结构化格的长期信心，另外三篇论文则提高了对非结构化格的信心。论文和 Lean 证明已公开，CIRG 建议继续向后量子迁移，并采用混合方案和可替换的系统设计。",
+      "url": "https://x.com/AnthropicAI/status/2127538548119339339",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Cursor 更名为 Grok Build，并重写了 Agents Window",
+      "summary": "SpaceXSI 和 Cursor 的编程产品统一到 Grok Build 品牌下。桌面应用改名，保留 Cursor 标志；终端里的 Grok Build 文本用户界面（TUI）换上 Cursor 的智能体运行框架（harness），并支持第三方模型。官方说，集成开发环境（IDE）、智能体会话和第三方模型照常能用。官方账号 @build 说，重写之后快 3 到 10 倍，也更省内存；介绍文章把新 Agents Window 的响应写成快 3 倍，并说它不再依赖 VS Code 内核，面向同时跑大量智能体。新窗口已开放公测，后续几周会更大范围推开。12 月 7 日起，各处的 @Cursor 要改成 @Build。",
+      "url": "https://grok.com/news/cursor-is-now-grok-build",
+      "tag": "Grok Build"
+    },
+    {
+      "title": "OpenAI 发文提出超智能应有可调整的能力上限",
+      "summary": "Sam Altman、Greg Brockman 和 OpenAI 在《People must remain in control of the future》里提出两条原则：超智能相对人类的智力上限可以随安全把握和人类能力一起调整；跨过能力门槛前，要先证明有足够的安全措施。文中还提到，他们 9 月曾暂停最强模型的训练和评估，去做安全工作。当天是 ChatGPT 上线四周年。",
+      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "Dario Amodei 发文称已把下一个模型的预训练推迟至少六周",
+      "summary": "在《We Must Pace the Frontier, Part 2》里，他提出立法可围绕五项原则，包括风险评估、测试与审计、嵌入式评估人、防止完全递归自我改进的速度上限，以及放缓前沿推进。他写道，Anthropic 已把下一个模型的预训练从 11 月推迟到 1 月，至少六周，主要用于加强权重安全和对齐（alignment）；并试验在前沿模型训练完成后的头 14 天，不用它来做提升未来模型能力的研究。",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Codex Cloud 现在能用浏览器和桌面来构建、测试功能或复现 bug",
+      "summary": "可以从默认环境起步，也可以挂上 GitHub 或 GitLab 仓库，还支持用 SSH 连进去看。@OpenAIDevs 同时整理了 OpenAI DevDay 以来的更新，包括虚拟机 SSH、OpenID Connect（OIDC）短时凭证、经 Tailscale 的 TCP，以及 GitHub Enterprise Cloud 和 GitLab 仓库支持，也能在 iOS 上创建和编辑环境。Plus、Pro 或 Business 方案可用。",
+      "url": "https://x.com/OpenAIDevs/status/2127535412822659537",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "Claude Projects 公测扩到 Team 和 Enterprise",
+      "summary": "官方说，给 Claude 一个大任务，它会把工作拆成多个线程并行跑。Claude Code 的 Projects 公测也同步扩到这两个方案。要由组织所有者在设置里打开项目协调器。符合条件的 Team 组织将从 12 月 9 日起默认打开，除非选择保持关闭；Enterprise 则要手动打开。",
+      "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Claude Security 插件可以当 GitHub Action 跑",
+      "summary": "它会审查拉取请求（PR），建议可提交的修复，并可以拦住合并。官方还说，可以整理扫描器的发现、缩小攻击面，并在终端里看扫描过程。该插件正在付费方案、Claude API 和云服务商上公测；GitHub Action 不支持用订阅登录。",
+      "url": "https://x.com/ClaudeDevs/status/2127487260300079139",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Antigravity 更新服务条款：违规只影响该产品使用权，不牵连 Google 账号",
+      "summary": "Google Antigravity 负责人 Varun Mohan 说，新条款更清楚地写了可接受的用法，包括允许从其他运行框架（harness）调用 Antigravity 的运行框架；违规只会限制该产品的使用权，并提供申诉，不会影响整个 Google 账号。Sundar Pichai 确认已和团队见面，会继续改账号安全、流程和支持。昨天 Google 刚说明账号锁定是安全误报，今天又更新了条款。",
+      "url": "https://x.com/_mohansolo/status/2127598572006744189",
+      "tag": "Google"
+    },
+    {
+      "title": "OpenRouter 称 2026 年第一次，用户花在 Google 模型上的钱超过 Anthropic",
+      "summary": "官方还说，Google 也成为该平台总花费最高的模型厂商，并附了 Gemini 4 Neon 的入口。",
+      "url": "https://x.com/OpenRouter/status/2127441848339988867",
+      "tag": "OpenRouter"
+    },
+    {
+      "title": "OpenCode 推出 iPhone 和 Android 应用",
+      "summary": "官方介绍，这是电脑上 OpenCode 的遥控器：会话仍在自己的电脑上跑，手机上可以查看、接着做，也可以打电话跟智能体说话。可在 App Store 和 Google Play 下载。",
+      "url": "https://opencode.ai/mobile",
+      "tag": "OpenCode"
+    },
+    {
+      "title": "Artificial Analysis 发布 Safety Index，Claude Fable 5.2 暂列第一",
+      "summary": "这是一项独立评测，衡量模型对有害请求的拒绝，以及抵御常见对抗攻击的表现。首期只覆盖几乎公认应禁止的危害，包括攻击性网络活动、化学、生物、放射、核与爆炸物（CBRNE）武器、儿童安全和自我伤害。评测方称，Anthropic 和 Google 的最新模型包揽前五名，其中 Claude Fable 5.2 排第一。",
+      "url": "https://x.com/ArtificialAnlys/status/2127706704251171029",
+      "tag": "评测"
+    },
+    {
+      "title": "StepFun 发布 Step 5，在 Intelligence Index 上得 40 分",
+      "summary": "据 Artificial Analysis，这是总参数 6000 亿、激活 270 亿的混合专家（MoE）模型，比 Step 5 Preview 高 11 分，比 Qwen4 Max（xhigh，43）低 3 分，每任务成本约低 23%。评测方还给出每任务成本 2.53 美元，比 Preview 低 36%，并称单价没变，主要是更省 token。封闭权重，目前通过官方 API 提供。",
+      "url": "https://x.com/ArtificialAnlys/status/2127585270392598919",
+      "tag": "StepFun"
+    }
+  ]
+}
