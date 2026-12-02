@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-02",
+  "title": "OpenAI 发布 GPT-6.2 Cyber，DeepMind 开源 CellGemma，亚马逊发布 Ergo",
+  "summary": "今天的重点是三家模型发布。OpenAI 推出面向网络安全的 GPT-6.2 Cyber，并扩大与亚马逊云科技（AWS）的合作；Google DeepMind 开源用于预测细胞对治疗反应的 CellGemma；亚马逊发布开放权重模型 Ergo，面向软件工程和智能体（Agent）。此外，Astral 的 Python 类型检查器 ty 到了 1.0，智谱 GLM-5.4 的 API 也已上线。",
+  "items": [
+    {
+      "title": "OpenAI 发布面向网络安全的 GPT-6.2 Cyber，并扩大与 AWS 的合作",
+      "summary": "这是面向网络安全的新模型，官方称 token 效率更高。符合条件的客户可以提前在 OpenAI API、Codex 和 Amazon Bedrock 上用。双方还推出联合一线部署工程支持，并由 OpenAI 出资，为关键服务行业的网络防护场景提供最高 2500 万美元 AWS 积分。文章还写到，Bedrock 上的 OpenAI Managed Agents 已公开预览，Codex 也能在 Bedrock 上跑。",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026/",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "DeepMind 发布开源模型 CellGemma，用于预测细胞对治疗的反应",
+      "summary": "它基于 Gemma 4 E4B，用来预测人体细胞对药物、细胞因子、CRISPR 和真实治疗的反应。体量约是去年 27B 模型的六分之一，可在单张工作站 GPU 上跑；官方称它在 32 项评测里是唯一全面超过群体平均值的模型。和学术合作方一起做了超过 100 万次虚拟筛选后，实验室用它优先选出的药物预处理肿瘤细胞，嵌合抗原受体 T 细胞（CAR T）才清除了原先打不掉的细胞。以 Apache 2.0 发布，Hugging Face、Colab 和 AI Studio 都可以用。",
+      "url": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/",
+      "tag": "Google"
+    },
+    {
+      "title": "亚马逊发布开放权重模型 Ergo",
+      "summary": "这是总参数 1.1 万亿、每 token 激活 550 亿的混合专家（MoE）模型，上下文 100 万 token，面向软件工程和智能体（Agent）。在 Bedrock 上每百万 token 输入 1 美元、输出 3 美元，输出速度超过 400 token/s；搭配 Trainium3SR 的 Turbo 预览可以到 2200 token/s。权重可微调、修改并用于商业产品，也能在自有硬件上跑。第三方评测机构 Artificial Analysis 的 Intelligence Index 给了 38 分，是其对比里目前美国开放权重模型中最高的。",
+      "url": "https://www.aboutamazon.com/amazon-ergo",
+      "tag": "Amazon"
+    },
+    {
+      "title": "Astral 的 Python 类型检查器 ty 发布 1.0",
+      "summary": "官方建议用于生产。博客写它已是 OpenAI 内部默认、也是部署最广的类型检查器；内部迁移后中位速度快 24 倍，峰值内存降 73%。在 18 个生态项目的命令行基准里，几何平均比 Pyrefly 快 1.46 倍，比 Zuban 快 3.56 倍。",
+      "url": "https://astral.sh/blog/ty-1.0",
+      "tag": "工具"
+    },
+    {
+      "title": "Claude Team 和 Enterprise 已可用 Claude 自身作为 auto-connect 的签发方",
+      "summary": "官方说，用 Claude 自身作为自动连接（auto-connect）的可信签发方，现已在 Team 和 Enterprise 方案普遍可用。插件加上支持后，团队登录 Claude 就会自动连上，不必再走一遍授权同意。文档还写到，由身份提供商签发的方式目前只支持 Okta。",
+      "url": "https://x.com/ClaudeDevs/status/2127839008151736748",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "智谱 GLM-5.4 的 API 已在 Z.ai 和 OpenRouter 上线",
+      "summary": "这是对 11 月 24 日模型发布的后续。官方说 API 已在 Z.ai 平台和合作伙伴生态上线，价格和 GLM-5.3 相同。OpenRouter 也已提供该模型；其引用的介绍还写到，它支持文本、图像和视频输入，以及 100 万 token 上下文，不过官方原帖没有提到多模态。",
+      "url": "https://x.com/Zai_org/status/2127978422441767192",
+      "tag": "智谱"
+    },
+    {
+      "title": "DeepMind 为 Antigravity 增加科学文献整理和引用核查",
+      "summary": "新的 Dataset Curator 和 Citation Checker 已作为科学文献插件的定制功能上线。前者可从论文、图表和补充材料里抽取数据并回溯到原文位置；后者会核对参考文献，并检查正文引用是否站得住。官方在 12 项、共 1036 篇论文的基准上测试，Gemini 4 Carbon 的平均 F1 为 0.65，Neon 为 0.63，单篇成本分别约 1.05 美元和 0.38 美元。",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "tag": "Google"
+    },
+    {
+      "title": "腾讯混元 HyFF 称在 Matbench Discovery 分子动力学评测上总体第一",
+      "summary": "官方说，HyFF 在 Matbench Discovery 的分子动力学（MD）评测上总体第一，也是最快的。其中 Mat-Pro-V1.5 排第一，分子动力学速度比前四名里的其他模型快 13 倍以上；Mat-Flash-V1.5 是速度最快的，官方称单张 GPU 上 40 分钟可跑完。模型和代码已开源。",
+      "url": "https://x.com/TencentHunyuan/status/2128076858965229696",
+      "tag": "腾讯"
+    },
+    {
+      "title": "字节跳动 Seed TTS 3.0 在 Artificial Analysis 语音评测中升到第一",
+      "summary": "第三方评测机构 Artificial Analysis 称，字节跳动 Seed 的文本转语音（TTS）模型 Seed TTS 3.0 在 Controlled Voice Arena 升到第一，和 Qwen-Audio-3.1-TTS-Plus 在统计上持平，超过 HeyGen Voice 和 Simba 3.5；普通话榜也是第一。评测用同一组 8 个克隆音色，覆盖美式英语、英式英语和普通话。该评测未见官方账号的发布原帖。",
+      "url": "https://x.com/ArtificialAnlys/status/2127986314566115655",
+      "tag": "字节跳动"
+    }
+  ]
+}
