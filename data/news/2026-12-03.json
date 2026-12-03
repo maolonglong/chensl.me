@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-03",
+  "title": "Google 发布 Gemini 4 Live，OpenAI 模型重新进入 Grok Build",
+  "summary": "今天的重点是 Google 发布了实时语音模型 Gemini 4 Live 和 Gemini 4 Live Translate。OpenAI 与 SpaceX 达成新协议，把包括 Astra 在内的模型带回 Grok Build（原 Cursor）。ChatGPT 的主动助手 Dots 已对 Plus 等方案开放，并进入欧盟等地。OpenAI 和 Anthropic 都可以通过 AWS AI Factories，在客户自己的数据中心运行模型。",
+  "items": [
+    {
+      "title": "Google 发布实时语音模型 Gemini 4 Live 和 Gemini 4 Live Translate",
+      "summary": "官方称，Gemini 4 Live 的首包音频时延降到 0.39 秒，比 Gemini 3.8 Live 快 3 倍以上；打开高思考档后，在 Tau Voice v2 上得 79.6%，上一代是 65.1%。Gemini 4 Live Translate 覆盖 70 多种语言，初始等待从 3 秒以上降到 2 秒以内。今天起逐步在 Gemini 应用的 Gemini Live、Search Live、Google 翻译和 Google Meet 上开放；开发者可在 Google AI Studio、Antigravity 和 Gemini Live API 里预览。智能眼镜可预订，12 月 10 日开售，Live Translate 在眼镜上先从美国和韩国开始。企业接口稍后提供。开发者可以用 2000 多种预设音色；主动视频可在 AI Studio 里打开，在 Live API 里仍是预览。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "tag": "Google"
+    },
+    {
+      "title": "OpenAI 模型重新进入 Grok Build，包括 Astra",
+      "summary": "OpenAI 说，它和 SpaceX 达成新协议，把包括 Astra 在内的 OpenAI 模型带到 Grok Build（原 Cursor）。Grok Build 官方账号 @build 写的是，整个 GPT 6 系列都可以用，包括 Astra 和 Sol 6.2，并会继续支持多种第三方模型。",
+      "url": "https://x.com/OpenAI/status/2128275305320399293",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "Dots 现已包含在 ChatGPT Plus、Pro、Business 和 Enterprise 里，并在欧盟等地开放",
+      "summary": "官方说，Dots 现已在全球的 Plus、Pro、Business Standard 和 Business Premium 上提供，Enterprise 默认开启，并扩大到欧洲经济区（EEA）、英国和瑞士。原帖还列出了欧盟、冰岛、挪威和列支敦士登。同时为 Plus、Pro 和 Business 更新了移动端，常用功能可以钉在底栏，新的 More 分页里能看到更多能力。Enterprise 可免费试用到 2027 年 1 月 13 日，14 日起开始计费。",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "OpenAI 模型可通过 AWS AI Factories 在客户自己的数据中心运行",
+      "summary": "官方今天发帖说，客户可以通过 AWS AI Factories，经 Amazon Bedrock 在自己的数据中心运行 OpenAI 模型。由 AWS 建设和运维专用基础设施，推理留在客户的安全边界内，接口仍是 Bedrock。这一能力写在 12 月 2 日那篇合作文章的末尾，今天是官方单独宣布本地部署。",
+      "url": "https://x.com/OpenAI/status/2128193948124619259",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "Claude 首次可通过 AWS AI Factories 本地部署，Managed Agents 已在 Bedrock 公测",
+      "summary": "Anthropic 说，Claude 首次可以通过 AWS AI Factories 部署到客户自己的数据中心，在已批准的地区提供。推理在客户机房完成，提示词和输出默认不出本地。可用模型包括 Opus、Sonnet 和 Haiku，Fable 是否提供随地区而变。同时，Claude Managed Agents 已在 Amazon Bedrock 上公开预览，可沿用现有的身份与访问管理（IAM）和审计日志；官方开发者账号还写到，内置的 bash 和文件编辑在客户自己的 AWS 账号里运行。",
+      "url": "https://claude.com/resources/articles/new-ways-to-build-with-claude-on-aws",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "OpenAI 扩大和 Salesforce 的合作，增强版插件已进入测试",
+      "summary": "官方说，测试版的增强 Salesforce 插件把销售、营销和收入流程接到 ChatGPT 和 Dots。Salesforce 还会向自家的开发和知识员工提供 ChatGPT Enterprise 和 Codex。文章还写到，Slack Voice 将由 OpenAI 的 GPT-Live 模型提供支持，Salesforce 也会加入 OpenAI 的 Daybreak 安全项目。",
+      "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "OpenAI Developers 插件新增迁移技能，符合条件的订阅可领 API 额度",
+      "summary": "官方开发者账号说，OpenAI Developers 插件新增了迁移技能，可把现有的大语言模型（LLM）应用迁到 Responses API。符合条件的 ChatGPT Pro 和 Business 还可领取 API 额度：Pro 按档位每月 100、200 或 500 美元，Business 按席位计算，每个工作区每月上限 500 美元。",
+      "url": "https://x.com/OpenAIDevs/status/2128203645791641664",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "八家公司发表联合声明，支持尽快迁移到后量子密码标准",
+      "summary": "Amazon、Anthropic、Apple、Cloudflare、Google、Microsoft、OpenAI 和 Oracle 发表联合声明，支持美国政府的指导，尽快迁移到美国国家标准与技术研究院（NIST）的后量子密码（PQC）标准。声明本身很短，没有公布具体时间表或产品变更。",
+      "url": "https://openai.com/index/joint-statement-post-quantum-cryptography/",
+      "tag": "安全"
+    },
+    {
+      "title": "Jeff Dean 等人的 Discovery Loop 完成 12 亿美元种子轮",
+      "summary": "Jeff Dean、Sanjay Ghemawat、Oriol Vinyals 和 Quoc Le 在 8 月创办的 Discovery Loop 完成 12 亿美元种子轮，由 Radical Ventures 和 Khosla Ventures 领投，Lightspeed、Kleiner Perkins、Doerr Capital 和 Alphabet 也有参与，还有 200 多名个人投资者。博文写公司现在有 43 人。这是融资消息，官方还没有发布新模型。",
+      "url": "https://www.discoveryloop.com/blog/our-seed-round/",
+      "tag": "Discovery Loop"
+    }
+  ]
+}
