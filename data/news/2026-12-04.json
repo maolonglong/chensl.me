@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-04",
+  "title": "Google 发布 MedGemma 2，通义千问开源 Qwen4-35B-A3B，MiniMax 发布 M4",
+  "summary": "今天的重点是 Google 发布了基于 Gemma 4 的开源医疗模型 MedGemma 2，并让 Gemini API 可以在对话中途更新系统指令和工具。通义千问开源了 Qwen4 系列小模型 Qwen4-35B-A3B，MiniMax 发布了原生多模态模型 M4。",
+  "items": [
+    {
+      "title": "Google 发布基于 Gemma 4 的开源医疗模型 MedGemma 2",
+      "summary": "官方称，这是目前最先进的开源医疗模型，基于 Gemma 4，面向有临床把关的应用。应用可以查询授权病历、计算临床评分，并引用可核验的诊疗指南。它有两个规格：26B 的混合专家（MoE）模型在推理时只激活 4B 参数，适合服务器和本地托管；E4B 面向手机、平板和笔记本，可完全离线运行。今天起可在 Hugging Face、LiteRT-LM、llama.cpp、Ollama 等使用，Google Cloud 客户可通过 Gemini 平台部署。",
+      "url": "https://blog.google/innovation-and-ai/technology/health/medgemma-2/",
+      "tag": "Google"
+    },
+    {
+      "title": "Gemini API 支持在对话中途更新系统指令和工具",
+      "summary": "这项能力已在 Gemini API 的 Interactions API 里公开预览，覆盖所有 Gemini 4 模型。开发者可以用 system_input 在对话中途追加系统指令，或增删工具，效力等同顶层系统指令，而且不会作废提示缓存。官方说这项能力没有单独收费，system_input 按该模型的普通输入 token 计费。",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "tag": "Google"
+    },
+    {
+      "title": "通义千问发布开源小模型 Qwen4-35B-A3B",
+      "summary": "这是 Qwen4 系列的开源小模型，采用 Apache 2.0 许可，原生多模态混合专家（MoE）。官方原帖写总参数 35B、激活 3B，原生 100 万 token 上下文；并称它超过稠密的 Qwen3.8-27B，以约三分之一的规模追平 Qwen3.8-Flash-Next，量化后可在单卡运行。权重已在 Hugging Face 和 ModelScope 上线。第三方评测机构 Artificial Analysis 称，它是 150B 参数以下 Intelligence Index 最高的模型。",
+      "url": "https://x.com/Alibaba_Qwen/status/2128672205282435077",
+      "tag": "通义千问"
+    },
+    {
+      "title": "MiniMax 发布原生多模态模型 M4",
+      "summary": "这是原生多模态模型，总参数 2.74 万亿、激活 660 亿，上下文 100 万 token。官方说新架构降低了对高带宽内存（HBM）的依赖。官方原帖写，输出速度达到每秒 100 个 token（100 TPS）时，输入每百万 token 0.8 美元、输出 3.1 美元；并写明开放权重会在通过安全评估后的未来几周内提供。今天已可在 OpenRouter 和 OpenCode Go 上使用。",
+      "url": "https://www.minimax.io/blog/m4",
+      "tag": "MiniMax"
+    },
+    {
+      "title": "Claude 现已登陆 Apple Watch",
+      "summary": "官方说，现在可以从 Apple Watch 开始或继续语音对话，所有套餐都可用。更新 iPhone 上的 Claude 应用即可使用。",
+      "url": "https://x.com/claudeai/status/2128507514912407674",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Claude 的 Personal Finance 已向美国 Pro、Max 和 Ultra 用户全部开放测试版",
+      "summary": "官方说，Personal Finance 已向美国的 Pro、Max 和 Ultra 用户全部开放测试版。",
+      "url": "https://x.com/claudeai/status/2128554320027066723",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Anthropic Terraform provider 进入公开测试",
+      "summary": "官方开发者账号说，Anthropic Terraform provider 已进入公开测试，可用代码定义 Claude Managed Agents、工作区和成员，并用 terraform plan 审查变更。",
+      "url": "https://x.com/ClaudeDevs/status/2128621163396088106",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "OpenAI 发文介绍如何测量对齐",
+      "summary": "官方发文介绍如何测量对齐（alignment）：用固定任务做评测，在训练和内部部署中做监控，以及用智能体（Agent）做对抗性审计。文章说，每种方法都有局限，合在一起才能更好地判断风险，并决定何时以及如何发布新模型。",
+      "url": "https://openai.com/index/how-we-measure-alignment/",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "Cognition 融资超过 30 亿美元，估值 780 亿美元",
+      "summary": "Cognition 完成超过 30 亿美元融资，估值 780 亿美元，由 Founders Fund、General Catalyst、Lightspeed、Khosla Ventures 和 Avenir 领投。这是融资消息，官方还没有在这次公告里发布新模型。",
+      "url": "https://cognition.com/blog/cognition-at-78b",
+      "tag": "Cognition"
+    },
+    {
+      "title": "Rex 现已向所有人开放",
+      "summary": "官方介绍写，Rex 现已取消等候名单，向所有人开放。这是一款可让智能体和脚本驱动的终端，可免费自托管，也不需要账号。",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "tag": "工具"
+    }
+  ]
+}
