@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-05",
+  "title": "Anthropic 公开预训练 loss 曲线，Gemini 4 Neon 的 API 累计用量过 100 万亿 token",
+  "summary": "今天没有 OpenAI、Anthropic 或 Google 的新模型发布。Anthropic 首席科学家 Jared Kaplan 公开了预训练 loss 曲线，并讨论用它来控制前沿推进节奏的利弊。Claude Code 桌面端有一批更新。Gemini 4 Neon 上线两周，API 累计 token 已过 100 万亿，比 Google 此前任何模型都更快达到这个量。",
+  "items": [
+    {
+      "title": "Anthropic 公开预训练 loss 曲线，讨论用它控制前沿节奏的利弊",
+      "summary": "这是对 OpenAI 首席科学家 Jakub Pachocki 先前建议的回应。当时他公开了 OpenAI 的预训练 loss 趋势，主张用它来帮助控制前沿推进的节奏。Anthropic 首席科学家 Jared Kaplan 今天放出了 Anthropic 自己的曲线，并指出作为上限指标，loss 有三点局限：看不到强化学习（RL）带来的能力提升，也容易被刷；如果只限制 loss，实验室反而会加大强化学习。OpenAI 的 Mark Chen 随后感谢这篇分析，并提议把关键指标画到同一张图上，再一起做共享的安全论证（safety case）。",
+      "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Claude Code 桌面端更新：可代写 CLAUDE.md，也能在应用里改设置",
+      "summary": "官方开发者账号介绍了 Claude Code 桌面端的一批更新。在付费方案的本地文件夹里，Claude 可以代写 CLAUDE.md，也能在应用里直接改 memory 和 settings.json。设了 /goal 之后会有卡片说明为什么还没达成，运行中的子智能体（subagent）也可以边跑边改指令。另外还可以重映射快捷键，把浏览器、终端和侧栏对话收成角落小窗，图片改动能看前后对比，不指定文件夹或仓库也能开会话。官方还说，Windows 上创建 worktree 大约快 35%。",
+      "url": "https://x.com/ClaudeDevs/status/2128934718662172914",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Gemini 4 Neon 上线两周，API 累计 token 已过 100 万亿",
+      "summary": "Sundar Pichai 说，这比 Google 此前任何模型都快 50% 达到这个量，Antigravity 的日活涨了超过 60%。Gemini 4 发布以来，Google AI Ultra 付费订阅翻了一倍以上，Gemini 应用用量也创了新高。",
+      "url": "https://x.com/sundarpichai/status/2129009868380279120",
+      "tag": "Google"
+    },
+    {
+      "title": "Gemini API 已支持即时提升配额档位",
+      "summary": "Gemini API 产品负责人 Logan Kilpatrick 说，已经上线即时配额档位升级，缓存在不少场景下命中率提高了超过 10%，并争取下周让符合条件的用户在 10 分钟内完成速率限制提升。",
+      "url": "https://x.com/OfficialLoganK/status/2128985771411673205",
+      "tag": "Google"
+    },
+    {
+      "title": "GitHub Copilot Fusion 在 Coding Agent Index 上排第一",
+      "summary": "第三方评测机构 Artificial Analysis 称，在 GitHub Copilot 的命令行界面（CLI）里，Copilot Fusion（max）在 Coding Agent Index v2.1 上得 60 分，每任务成本 4.13 美元，大约是 Claude Code 里 Claude Opus 5.5（max，12.61 美元）的三分之一，也低于 Devin Fusion 的 8.75 美元，分数还高 2 分。它会调度 Anthropic 和 OpenAI 等多家模型，在 Terminal-Bench 4.1 上得 71%，高于 Opus 5.5 和 Gemini 4 Neon 的 65%。",
+      "url": "https://x.com/ArtificialAnlys/status/2128897423720202341",
+      "tag": "GitHub"
+    },
+    {
+      "title": "Cognition 推出 Security Bot，跟到安全修复合入",
+      "summary": "官方说，它会把安全发现聚类并排序，在 Slack 里找代码负责人，跟到修复合入；还会处理冲突、关掉重复工作，并把反馈记下来用在以后的拉取请求（PR）里。今天已在 Devin Security 上线。",
+      "url": "https://docs.devin.ai/security/security-bot",
+      "tag": "Cognition"
+    },
+    {
+      "title": "MiniMax M4 在 Intelligence Index 上得 47，与 Kimi K3.1 Pro 持平",
+      "summary": "昨天刚报过 MiniMax 发布 M4。新进展是第三方评测机构 Artificial Analysis 测下来，它在 Intelligence Index 上得 47 分，与 Kimi K3.1 Pro 持平，每任务成本 1.74 美元，不到后者 3.68 美元的一半。",
+      "url": "https://x.com/ArtificialAnlys/status/2128949346867843393",
+      "tag": "MiniMax"
+    },
+    {
+      "title": "GLM-5.4 在 Intelligence Index 上得 42，比 GLM-5.3 高 10 分",
+      "summary": "GLM-5.4 此前已经发布并上线 API。新进展是第三方评测机构 Artificial Analysis 测下来，它在 Intelligence Index 上得 42 分，比 GLM-5.3 高 10 分，每任务成本几乎不变，为 5.08 美元，GLM-5.3 是 5.01 美元。",
+      "url": "https://x.com/ArtificialAnlys/status/2128925339179221033",
+      "tag": "智谱"
+    },
+    {
+      "title": "OpenRouter 上线 Black Forest Labs 的 FLUX 3.1 Image",
+      "summary": "这不是新模型发布，模型本身是 12 月 3 日推出的。今天的新进展是 OpenRouter 已上线，官方原帖写 12 月 17 日前五折。它支持文生图，也能用最多 10 张参考图做编辑和合成，分辨率从 1K 到 4K。模型页列出，1K 分辨率下快速模式每张 0.0075 美元，质量模式 0.015 美元。",
+      "url": "https://openrouter.ai/black-forest-labs/flux-3-1-image",
+      "tag": "OpenRouter"
+    },
+    {
+      "title": "OpenCode 宣布 Tinsel Alpha 未来几天免费",
+      "summary": "官方称，这是一个面向高频写代码和工具调用的小模型，有 100 万 token 上下文，支持多模态，并称不会用数据做训练；目前只在部分地区可用。OpenRouter 也以 stealth/tinsel-alpha 上线。",
+      "url": "https://x.com/opencode/status/2129061559817076877",
+      "tag": "OpenCode"
+    },
+    {
+      "title": "Artificial Analysis 测下来，iPhone 18 Pro 跑本地小模型大约快 50%",
+      "summary": "第三方评测机构 Artificial Analysis 称，在同一套 llama.cpp 下，iPhone 18 Pro 跑 33 个小模型的输出速度中位数比 iPhone 17 Pro 大约快 50%。两款手机都是 12 GB 内存，系统版本也相同，评测方认为提升主要来自新的 A20 Pro 芯片。",
+      "url": "https://x.com/ArtificialAnlys/status/2129013124951118239",
+      "tag": "评测"
+    }
+  ]
+}
