@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-06",
+  "title": "OpenAI 与 Anthropic 发布密码学联合声明，Antigravity 周活达到 500 万",
+  "summary": "今天没有 OpenAI、Anthropic 或 Google 的新模型发布。OpenAI 与 Anthropic 发布联合声明，称在测试未发布模型时，分别发现保护互联网的部分密码学在底层数学上存在弱点。声明说这不影响美国国家标准与技术研究院（NIST）的后量子密码标准，也不是对公众的即时威胁。Google Antigravity 的周活用户刚到 500 万，并为所有用户重置了 Gemini 配额。",
+  "items": [
+    {
+      "title": "OpenAI 与 Anthropic 发布联合声明：测试未发布模型时发现部分密码学弱点",
+      "summary": "两家说，近期在测试未发布模型时，分别发现保护互联网的部分密码学存在弱点，弱点在底层数学上，而且一直都在。声明写明，这不影响美国国家标准与技术研究院（NIST）的后量子密码（PQC）标准，也不是对公众的即时威胁。他们已向美国政府报告，政府在 12 月 2 日的公告里提到了这些发现。两家还把自身系统的迁移从数年之后提前到 2027 年上半年，关键系统会更早完成；同时限制了相关发现的访问，收紧了对最强模型的安保，并表示不会公开方法或确切发现时间。声明还写，这些弱点与 Anthropic 近期关于格密码（lattice cryptography）的论文无关。这和 12 月 2 日八家公司支持尽快迁移到后量子标准的那份联合声明不是同一件事。",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "tag": "安全"
+    },
+    {
+      "title": "Antigravity 周活达到 500 万，并重置所有人的 Gemini 配额",
+      "summary": "Google Antigravity 负责人 Varun Mohan 宣布，产品周活用户刚到 500 万，同时为所有用户重置 Gemini 配额。Sundar Pichai 转发说，自己也会享受这次重置。",
+      "url": "https://x.com/_mohansolo/status/2129336314948681895",
+      "tag": "Google"
+    },
+    {
+      "title": "微软研究院介绍 Freehand：只给模型 shell、记忆和计量，其余让模型自己决定",
+      "summary": "微软亚洲研究院等机构的介绍页称，Freehand 是一套通用的智能体（Agent）运行框架（harness），原则是只给模型一个 shell、自己的记忆和计量，其余都让模型自己决定。页面写，它在 11 项设置里都超过各家官方 harness（Codex、Claude Code 和 Gemini CLI），平均高 5.1 分，成本低 49%；但在较弱的模型上，官方 harness 仍然更好。",
+      "url": "https://microsoft.github.io/FreeHand/",
+      "tag": "Microsoft"
+    },
+    {
+      "title": "ISTA-DASLab 发布 Qwen4-35B-A3B 的 GSQ-RCO 量化版",
+      "summary": "这是对 12 月 4 日开源的 Qwen4-35B-A3B 的新量化。奥地利科技学院（ISTA）的 DASLab 在 Hugging Face 上提供了非均匀 GGUF 量化，用 GSQ 和 RCO 按张量分配精度。模型卡写，在 AIME25、GPQA-Diamond 和 LiveCodeBench v6 三项的平均分上，每权重 3.25 比特（bpw）的 IQ3_XXS 版本达到基座模型的 99.6%，评测使用 reasoning effort xhigh；最小的 IQ2_S 版本在 GPU 上约占 11.88 GB（不含词嵌入）。n-gram 表需另下，官方推荐的 BF16 版本约 40.96 GB，放在系统内存，不占显存。",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "tag": "通义千问"
+    }
+  ]
+}
