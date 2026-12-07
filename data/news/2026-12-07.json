@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-07",
+  "title": "Grok Build 云端 Agent 默认支持多人协作，Gemini 速率限制将提高到三倍",
+  "summary": "今天没有 OpenAI、Anthropic 或 Google 的新模型发布。Grok Build（原 Cursor）的云端 Agent 现在默认支持在 Slack、Microsoft Teams、Linear、GitHub 和 Jira 里多人协作。Google AI Studio 的 Logan Kilpatrick 说，已让团队把 Gemini 的速率限制提高到三倍，将在 12 月 7 日上午（太平洋标准时间，PST）生效。路透社报道，美国国家安全局（NSA）正考虑限制 AI 公司的密码学研究。",
+  "items": [
+    {
+      "title": "Grok Build 云端 Agent 默认支持多人协作",
+      "summary": "12 月 7 日的更新说明写，在 Slack、Microsoft Teams、Linear、GitHub 和 Jira 里用 @Build 提起智能体（Agent）后，同事可以在同一个线程里补充上下文或调整方向。共享场景下，Agent 跑在团队服务账号里，不再加载个人密钥、文件和技能（skills）；认证、提交和计费跟当时正在指导这项工作的人走，而不是最初发起的那个人。个人自托管机器、个人环境，或限制云端 Agent 只能个人用的团队，仍会退回到个人账号。",
+      "url": "https://cursor.com/changelog/multiplayer-slack",
+      "tag": "Grok Build"
+    },
+    {
+      "title": "Logan Kilpatrick 称 Gemini 速率限制将提高到三倍",
+      "summary": "有人反馈第一档（Tier 1）限额不够用时，Google AI Studio 的 Logan Kilpatrick 回复说，已让团队把速率限制提高到三倍，将在 12 月 7 日上午（太平洋标准时间，PST）生效。他写的是「所有速率限制」，不只是第一档。",
+      "url": "https://x.com/OfficialLoganK/status/2129753628911308925",
+      "tag": "Google"
+    },
+    {
+      "title": "Antigravity 可在设置里打开上下文窗口和配额用量可视化",
+      "summary": "这是对昨天宣布周活达到 500 万并重置 Gemini 配额之后的新进展。负责人 Varun Mohan 说，现在可以在设置里打开上下文窗口用量和配额的可视化，这是很多人要的小功能。他也提醒，更大的上下文窗口不一定更好，还可能只是多耗配额。",
+      "url": "https://x.com/_mohansolo/status/2129671417801441444",
+      "tag": "Google"
+    },
+    {
+      "title": "路透社：美国国家安全局正考虑限制 AI 公司的密码学研究",
+      "summary": "这是对昨天 OpenAI 与 Anthropic 密码学联合声明的后续。路透社援引两名匿名消息人士报道，美国国家安全局（NSA）正考虑对 AI 公司的密码学研究施加大范围限制，可能包括要求相关人员持有美国政府安全许可、限制商业用户用 AI 查找加密算法弱点，并希望重大发现先报给 NSA。消息还称，Google、OpenAI 和 Anthropic 已应 NSA 要求暂停这类研究。路透社写明，未能确认这些设想会不会成为正式规定，也不清楚将由哪个机构执行、覆盖范围有多广。NSA、Anthropic 和 Google 未回应置评请求；OpenAI 把路透社指向周六的联合声明。",
+      "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "tag": "安全"
+    },
+    {
+      "title": "MiniMax 开源 MFlashKV，把大部分键值缓存卸到固态硬盘",
+      "summary": "官方说，M4 这类规模的模型本来就要占用不少高带宽内存（HBM）；做了 MSA2 优化后，一次长 Agent 运行里只有约 0.2% 进入注意力计算，但键值缓存（KV cache）仍然太占空间。MFlashKV 把大部分缓存卸到固态硬盘（SSD），M4 能提前两层算出需要的块，在 GPU 还在计算时从 SSD 预取。官方称，在一次 M4 replay 里，输出吞吐量比全部放在 HBM 上高 39%。仓库已开源。",
+      "url": "https://x.com/MiniMax_AI/status/2129781908368441380",
+      "tag": "MiniMax"
+    },
+    {
+      "title": "OpenCode 上线 SubQ Savant 1.4，未来几天免费",
+      "summary": "官方账号宣布，SubQ Savant 1.4 已可在 OpenCode 里用，上下文长度是 400 万 token，支持多模态，并称不会用用户数据训练。未来几天免费。这和 12 月 5 日宣布的 Tinsel Alpha 不是同一个模型。",
+      "url": "https://x.com/opencode/status/2129650503659483168",
+      "tag": "OpenCode"
+    },
+    {
+      "title": "swyx 发文主张用系统方法做 AI 工程",
+      "summary": "Latent.Space 的 swyx 把在 NeurIPS 2026 期间 AI Engineer Sydney 的主题演讲写成文章《The Case for AI Systems Engineering》。他提出智能、效率、上下文和吞吐量四类约束，并借用约束理论和系统思考，主张 AI 工程要找到并打破真正的瓶颈，而不是只讨论新模型和提示词技巧。",
+      "url": "https://latent.space/p/aisys/",
+      "tag": "文章"
+    },
+    {
+      "title": "Simon Willison 推荐一份「LLM UI Smells」清单，可直接贴给 Agent 做界面审计",
+      "summary": "Taylor Finley 整理了一份大语言模型（LLM）界面常见问题清单，包括全大写小标题、把后端实现写进文案、会脉冲的徽章、千篇一律的紫色渐变，以及读起来像创业公司宣传页的文案。Simon Willison 介绍了这份清单，并说它适合直接贴给 Agent，用来做一轮界面审计。",
+      "url": "https://simonwillison.net/2026/Dec/7/llm-ui-smells/",
+      "tag": "工具"
+    }
+  ]
+}
