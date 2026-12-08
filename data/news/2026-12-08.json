@@ -1,0 +1,61 @@
+{
+  "date": "2026-12-08",
+  "title": "Codex 新增 Capture 插件，Cognition 推出 Devin Red Teaming",
+  "summary": "今天没有 OpenAI、Anthropic 或 Google 的新模型发布。Codex 新增可选的 Capture 插件，描述想展示的内容后，它可以录下应用画面，生成给评审看的截图或演示视频。Cognition 推出 Devin Red Teaming：一组智能体（Agent）模拟攻击正在运行的应用，证明漏洞，并开拉取请求（PR）修复。Cohere 发布开源权重语音识别模型 Transcribe 2 和 Transcribe 2 Nano。",
+  "items": [
+    {
+      "title": "Codex 新增 Capture 插件，可以给 PR 配截图或演示视频",
+      "summary": "OpenAI 开发者账号介绍了 Codex 的新插件 Capture。描述想展示的内容后，Codex 会操作应用、录屏并剪辑，生成给评审看的演示。官方帮助文档写，这是可选插件，可以要单张截图、前后对比，或一段交互短视频，审完再附到 GitHub 拉取请求（PR）或 GitLab 合并请求（MR）。",
+      "url": "https://help.openai.com/en/articles/20001731-capturing-screenshots-and-videos-in-codex",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "Cognition 推出 Devin Red Teaming",
+      "summary": "Cognition 宣布 Devin Red Teaming 今天在 Devin Security 上线。官方说，这是一组智能体（Agent），会像攻击者一样测试正在运行的系统，证明漏洞，并开拉取请求（PR）修复。介绍页写，到 2027 年 1 月，每个组织可以免费做一次全面的红队测试，这是他们给出的超过 1 亿美元免费扫描额度的一部分。这和 12 月 5 日的 Cognition Security Bot 不是同一次发布。",
+      "url": "https://devin.ai/blog/red-teaming",
+      "tag": "Cognition"
+    },
+    {
+      "title": "Cohere 发布开源权重语音识别模型 Transcribe 2 和 Transcribe 2 Nano",
+      "summary": "Cohere 发布两个语音转文字模型，均采用 Apache 2.0 许可，权重在 Hugging Face。Transcribe 2 为 20 亿参数，Transcribe 2 Nano 为 4.5 亿参数。官方称，Transcribe 2 是 Hugging Face Open ASR Leaderboard 上排名最高的开源权重模型，并新增词级时间戳、自动语言检测，以及逐字或整理后的转写模式。",
+      "url": "https://cohere.com/blog/transcribe-2",
+      "tag": "Cohere"
+    },
+    {
+      "title": "poteto 列出一套让 Agent 结果更可预期的工程做法",
+      "summary": "poteto 说「software factory」这个词已经被用空了，改列从自己 AIE 演讲里抽出的具体技术，包括代码库形态、静态分析、测试、形式化方法、运行时检查和反馈回路。多数做法是把判断交给确定性检查，结果更可预期，也更省 token，而且不绑定某家厂商的产品。只有这些工具决定不了的事，才交给规则、技能（skills）和代码评审。",
+      "url": "https://x.com/poteto/status/2130046873268334977",
+      "tag": "开发实践"
+    },
+    {
+      "title": "vLLM 发布 v0.35.0，新增 Kimi K3.1 Pro 等模型支持",
+      "summary": "vLLM 官方账号宣布 v0.35.0。发布说明列出的新模型支持包括 Kimi K3.1 Pro、HY4、HY4 Flash、Inkling 2、Nemotron 和 LFM3-Omni，并做了 NVIDIA 和 AMD 的解码与预填充优化。这一版还支持 Python 3.14、CUDA 13.2.1 和 ROCm 10.1，并包含 24 个安全相关的拉取请求（PR）。官方统计有 1709 个提交、571 位贡献者。",
+      "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+      "tag": "vLLM"
+    },
+    {
+      "title": "vLLM 睡眠模式下，留给训练的残留显存降到每卡 3 MiB",
+      "summary": "vLLM 博客写，在推理和训练共用 GPU 的强化学习（RL）里，推理引擎睡眠后留下的显存，训练就用不上。他们和 NVIDIA、阿里云一起，在 DeepSeek-V4.1-Flash 上把这部分从每卡 16730 MiB 降到 3 MiB，准确率不变。空闲模型也可以睡眠，把 GPU 让给别的模型，醒来时不用冷启动。",
+      "url": "https://vllm.ai/blog/2026-12-07-sleep-whole-gpu",
+      "tag": "vLLM"
+    },
+    {
+      "title": "chenchengpro 发布 /prune-tests skill，用变异测试删掉多余测试",
+      "summary": "作者说，这个技能（skill）会让每个测试跑一遍所有变异体，只保留那些单独抓到某个 bug 的测试，其余删掉，目标是把测试数量和运行时间降到原来的十分之一。他说在自己的项目里跑了一次，删了 40% 的测试用例。",
+      "url": "https://x.com/chenchengpro/status/2130241141488693370",
+      "tag": "工具"
+    },
+    {
+      "title": "Grok Bot 可以按 Pages 上的评论直接改内容",
+      "summary": "Grok Bot 官方账号说，现在可以在报告、备忘或仪表盘的任意位置评论，Bot 会按评论修改。Pages 还能从已连接的应用拉取实时数据，每次打开都是最新的。",
+      "url": "https://x.com/bot/status/2130059351486570836",
+      "tag": "Grok Bot"
+    },
+    {
+      "title": "Expo 宣布 Grok Bot 的 Expo 连接器上线",
+      "summary": "Expo 官方账号说，Grok Bot 的 Expo 连接器已经上线，一键安装后，可以把移动应用的想法交给 Bot 来做。",
+      "url": "https://x.com/expo/status/2129954284519268814",
+      "tag": "Grok Bot"
+    }
+  ]
+}
