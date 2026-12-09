@@ -1,0 +1,67 @@
+{
+  "date": "2026-12-09",
+  "title": "Google 发布图像模型 Nano Banana 3，Anthropic 发文总结会拖累 Claude 的 Agent harness 反模式",
+  "summary": "今天的重点是 Google 发布图像模型 Nano Banana 3，主攻精确改图：可以只改画面里的一个物体，也能把图拆成图层，并导出透明背景。Anthropic 发文总结会拖累 Claude 的智能体运行框架（harness）反模式，Bun 作者则说 Claude Code 已用 Bun 预先编译成原生代码。",
+  "items": [
+    {
+      "title": "Google 发布图像模型 Nano Banana 3，主攻精确改图",
+      "summary": "Google 官方博客说，Nano Banana 3 是他们迄今最精确的图像模型。可以用点选、涂画或文字描述，只改画面里的一个物体，其余不动；也能把平面图拆成背景、物体和文字图层，并导出透明背景。今天起全球推出：所有人可以在 Gemini 应用、Google 搜索和 Gemini Notebook 里用。Google AI Studio 需要付费 API 密钥，或 Google AI Pro、Ultra 订阅。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "tag": "Google"
+    },
+    {
+      "title": "Anthropic 发文总结会拖累 Claude 的 Agent harness 反模式",
+      "summary": "Anthropic 开发者账号介绍了一篇新文章，讲常见的智能体运行框架（harness）反模式。模型变强后，早先为补短板加上的反复检查和固定步骤，可能只增加成本。他们在一个支持台基准上，让 Claude Opus 5.5 在退款或升级后再查一次订单，每个工单成本大约增加 23%，性能没有提升。文章在 claude-api 技能（skill）里提供 prompt-audit 和 harness-audit，用来查找这类写法。",
+      "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Claude Code 改用 Bun 预先编译成原生代码",
+      "summary": "Bun 作者 Jarred Sumner 说，Claude Code 现在用 Bun 预先编译（AOT）成原生代码：内存和 CPU 各少 40%，启动快 20%，体积小 22%。他后来补充，不用重构 Claude Code，也不用改写 npm 包或库。",
+      "url": "https://x.com/jarredsumner/status/2130400680649359760",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "OpenAI 介绍用 Codex 协调 .NET 严重漏洞的响应",
+      "summary": "OpenAI 说，Searchlight Cyber 的研究人员用 Codex 和 Daybreak 模型，发现 Windows 上 .NET 的严重漏洞，微软已经修补。Searchlight 把发现交给 OpenAI 后，双方用 Codex 追查它在 Exchange 和 SharePoint 上的影响范围，在实验室里核实，再报告给微软。",
+      "url": "https://openai.com/index/vulnerability-response-with-ai",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "Claude Tag 在 Slack 上对 Team 和 Enterprise 正式可用",
+      "summary": "Claude 更新日志写，Claude Tag 在 Slack 上结束公测，对 Team 和 Enterprise 方案正式可用。组织所有者完成设置后，在已加入 Claude 的频道里 @Claude，就可以把活交给它。在线程里标记后，Claude 会在那里发一份清单、持续更新，并在同一线程里给出结果。",
+      "url": "https://claude.com/changelog/claude-tag-in-slack-is-generally-available",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Claude Managed Agents 和 Claude Tag 开始支持 Workload Authorization Grant 公测",
+      "summary": "Anthropic 开发者账号说，Claude Managed Agents 和 Claude Tag 开始支持 Workload Authorization Grant（WAG）公测。这是一项基于 OAuth 的开放标准，由 Anthropic 发起并参与撰写，让智能体用自己的身份、按限定范围访问系统和工具，而不是共用一把 API 密钥。",
+      "url": "https://claude.com/blog/workload-authorization-grant",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "MiniMax 开源 MiniMax Code 的 Agent harness",
+      "summary": "MiniMax Code 官方账号说，他们开源了 MiniMax Code 的智能体运行框架，并附技术报告。仓库写，同一套 M4 模型放进八个主流编程 harness、跑 230 道任务时，高分接近，但每个任务的 token 成本相差近三倍。他们称 MiniMax Code 的质量与 Claude Code 相当，token 少 57%，以 MIT 许可开源。",
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "tag": "MiniMax"
+    },
+    {
+      "title": "Kimi Code 桌面端侧栏加入内置浏览器",
+      "summary": "Kimi 开发者账号说，Kimi Code 桌面端的侧栏加入了内置浏览器，可以在共享视图里查资料，也能切到标注模式，选中页面元素再做精确修改。",
+      "url": "https://x.com/KimiDevs/status/2130504870369390627",
+      "tag": "Kimi"
+    },
+    {
+      "title": "OpenRouter 发布 2026 State of AI：到 11 月，Agent 发出的 token 占 79%",
+      "summary": "OpenRouter 发布 2026 年 State of AI，用平台上 3.1 千万亿 token 回顾这一年。到 11 月，智能体发出的 token 占平台 79%。开放权重模型在 11 月 23 日那一周占 78% 的 token，但闭源权重模型仍拿走近四分之三的花费。从 1 月初到 11 月下旬，付费 token 增长 52 倍，付费花费增长 8.4 倍，平均每 token 价格下降 84%。",
+      "url": "https://openrouter.ai/state-of-ai/2026",
+      "tag": "OpenRouter"
+    },
+    {
+      "title": "Grok Bot 1.9.0 开始推送，聊天里可以保留购物车",
+      "summary": "Eric Zakariasson 说，Grok Bot 1.9.0 开始推送。聊天里可以保留一个购物车，Bot 找到的东西可以加进去，再从一处结账。航班卡片会提前显示行李和改签规则，Connect apps 的布局更干净，更新日志现在放在应用菜单里。",
+      "url": "https://x.com/ericzakariasson/status/2130380212487541032",
+      "tag": "Grok Bot"
+    }
+  ]
+}
