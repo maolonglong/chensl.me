@@ -8,13 +8,21 @@
     <a class="title" href="{{ site.Home.RelPermalink }}">
       <h1>{{ site.Title }}</h1>
     </a>
-    {{ partial "nav.html" . }}
+    <nav>
+      <p>
+        {{- range site.Menus.main }}
+        <a href="{{ .URL }}"{{ if $.IsMenuCurrent .Menu . }} aria-current="page"{{ else if $.HasMenuCurrent .Menu . }} aria-current="true"{{ end }}>{{ .Name }}</a>
+        {{- end }}
+      </p>
+    </nav>
   </header>
   <main>
     {{ block "main" . }}{{ end }}
   </main>
   <footer>
-    {{ partial "footer.html" . }}
+    {{- with partial "feed.html" . }}
+    <p><small>通过 <a href="{{ .RelPermalink }}">RSS</a> 订阅</small></p>
+    {{- end }}
   </footer>
 </body>
 </html>

@@ -10,5 +10,5 @@ description = "Production build into public/"
 run = "hugo build --panicOnWarning --cleanDestinationDir"
 
 [tasks.check]
-description = "Build the fixture site and assert on the output"
-run = "bash scripts/check.sh"
+description = "Build production site and check output"
+run = "hugo build --panicOnWarning --cleanDestinationDir && bash scripts/check-output.sh public"

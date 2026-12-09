@@ -10,23 +10,9 @@
   {{- if reflect.IsImageResourceProcessable . -}}
     {{- $width = .Width -}}
     {{- $height = .Height -}}
-    {{- if eq .MediaType.SubType "webp" -}}
-      {{- $origSize := len $img.Content -}}
-      {{- $entries := slice -}}
-      {{- range slice 720 1440 -}}
-        {{- if gt $img.Width . -}}
-          {{- $resized := $img.Resize (printf "%dx webp" .) -}}
-          {{- if lt (len $resized.Content) $origSize -}}
-            {{- $entries = $entries | append (printf "%s %dw" $resized.RelPermalink .) -}}
-          {{- end -}}
-        {{- end -}}
-      {{- end -}}
-      {{- if $entries -}}
-        {{- $entries = $entries | append (printf "%s %dw" $src .Width) -}}
-        {{- $imgSrcset = delimit $entries ", " -}}
-      {{- end -}}
-    {{- else if ne .MediaType.SubType "gif" -}}
-      {{- $full := .Resize (printf "%dx webp" .Width) -}}
+    {{- if ne .MediaType.SubType "gif" -}}
+      {{- $isWebp := eq .MediaType.SubType "webp" -}}
+      {{- $full := cond $isWebp $img (.Resize (printf "%dx webp" .Width)) -}}
       {{- $fullSize := len $full.Content -}}
       {{- $entries := slice -}}
       {{- range slice 720 1440 -}}
@@ -37,35 +23,22 @@
           {{- end -}}
         {{- end -}}
       {{- end -}}
-      {{- $entries = $entries | append (printf "%s %dw" $full.RelPermalink .Width) -}}
-      {{- $pictureSrcset = delimit $entries ", " -}}
-    {{- end -}}
-  {{- else if eq .MediaType.SubType "svg" -}}
-    {{- with index (findRESubmatch `viewBox=["'][\d.-]+\s+[\d.-]+\s+([\d.]+)\s+([\d.]+)["']` .Content 1) 0 -}}
-      {{- if ge (len .) 3 -}}
-        {{- $width = index . 1 -}}
-        {{- $height = index . 2 -}}
+      {{- if or (not $isWebp) $entries -}}
+        {{- $entries = $entries | append (printf "%s %dw" (cond $isWebp $src $full.RelPermalink) .Width) -}}
+        {{- if $isWebp }}{{ $imgSrcset = delimit $entries ", " }}{{ else }}{{ $pictureSrcset = delimit $entries ", " }}{{ end -}}
       {{- end -}}
     {{- end -}}
   {{- end -}}
 {{- end -}}
-{{- /* The first image is likely above the fold; lazy-loading it would delay rendering. */ -}}
 {{- $isHero := eq .Ordinal 0 -}}
-{{- $loading := cond $isHero "eager" "lazy" -}}
 {{- $sizes := "(max-width: 760px) calc(100vw - 40px), 720px" -}}
-{{- $imgTag := printf `<img src="%s" alt="%s"%s%s%s%s loading="%s"%s decoding="async">` ($src | htmlEscape) (.PlainText | htmlEscape) (cond (ne $imgSrcset "") (printf ` srcset="%s" sizes="%s"` ($imgSrcset | htmlEscape) $sizes) "") (cond (and (not .IsBlock) (ne .Title "")) (printf ` title="%s"` (.Title | htmlEscape)) "") (cond (ne (print $width) "0") (printf ` width="%v"` $width) "") (cond (ne (print $height) "0") (printf ` height="%v"` $height) "") $loading (cond $isHero ` fetchpriority="high"` "") -}}
-{{- $media := $imgTag -}}
-{{- if $pictureSrcset -}}
-  {{- $media = printf `<picture><source type="image/webp" srcset="%s" sizes="%s">%s</picture>` ($pictureSrcset | htmlEscape) $sizes $imgTag -}}
-{{- end -}}
-{{- if .IsBlock -}}
-<figure>
-  {{ $media | safeHTML }}
-  {{- with .Title }}
-  <figcaption>{{ . }}</figcaption>
-  {{- end }}
-</figure>
-{{- else -}}
-{{ $media | safeHTML }}
-{{- end -}}
-{{- /* chomp trailing newline */ -}}
+{{- if .IsBlock }}<figure>{{ end -}}
+{{- if $pictureSrcset }}<picture><source type="image/webp" srcset="{{ $pictureSrcset }}" sizes="{{ $sizes }}">{{ end -}}
+<img src="{{ $src }}" alt="{{ .PlainText }}"
+  {{- with $imgSrcset }} srcset="{{ . }}" sizes="{{ $sizes }}"{{ end }}
+  {{- if and (not .IsBlock) .Title }} title="{{ .Title }}"{{ end }}
+  {{- with $width }} width="{{ . }}"{{ end }}
+  {{- with $height }} height="{{ . }}"{{ end }}
+  {{- if $isHero }} loading="eager" fetchpriority="high"{{ else }} loading="lazy"{{ end }} decoding="async">
+{{- if $pictureSrcset }}</picture>{{ end -}}
+{{- if .IsBlock }}{{ with .Title }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>{{ end -}}
