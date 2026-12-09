@@ -18,9 +18,7 @@
   --code-background-color: #f2f2f2;
   --code-color: #222;
   --blockquote-color: #222;
-  --code-comment: #666;
-  --code-string: #2a5db0;
-  --code-number: #7048b8;
+  --syntax-contrast: black 5%;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -34,9 +32,7 @@
     --code-background-color: #000;
     --code-color: #ddd;
     --blockquote-color: #ccc;
-    --code-comment: #999;
-    --code-string: #8cc2dd;
-    --code-number: #c3b1e1;
+    --syntax-contrast: white 2%;
   }
 }
 
@@ -90,12 +86,11 @@ mark {
   border-radius: 2px;
 }
 
-/* Avoid italicizing citation and address metadata by default. */
-cite, address {
+cite {
   font-style: normal;
 }
 
-sup, sub {
+sup {
   line-height: 0;
 }
 
@@ -134,17 +129,19 @@ code {
 }
 
 pre {
+  font-style: normal;
   line-height: 1.25;
   tab-size: 4;
 }
 
 pre code {
+  font: inherit;
   padding: 0;
   background: none;
 }
 
 .highlight, main > pre {
-  padding: 0.75em 15px;
+  padding: 1px 15px;
   margin-block: 1em;
   background-color: var(--code-background-color);
   color: var(--code-color);
@@ -152,17 +149,26 @@ pre code {
   overflow-x: auto;
 }
 
+main > pre {
+  padding-block: calc(1em + 1px);
+}
+
 .highlight pre {
-  margin: 0;
   overflow-x: auto;
 }
 
 blockquote {
-  margin-inline: 0;
+  font-style: italic;
   padding-left: 20px;
   border-left: 1px solid #999;
   border-left-color: color-mix(in srgb, var(--blockquote-color) 50%, transparent);
   color: var(--blockquote-color);
+}
+
+@media (max-width: 40em) {
+  blockquote {
+    margin-inline: 0;
+  }
 }
 
 blockquote > :first-child {
@@ -171,6 +177,11 @@ blockquote > :first-child {
 
 blockquote > :last-child {
   margin-bottom: 0;
+}
+
+blockquote.alert {
+  margin-inline: 0;
+  font-style: normal;
 }
 
 blockquote.alert .alert-title {
@@ -203,16 +214,6 @@ figcaption {
 
 table {
   width: 100%;
-  border-collapse: collapse;
-}
-
-th, td {
-  padding: 0.25em 0.5em;
-  text-align: left;
-}
-
-th {
-  color: var(--heading-color);
 }
 
 .align-left {
@@ -235,6 +236,7 @@ footer {
 ul.blog-posts {
   list-style-type: none;
   padding: unset;
+  line-height: 1.6;
 }
 
 ul.blog-posts li {
@@ -253,31 +255,72 @@ ul.blog-posts li a:visited {
   color: var(--visited-color);
 }
 
-/* Syntax highlighting: Chroma classes, two accent colors from the site palette. */
-.chroma :is(.c, .ch, .cm, .c1, .cs, .cp, .cpf) {
-  color: var(--code-comment);
+/* Bear's token hues, nudged for contrast against each code background. */
+.chroma :is(.c, .c1, .ch, .cm, .cpf, .cs, .go, .o, .w, .ln, .lnt) {
+  color: color-mix(in srgb, #747474, var(--syntax-contrast));
 }
 
-.chroma :is(.s, .sa, .sb, .sc, .dl, .sd, .s2, .se, .sh, .sx, .s1) {
-  color: var(--code-string);
+.chroma :is(.k, .kd, .kn, .kp, .kr, .cp, .ow, .sa) {
+  color: color-mix(in srgb, #a552b8, var(--syntax-contrast));
 }
 
-.chroma :is(.m, .mb, .mf, .mh, .mi, .il, .mo, .kc) {
-  color: var(--code-number);
+.chroma :is(.s, .s1, .s2, .sb, .sc, .sd, .sh, .sx, .dl, .gi) {
+  color: color-mix(in srgb, #258531, var(--syntax-contrast));
 }
 
-.chroma :is(.k, .kd, .kn, .kp, .kr, .kt) {
+.chroma :is(.m, .mb, .mf, .mh, .mi, .mo, .il, .na, .se, .gp) {
+  color: color-mix(in srgb, #b85900, var(--syntax-contrast));
+}
+
+.chroma :is(.kt, .nb, .bp, .nc, .nn, .sr) {
+  color: color-mix(in srgb, #008089, var(--syntax-contrast));
+}
+
+.chroma :is(.nf, .fm, .gt) {
+  color: color-mix(in srgb, #3475c5, var(--syntax-contrast));
+}
+
+.chroma :is(.kc, .no, .ni, .si, .ss) {
+  color: color-mix(in srgb, #c24f40, var(--syntax-contrast));
+}
+
+.chroma :is(.nd, .nv, .vc, .vg, .vi, .vm, .gu) {
+  color: color-mix(in srgb, #686ac7, var(--syntax-contrast));
+}
+
+.chroma :is(.err, .ne, .gd, .gr) {
+  color: color-mix(in srgb, #cb4644, var(--syntax-contrast));
+}
+
+.chroma :is(.nl, .gh) {
+  color: color-mix(in srgb, #007ab6, var(--syntax-contrast));
+}
+
+.chroma .nt {
+  color: color-mix(in srgb, #008551, var(--syntax-contrast));
+}
+
+.chroma .err {
+  border: 1px solid;
+}
+
+.chroma :is(.c, .c1, .ch, .cm, .cpf, .cs, .ge, .ges, .sd) {
+  font-style: italic;
+}
+
+.chroma :is(.k, .kc, .kd, .kn, .kr, .cs, .ges, .gh, .gp, .gs, .gu,
+            .nc, .nd, .ne, .ni, .nl, .nn, .nt, .ow, .se) {
   font-weight: bold;
 }
 
 .chroma :is(.ln, .lnt) {
   margin-right: 0.4em;
   padding: 0 0.4em;
-  color: var(--code-comment);
   user-select: none;
 }
 
 .chroma .hl {
+  --syntax-contrast: light-dark(black, white) 15%;
   display: block;
   background-color: rgb(128 128 128 / 0.15);
 }
