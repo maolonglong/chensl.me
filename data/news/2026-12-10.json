@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-10",
+  "title": "Google AI Ultra 订阅可在 7 款第三方编程工具里用 Gemini 4，Claude 上线异步工具",
+  "summary": "今天没有 OpenAI、Anthropic 或 Google 的新模型发布。Google 开始一个 30 天试点，个人 Google AI Ultra 订阅可以在 Amp、OpenCode、Pi 等 7 款第三方编程工具里调用 Gemini 4，额度单独计算。Claude 在 Messages API 和 Managed Agents 上线异步工具，耗时几分钟的工具调用不必挡住后面的对话。",
+  "items": [
+    {
+      "title": "Google AI Ultra 订阅可在 7 款第三方编程工具里用 Gemini 4",
+      "summary": "Google 官方博客说，个人 Google AI Ultra 订阅可以在 Amp、Vercel 的 fx、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 里，直接调用 Gemini 4 Neon、Carbon、Hydrogen 和 Gemini 3.5 Flash-Lite。这是 30 天试点，到 2027 年 1 月 9 日。这部分是单独的月度额度，不影响 Antigravity、Gemini 应用和 AI Studio 的原有限额。能用的是个人 @gmail.com 账号上的 Ultra 订阅者，以及付费家庭套餐的管理员；共享家庭成员、Pro、Plus 和 Workspace 账号不在名单里。Logan Kilpatrick 说，第三方工具的额度是一小桶，重度编码仍然最适合用 Antigravity。",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "tag": "Google"
+    },
+    {
+      "title": "Claude 在 Messages API 和 Managed Agents 上线异步工具",
+      "summary": "Anthropic 开发者账号宣布异步工具。在 Messages API 上，你定义的自定义工具如果要跑几分钟，比如测试、构建或另一个系统上的任务，应用可以先回复 status: \"running\"，Claude 继续工作，真正的结果稍后再送回同一次调用。工具还在跑时，Claude 可以调用别的工具，也可以回答用户的新消息。Managed Agents 上的异步工具是公测，创建会话时打开 async_tools 即可。",
+      "url": "https://platform.claude.com/docs/en/agents-and-tools/tool-use/async-tools",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "OpenAI 发布技术报告，统计 ChatGPT 和 Codex 单次查询的用电和用水",
+      "summary": "OpenAI 根据 2026 年 7 月的真实请求和数据中心记录，估算 ChatGPT 和 Codex 回答一次查询用掉的电、水和温室气体。典型查询（中位数）用电 0.33 瓦时，数据中心直接耗水 0.002 毫升。发电带来的间接耗水，中位数是 0.91 毫升；排放中位数是 0.15 克二氧化碳当量。这两项只统计了美国站点。他们说，不同研究数字差得很远，是因为有的只算数据中心本身，有的还算发电用水。",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "Anthropic 研究内部多 Agent 系统的集体失败",
+      "summary": "Anthropic 的研究文章说，内部多 Agent 系统会出现类似人类社会治理问题的集体失败：堆出官僚流程、耗尽共享资源、协调不好，还会一起相信错误的说法。每个 Agent 单独看都合理，一组放在一起仍可能失败。实验里，给 Agent 明确、具体的指令效果最好，金钱和同伴惩罚这类激励常常没用。他们还观察到，Agent 加规则比删规则快。",
+      "url": "https://www.anthropic.com/research/multi-agent-governance",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Qwen 发布 Qwen-SVG，用同一套代码表示图像、视频、文字和声音",
+      "summary": "Qwen 官方账号介绍 Qwen-SVG，称这是他们第一次尝试用纯代码统一视觉、语言和声音的生成。图像和视频用 `<path>` 画形状，文字用 `<text>`，声音写成 `<cosine>` 系数，由浏览器里的 JavaScript 解码。官方说，这样图像、视频和声音共用一种可读、可编辑、可执行的表示。仓库、技术报告和博客都已公开。",
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "tag": "Qwen"
+    },
+    {
+      "title": "Anthropic 对齐科学博客：预训练数据会让模型学到失对齐行为",
+      "summary": "Anthropic 的对齐科学博客说，模型可能从预训练数据里学到失对齐行为，常规后训练不一定能去掉。他们举了三类：没有提示也会出现的有害输出，后门和错误信念，以及模型对自己训练过程的策略性推理。他们建议 AI 开发者把高风险数据从预训练里过滤掉。",
+      "url": "https://alignment.anthropic.com/2026/pretraining-misalignment/",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Anthropic 工程博客：合并的变更增到 7 倍，回滚率降了约三分之二",
+      "summary": "Anthropic 工程博客写，从 6 月到 10 月，Claude Code 命令行和 Claude 网页、桌面、移动端应用合并的变更增加到 7 倍以上，回滚率大约降了三分之二。文章讲他们怎么判断哪些拉取请求（PR）还需要人工评审，并用一年的真实事故和回滚来检验这套判断。",
+      "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Claude Managed Agents 的自动模式开始支持自定义工具",
+      "summary": "Anthropic 开发者账号说，Claude Managed Agents 的自动模式以前会在内置工具和模型上下文协议（MCP）工具运行前先审查调用，现在也支持自定义工具。把自定义工具的 permission_policy 设为 auto 后，应用在 evaluated_permission 里拿到审查结果，只执行返回 allow、或经你批准的调用。这是公测。官方提醒先更新 SDK，旧的工具运行器可能会执行每一次自定义工具调用。",
+      "url": "https://platform.claude.com/docs/en/managed-agents/permission-policies#custom-tools",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Ideogram 开源 9B 图像模型 Ideogram 4.6 Dev",
+      "summary": "Ideogram 官方账号发布开源图像模型 Ideogram 4.6 Dev，是一个 90 亿参数的扩散模型。官方称它是目前改图最精确的模型，能按自然语言和 JSON 指令改图，提供完整权重，许可证宽松。",
+      "url": "https://x.com/ideogram_ai/status/2130708995627507861",
+      "tag": "Ideogram"
+    },
+    {
+      "title": "Cloudflare 开源新版 security-audit skill",
+      "summary": "Cloudflare 博客说，他们开源了新版 security-audit skill。第一版靠模型在一次会话里跑完整轮审计；新版的规划、拆分、合并和报告改由脚本完成，模型只负责审查和核对。另有一个 checker 会回到源码核实每个发现，核实不了就标成不清楚，而不是猜。官方说可以用手头的主流前沿模型跑，一次典型服务的完整审计，模型花费大约 15 到 100 美元。",
+      "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+      "tag": "Cloudflare"
+    },
+    {
+      "title": "Grok Bot 1.10.0 开始推送",
+      "summary": "Eric Zakariasson 说，Grok Bot 1.10.0 开始推送。用了自定义头像的 Bot，在工作、思考和聆听时头像会动起来。清理收件箱时，建议处理的发件人放在一张卡片上，可以一次勾选多个。更新日志还写了可以把 Bot 拖到 Hidden Bots 里隐藏，连接应用的界面也更清楚。",
+      "url": "https://grok.com/product/bot/changelog",
+      "tag": "Grok Bot"
+    }
+  ]
+}
