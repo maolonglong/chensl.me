@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-11",
+  "title": "Google 发布两款语音转文字模型 Gemini Transcribe 1 和 Gemini Transcribe Live 1，Claude Duet 结束研究预览",
+  "summary": "Google 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1，分别面向实时转写和最长 8 小时的录音。Claude Duet 结束研究预览，在 150 多个国家对 Pro、Max、Ultra 和 Team 开放。OpenAI 介绍 GPT-6.2 Astra 从冷冻电镜原始图像重建蛋白质结构。",
+  "items": [
+    {
+      "title": "Google 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1",
+      "summary": "Google 官方博客说，Gemini Transcribe Live 1 做实时流式转写，面向语音智能体（Agent）和嘈杂的电话线路，支持 88 种语言。Gemini Transcribe 1 处理最长 8 小时的预录音频，提供逐词时间戳；15 分钟以内的录音可识别最多 8 位说话人。两款都能加入最多 1000 个自定义词，已在 Google AI Studio 和 Gemini API 开放，并会用于 Gemini 应用和 YouTube。博客写，Gemini Transcribe Live 1 在 Voice Arena 的流式词错误率和实体准确率上排第一。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "tag": "Google"
+    },
+    {
+      "title": "Claude Duet 结束研究预览",
+      "summary": "Claude 更新日志说，主动型工作智能体（Agent）Claude Duet 结束研究预览，没有候补名单。它会查看已连接的邮件和日历，不等用户开口就接手任务。现在在 iOS、Android、Mac 和网页上，向 Pro、Max、Ultra 和 Team 订阅者开放，欧洲经济区、英国和瑞士除外。Team 方案默认 12 月 17 日打开，所有者可以提前打开或保持关闭。Anthropic 开发者账号说，Duet 可以新建 Claude Code 会话，也可以给正在运行的会话发消息。10 月 22 日的公开新闻报过它的研究预览，这次是正式开放。",
+      "url": "https://claude.com/changelog/claude-duet-out-of-research-preview",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "OpenAI 介绍 GPT-6.2 Astra 从冷冻电镜数据重建分子结构",
+      "summary": "OpenAI 说，GPT-6.2 Astra 能从冷冻电镜（cryo-EM）的原始影像重建密度图，并根据给定的密度图和蛋白质序列搭建原子模型。它自己写代码做分析，没有依赖 RELION 或 Coot 这类专用软件。部分数据集几小时就能完成，这类分析通常要几周。OpenAI 和 Ligo Biosciences 一起做了 CryoAnalysisBench，包含 100 道任务，覆盖图谱重建、原子模型搭建和局部分辨率提升。",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "Google DeepMind 发布 AlphaFold Kinome",
+      "summary": "Google DeepMind 发布 AlphaFold Kinome，基于 AlphaFold 3，预测激酶如何给目标蛋白加上磷酸标记，从而打开或关闭这些蛋白上的信号开关。DeepMind 和欧洲分子生物学实验室的欧洲生物信息研究所（EMBL-EBI）一起，在 AlphaFold Database 公开了人类和五种模式生物、超过 1.5 亿条激酶信号预测，并提供用于 Google Antigravity 的 AlphaFold Kinome Science Skill。",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "tag": "Google"
+    },
+    {
+      "title": "Anthropic 更新 8 月风险报告里的两项评估",
+      "summary": "Anthropic 更新了 8 月风险报告中的两项评估。对齐带来的灾难性风险仍评为「低」，但比 8 月高。他们说，这次调整不是因为内部事故，而是当前最好的内部模型比 8 月报告覆盖的模型强很多，评估更难有把握。用 AI 自动做研发的风险从「低」改为「不确定」：他们说还不能确定风险仍是低，但评为「中」或「高」又言过其实。模型还不能完全从零训练出下一代，但已经出现模型自己从头做出、可以直接用于生产的改进。",
+      "url": "https://www.anthropic.com/news/risk-report-updates",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "ChatGPT 和 Codex 的网页、桌面端简化界面",
+      "summary": "OpenAI 产品设计 Ed Bayes 说，当天 ChatGPT 和 Codex 的网页和桌面端做了一批简化，包括视觉设计和信息架构。最近记录开始包含页面和幻灯片这类产物，左侧栏可以完全自定义，对话界面也做了清理。",
+      "url": "https://x.com/edbayes/status/2131080065643667891",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "Claude 上线统一的更新日志",
+      "summary": "Claude 官方账号说，Claude 现在有统一的更新日志，汇总 Claude 应用、Claude Code 和 Claude 平台的变化。可以按产品或发布阶段筛选，也可以订阅 RSS。",
+      "url": "https://claude.com/changelog",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Pi 背后的 Earendil 推出 Radius 会员",
+      "summary": "Earendil 说，Radius 结束 alpha，开始提供会员。Radius 是 Pi 的可选付费扩展，第一个产品是推理服务，由 OpenRouter 协助提供。会员每月 15 到 195 美元，可在 Pi 里使用一组精选的语言、图像和决策模型，每花 5 美元送 1 美元用量。",
+      "url": "https://earendil.com/posts/radius/",
+      "tag": "工具"
+    },
+    {
+      "title": "GitHub Copilot 公测程序化工具调用",
+      "summary": "GitHub 更新日志说，GitHub Copilot 命令行、Copilot 应用、Visual Studio Code 和 Copilot SDK 可以选择性打开程序化工具调用，目前是公测，默认关闭。模型可以写一段 JavaScript，通过 run_program 把多次有依赖的工具调用串起来、循环处理条目、过滤大段输出，只把最终结果交回模型。程序在受限的 JavaScript 环境里本地运行，调用仍走原有的权限确认、钩子和沙箱设置。",
+      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot/",
+      "tag": "GitHub"
+    },
+    {
+      "title": "Nous Research 发布 Proof Finder",
+      "summary": "Nous Research 发布 Hermes 插件 Proof Finder，用来自动做 Lean 4 定理证明、找反例，并用多个内核验证。他们说，过去一周用它处理了一批数学、理论计算机科学和天文学里的开放问题，并把证明提交到独立的公开登记处 Palomar 复核。首批十篇论文、Lean 4 证明和可复现流程已经开源。",
+      "url": "https://x.com/NousResearch/status/2131143940719903039",
+      "tag": "Nous Research"
+    },
+    {
+      "title": "LangChain 发布 2027 State of Agent Engineering 报告",
+      "summary": "LangChain 说，2027 State of Agent Engineering 报告调查了 1100 多人。安全第一次超过智能体（Agent）质量，成为智能体进入生产的第一阻碍。76% 的受访者使用现成的智能体运行框架（harness），只有 24% 自己做。用大语言模型当评审（LLM-as-judge）是最常用的评估方法。",
+      "url": "https://x.com/LangChain/status/2131086329073066019",
+      "tag": "LangChain"
+    },
+    {
+      "title": "AI SDK 发布可组合的上下文压缩函数",
+      "summary": "AI SDK 官方账号说，他们发布一组可组合的上下文压缩函数，可以统计 token 用量、总结较早的消息、保持工具调用和结果不被拆开，并在 prepareStep 或自己的智能体（Agent）循环里直接校验结果。",
+      "url": "https://x.com/aisdk/status/2131132617680736649",
+      "tag": "工具"
+    }
+  ]
+}
