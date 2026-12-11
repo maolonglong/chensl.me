@@ -18,6 +18,9 @@
   --code-background-color: #f2f2f2;
   --code-color: #222;
   --blockquote-color: #222;
+  --scrollbar-thumb: #8a8a8a;
+  --scrollbar-track: transparent;
+  --scrollbar-width: thin;
 }
 
 @media (prefers-color-scheme: dark) {
@@ -31,6 +34,15 @@
     --code-background-color: #000;
     --code-color: #ddd;
     --blockquote-color: #ccc;
+    --scrollbar-thumb: #5e7a84;
+  }
+}
+
+@media (prefers-contrast: more) {
+  :root {
+    --scrollbar-thumb: var(--heading-color);
+    --scrollbar-track: var(--background-color);
+    --scrollbar-width: auto;
   }
 }
 
@@ -39,6 +51,8 @@ html {
   text-size-adjust: 100%;
   /* CJK fonts have no italic glyphs; disable fake slanting while allowing genuine Latin italics. */
   font-synthesis-style: none;
+  scrollbar-color: var(--scrollbar-thumb) var(--scrollbar-track);
+  scrollbar-width: var(--scrollbar-width);
 }
 
 body {
@@ -141,7 +155,6 @@ pre code {
 }
 
 .highlight {
-  padding: 1px 15px;
   margin-block: 1em;
   background-color: var(--code-background-color);
   color: var(--code-color);
@@ -149,7 +162,11 @@ pre code {
 }
 
 .highlight pre {
+  margin: 0;
+  padding: 15px;
+  border-radius: inherit;
   overflow-x: auto;
+  scrollbar-width: var(--scrollbar-width);
 }
 
 blockquote {
@@ -197,6 +214,7 @@ figcaption {
 .table-wrapper {
   overflow-x: auto;
   margin-block: 1em;
+  scrollbar-width: var(--scrollbar-width);
 }
 
 table {
