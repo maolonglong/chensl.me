@@ -1,0 +1,78 @@
+/* Bear Blog's token hues, nudged for contrast against each code background. */
+:root {
+  --syntax-contrast: black 5%;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --syntax-contrast: white 2%;
+  }
+}
+
+.chroma :is(.c, .c1, .ch, .cm, .cpf, .cs, .go, .o, .w, .ln, .lnt) {
+  color: color-mix(in srgb, #747474, var(--syntax-contrast));
+}
+
+.chroma :is(.k, .kd, .kn, .kp, .kr, .cp, .ow, .sa) {
+  color: color-mix(in srgb, #a552b8, var(--syntax-contrast));
+}
+
+.chroma :is(.s, .s1, .s2, .sb, .sc, .sd, .sh, .sx, .dl, .gi) {
+  color: color-mix(in srgb, #258531, var(--syntax-contrast));
+}
+
+.chroma :is(.m, .mb, .mf, .mh, .mi, .mo, .il, .na, .se, .gp) {
+  color: color-mix(in srgb, #b85900, var(--syntax-contrast));
+}
+
+.chroma :is(.kt, .nb, .bp, .nc, .nn, .sr) {
+  color: color-mix(in srgb, #008089, var(--syntax-contrast));
+}
+
+.chroma :is(.nf, .fm, .gt) {
+  color: color-mix(in srgb, #3475c5, var(--syntax-contrast));
+}
+
+.chroma :is(.kc, .no, .ni, .si, .ss) {
+  color: color-mix(in srgb, #c24f40, var(--syntax-contrast));
+}
+
+.chroma :is(.nd, .nv, .vc, .vg, .vi, .vm, .gu) {
+  color: color-mix(in srgb, #686ac7, var(--syntax-contrast));
+}
+
+.chroma :is(.err, .ne, .gd, .gr) {
+  color: color-mix(in srgb, #cb4644, var(--syntax-contrast));
+}
+
+.chroma :is(.nl, .gh) {
+  color: color-mix(in srgb, #007ab6, var(--syntax-contrast));
+}
+
+.chroma .nt {
+  color: color-mix(in srgb, #008551, var(--syntax-contrast));
+}
+
+.chroma .err {
+  border: 1px solid;
+}
+
+.chroma :is(.c, .c1, .ch, .cm, .cpf, .cs, .ge, .ges, .sd) {
+  font-style: italic;
+}
+
+.chroma :is(.k, .kc, .kd, .kn, .kr, .cs, .ges, .gh, .gp, .gs, .gu,
+            .nc, .nd, .ne, .ni, .nl, .nn, .nt, .ow, .se) {
+  font-weight: bold;
+}
+
+.chroma :is(.ln, .lnt) {
+  margin-right: 0.4em;
+  padding: 0 0.4em;
+  user-select: none;
+}
+
+.chroma .hl {
+  display: block;
+  background-color: rgb(255 200 0 / 0.2);
+}

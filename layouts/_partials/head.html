@@ -36,6 +36,12 @@
 {{- end }}
 <meta name="twitter:card" content="summary">
 {{- end }}
-{{- with resources.Get "css/main.css" | css.Build (dict "minify" (not hugo.IsDevelopment)) }}
+{{- $cssOpts := dict "minify" (not hugo.IsDevelopment) -}}
+{{- with resources.Get "css/main.css" | css.Build $cssOpts }}
 <style>{{ .Content | safeCSS }}</style>
+{{- end }}
+{{- if strings.Contains .Content `class="chroma"` }}
+  {{- with resources.Get "css/highlight.css" | css.Build $cssOpts }}
+<style>{{ .Content | safeCSS }}</style>
+  {{- end }}
 {{- end }}
