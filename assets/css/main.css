@@ -7,7 +7,7 @@
 :root {
   color-scheme: light dark;
   --width: 720px;
-  --font-main: Verdana, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+  --font-main: Verdana, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
   --background-color: #fff;
   --heading-color: #222;
@@ -51,11 +51,16 @@ body {
   color: var(--text-color);
   line-height: 1.5;
   overflow-wrap: break-word;
+  text-autospace: normal;
 }
 
 h1, h2, h3, h4, h5, h6 {
   color: var(--heading-color);
   text-wrap: balance;
+}
+
+p, blockquote, li {
+  text-wrap: pretty;
 }
 
 a {
@@ -66,6 +71,7 @@ a {
 a:hover {
   text-decoration: underline;
   text-underline-offset: 2px;
+  text-decoration-skip-ink: all;
 }
 
 strong, b {
@@ -115,6 +121,7 @@ code {
   background-color: var(--code-background-color);
   color: var(--code-color);
   border-radius: 3px;
+  text-autospace: no-autospace;
 }
 
 pre {
@@ -123,6 +130,7 @@ pre {
   font-style: normal;
   line-height: 1.25;
   tab-size: 4;
+  text-autospace: no-autospace;
 }
 
 pre code {
