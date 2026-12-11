@@ -68,11 +68,6 @@ a:hover {
   text-underline-offset: 2px;
 }
 
-a:focus-visible, summary:focus-visible {
-  outline: 2px solid currentColor;
-  outline-offset: 2px;
-}
-
 strong, b {
   color: var(--heading-color);
 }
@@ -82,10 +77,6 @@ mark {
   background-color: var(--mark-background-color);
   color: var(--heading-color);
   border-radius: 2px;
-}
-
-cite {
-  font-style: normal;
 }
 
 sup {
@@ -127,6 +118,8 @@ code {
 }
 
 pre {
+  font-family: var(--font-mono);
+  font-size: 0.875em;
   font-style: normal;
   line-height: 1.25;
   tab-size: 4;
@@ -136,19 +129,15 @@ pre code {
   font: inherit;
   padding: 0;
   background: none;
+  border-radius: 0;
 }
 
-.highlight, main > pre {
+.highlight {
   padding: 1px 15px;
   margin-block: 1em;
   background-color: var(--code-background-color);
   color: var(--code-color);
   border-radius: 3px;
-  overflow-x: auto;
-}
-
-main > pre {
-  padding-block: calc(1em + 1px);
 }
 
 .highlight pre {
@@ -167,14 +156,6 @@ blockquote {
   blockquote {
     margin-inline: 0;
   }
-}
-
-blockquote > :first-child {
-  margin-top: 0;
-}
-
-blockquote > :last-child {
-  margin-bottom: 0;
 }
 
 blockquote.alert {

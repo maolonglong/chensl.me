@@ -32,7 +32,8 @@
 {{- end -}}
 {{- $isHero := eq .Ordinal 0 -}}
 {{- $sizes := "(max-width: 760px) calc(100vw - 40px), 720px" -}}
-{{- if .IsBlock }}<figure>{{ end -}}
+{{- $hasCaption := and .IsBlock .Title -}}
+{{- if $hasCaption }}<figure>{{ else if .IsBlock }}<p>{{ end -}}
 {{- if $pictureSrcset }}<picture><source type="image/webp" srcset="{{ $pictureSrcset }}" sizes="{{ $sizes }}">{{ end -}}
 <img src="{{ $src }}" alt="{{ .PlainText }}"
   {{- with $imgSrcset }} srcset="{{ . }}" sizes="{{ $sizes }}"{{ end }}
@@ -41,4 +42,4 @@
   {{- with $height }} height="{{ . }}"{{ end }}
   {{- if $isHero }} loading="eager" fetchpriority="high"{{ else }} loading="lazy"{{ end }} decoding="async">
 {{- if $pictureSrcset }}</picture>{{ end -}}
-{{- if .IsBlock }}{{ with .Title }}<figcaption>{{ . }}</figcaption>{{ end }}</figure>{{ end -}}
+{{- if $hasCaption }}<figcaption>{{ .Title }}</figcaption></figure>{{ else if .IsBlock }}</p>{{ end -}}

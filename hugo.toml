@@ -4,6 +4,7 @@ title = '~chensl'
 timeZone = 'Asia/Shanghai'
 hasCJKLanguage = true
 enableRobotsTXT = true
+disableHugoGeneratorInject = true
 disableKinds = ['taxonomy', 'term']
 
 [params]
