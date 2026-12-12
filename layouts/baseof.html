@@ -21,8 +21,9 @@
   </main>
   <footer>
     {{- with partial "feed.html" . }}
-    <p><small>通过 <a href="{{ .RelPermalink }}">RSS</a> 订阅</small></p>
+    <p><small>通过 <a href="{{ .RelPermalink }}">RSS</a> {{ cond (eq $.Section "news") "订阅 AI News" "订阅博客" }}</small></p>
     {{- end }}
+    灵感来自 <a href="https://bearblog.dev/" lang="en">Bear <span aria-hidden="true">ʕ•ᴥ•ʔ</span></a>
   </footer>
 </body>
 </html>

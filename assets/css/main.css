@@ -237,6 +237,11 @@ footer {
   text-align: center;
 }
 
+/* CJK fallback fonts can make the bear's eyes full-width. */
+footer [lang="en"] {
+  font-family: Verdana, sans-serif;
+}
+
 ul.blog-posts {
   list-style-type: none;
   padding: unset;
