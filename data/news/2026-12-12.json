@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-12",
+  "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra，Thinking Machines 放出 Inkling 2 Mini Base",
+  "summary": "OpenAI 发布新旗舰 GPT-6.3 Astra，首次能直接理解音频和视频，新增可连续工作数小时的 persistent mode，Plus、Pro、Business 的用量提到 6.2 Astra 的 3 倍。Artificial Analysis 把它排在智能指数第二。Thinking Machines 放出未经后训练的 Inkling 2 Mini Base，Devin Bots 可以控制用户自己的电脑。",
+  "items": [
+    {
+      "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra",
+      "summary": "OpenAI 发布新旗舰 GPT-6.3 Astra，已在 ChatGPT 和 Codex 向 Plus、Pro、Business、Edu 和 Enterprise 用户推出，应用程序接口（API）模型名为 gpt-6.3-astra。OpenAI 说，它在 Terminal-Bench 4.1 上高于 Gemini 4 Neon 和 Claude Fable 5.2，单任务成本约为 Fable 的十分之一。它第一次能直接处理音频，也能理解视频里的动作和声音。新增的 persistent mode 可以在 Codex 设置里打开，让模型在一个请求上连续工作几小时，有时超过一天。Plus、Pro、Business 使用它的用量是 GPT-6.2 Astra 的 3 倍；API 价格不变，每百万 token 输入 8 美元、缓存输入 0.40 美元、输出 40 美元，标准模式和快速模式的服务速度提高 25%。",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "Artificial Analysis 把 GPT-6.3 Astra 排在智能指数第二",
+      "summary": "第三方评测机构 Artificial Analysis 说，GPT-6.3 Astra 在最高推理档位下，智能指数（Intelligence Index）得 64 分，比 GPT-6.2 Astra 高 2 分，只比第一名 Claude Fable 5.2 的 65 分低 1 分，高于 Gemini 4 Neon 的 62 分。最高档位下每个任务成本约 6.13 美元，Fable 5.2 约 26.54 美元。persistent 模式下得 63 分，介于 xhigh 和 max 之间，成本约为最高档位的 3 倍。它也指出弱点：幻觉率比 GPT-6.2 Astra 高 5 个百分点，到 64%。",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "GPT-6.3 Astra 当天进入多家编程工具",
+      "summary": "GPT-6.3 Astra 发布当天，Pi v1.10.0 已支持通过 openai 和 openai-codex 两种方式使用它。GitHub 说它已在 GitHub Copilot 应用、命令行和 Visual Studio Code 正式可用；早期测试里，它在终端任务上与 GPT-6.2 Astra 持平或更好，用的 token 和步骤明显更少。Cognition 说它已在 Devin 可用，在 FrontierCode 2.0 上得 44.1%，与 GPT-6.2 Astra 持平，成本约为其四分之三。Grok Build 也已上线它，价格为每百万 token 输入 8 美元、输出 40 美元。Amp 的 sqs 转述 Nicolay Gerold 的评价，说它在 Amp 里可能是目前最好的模型，并可以用 ChatGPT 订阅的用量在 Amp 里免费用。",
+      "url": "https://x.com/github/status/2131552150849536035",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "Thinking Machines 放出开源基础模型 Inkling 2 Mini Base",
+      "summary": "Thinking Machines Lab 放出 Inkling 2 Mini Base。它是 Inkling 2 Mini 做后训练之前的基础检查点，只会接着提示词往下续写，不会像助手那样对话。Thinking Machines 说，放出它是为了让外界低成本地研究训练过程如何塑造模型的性格和对齐。权重开放，已在 Hugging Face 和 Tinker 上提供。11 月 21 日的公开新闻报过 Inkling 2 Mini，这次是它的基础版。",
+      "url": "https://thinkingmachines.ai/news/inkling-2-mini-base/",
+      "tag": "Thinking Machines"
+    },
+    {
+      "title": "Devin Bots 可以控制用户自己的电脑",
+      "summary": "Cognition 说，原本只在云端运行的 Devin Bots，现在可以控制用户自己的机器，比如笔记本电脑、GPU 或 Modal 容器，让 Devin Bot 设置一个 outpost 即可。Devin 文档说，outpost 是一组在用户自己机器上执行的会话队列；推理和规划仍在 Devin 云端，命令执行、文件修改和仓库访问在用户的机器上进行，机器只建立向外的连接。",
+      "url": "https://x.com/cognition/status/2131434978521055640",
+      "tag": "Cognition"
+    },
+    {
+      "title": "Google Research 宣布完整证明布尔函数的对称 q 稳定性猜想",
+      "summary": "Google Research 宣布，完整证明了布尔函数的对称 q 稳定性猜想，覆盖 q 在 1/2 到 9 之间的整个范围，以及 -1 到 1 之间的所有相关系数，证明经过形式化验证。他们说，这是由一种智能体（Agent）变体和专家合作、借助 Gemini 4 Neon 完成的。",
+      "url": "https://x.com/GoogleResearch/status/2131446601986240587",
+      "tag": "Google"
+    },
+    {
+      "title": "Google DeepMind 发布两个缓解电网拥堵的模型",
+      "summary": "Google DeepMind 发布 CANOS-PST 和 CANOS-Switch 两个机器学习模型，用来帮电网调度员缓解输电拥堵，也就是线路容量不够、电力送不到需要的地方。DeepMind 说，在基于真实网络的模拟里，两个模型能在毫秒级找到绕开瓶颈的输电路线，比常规方法快几个数量级，也不依赖调整发电这类成本较高的做法。",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "tag": "Google"
+    },
+    {
+      "title": "Claude 状态页改用请求成功率计算可用时间",
+      "summary": "Claude 更新日志说，Claude 状态页的可用时间改为按成功请求的比例计算，不再按公布的事故计算，并按 Claude 应用程序接口（API）的各模型类别、claude.ai 和 Claude Code 分开显示。",
+      "url": "https://x.com/ClaudeDevs/status/2131425756920304017",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Unsloth 支持在本地训练 GGUF 模型",
+      "summary": "Unsloth 说，现在可以在本地训练和微调 GGUF 模型，用 LoRA 做微调。它的文档写，借助内存和固态硬盘卸载，Qwen4-35B-A3B 的 UD-Q4_K_XL 量化版用 8GB 显存就能训练，前提是内存至少 32GB；更大的 GGUF，比如 DeepSeek-V4.1-Flash，也能在较小的显卡上训练。支持 NVIDIA、AMD 和 CPU。",
+      "url": "https://unsloth.ai/docs/get-started/fine-tuning-llms-guide/gguf-training",
+      "tag": "工具"
+    },
+    {
+      "title": "Grok Bot 1.11.1 上线 Point and Chat",
+      "summary": "Grok Bot 更新日志显示，1.11.1 于 12 月 11 日发布。在 macOS 上，Point and Chat 可以从菜单栏或快捷键打开，选中屏幕上的内容，比如一段 Slack 会话、表格里的一张表或日历上的一天，直接就这个内容提问或开始干活。这次更新还让 Pages 可以加入交互式街道地图，可以在聊天里开关购买自动批准，Bot 也能直接修改指定的 Google Slides。",
+      "url": "https://grok.com/product/bot/changelog",
+      "tag": "Grok Bot"
+    },
+    {
+      "title": "Capy 发布 Captains v2",
+      "summary": "Capy 发布 Captains v2，已在 Capy 0.12.0 上线。聊天界面重做，加入表情回应、回复和内联决策；官方说 diff 显示快了 61%，滚动快了 57%，Mac 串流达到 60 帧，电脑操作快了 7 倍，Drives 容量为 1 TB，并新增 Design Mode 和内联标注。",
+      "url": "https://x.com/capydotai/status/2131523494227890394",
+      "tag": "Capy"
+    }
+  ]
+}
