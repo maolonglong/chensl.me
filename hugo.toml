@@ -36,10 +36,20 @@ name = 'AI News'
 pageRef = '/news'
 weight = 30
 
+[markup.goldmark.extensions]
+# Extras distinguishes ~subscript~ from ~~deleted text~~.
+strikethrough = false
+
 [markup.goldmark.extensions.cjk]
 enable = true
 eastAsianLineBreaks = true
 escapedSpace = true
+
+[markup.goldmark.extensions.extras]
+delete.enable = true
+mark.enable = true
+subscript.enable = true
+superscript.enable = true
 
 [markup.goldmark.extensions.passthrough]
 enable = true
