@@ -122,6 +122,10 @@ main {
   line-height: 1.75;
 }
 
+.post-title {
+  line-height: 1.5;
+}
+
 time {
   font-family: var(--font-mono);
   font-size: 0.9375rem;
