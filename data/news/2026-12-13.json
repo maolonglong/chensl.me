@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-13",
+  "title": "OpenAI 数学仓库新增 12 篇手稿，Gemini Notebook 换上 Gemini 4",
+  "summary": "今天没有 OpenAI、Anthropic 或 Google 的新模型发布。OpenAI 的数学仓库新增 12 篇由内部模型产出的手稿，涉及 abc 猜想和扩展黎曼猜想等。Gemini Notebook 换上 Gemini 4 推理模型，Google 称幻觉减少了 93%。Arena 按真实 Agent 会话把 GPT-6.3 Astra 排在 Agent Arena 第二。",
+  "items": [
+    {
+      "title": "OpenAI 数学仓库新增 12 篇手稿，涉及 abc 猜想和扩展黎曼猜想",
+      "summary": "OpenAI 研究员 Dan Roberts 发帖说，数学仓库有了「超越性的更新」。仓库的更新记录写，这次新增 12 篇手稿：8 篇研究超越数，3 篇处理丢番图问题，其中一篇给出 abc 猜想里整数三元组的显式上界；另有一篇称，任意数域的 Dedekind zeta 函数的非平凡零点都在临界线上，取有理数域时就是黎曼猜想。仓库说明写，这些手稿由一个未具名的内部 OpenAI 模型产出，结果处在不同的验证阶段，并非都有 Lean 形式化证明。11 月 25 日的公开新闻报过这个仓库里关于矩阵乘法指数的预印本，这次是新一批手稿。",
+      "url": "https://github.com/openai/math/blob/main/history.md#december-12-2026",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "Arena：GPT-6.3 Astra 在 Agent Arena 排第二",
+      "summary": "模型评测平台 Arena 根据 3.4K 次真实智能体（Agent）会话打分，GPT-6.3 Astra（Max）得 1,385 分，在 Agent Arena 排第二，比 GPT-6.2 Astra 的第 13 名高 154 分，也高于 Claude Opus 5.5 的 1,361 分，只比第一名 Claude Fable 5.2 低 46 分。它每个任务的应用程序接口（API）成本中位数是 4.00 美元，Fable 5.2 是 10.99 美元。Arena 还估算，200 美元的 ChatGPT Pro 订阅用 GPT-6.3 Astra 每月能跑约 2,650 个任务，用 GPT-6.2 Astra 约 982 个。12 月 12 日的公开新闻报过第三方评测机构 Artificial Analysis 把它排在智能指数第二，这次是另一项排名。",
+      "url": "https://x.com/arena/status/2131844160198148415",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "Amp 支持 GPT-6.3 Astra 的 Persistent 模式",
+      "summary": "Amp 的 Thorsten Ball 说，现在可以在 Amp 里用 GPT-6.3 Astra 的 Persistent 模式。目前只能用应用程序接口（API）密钥，订阅用户暂时用不了，Amp 正在和 OpenAI 谈。他的解释是，模型现在知道自己在一件事上花了多久，让它优化性能 2 小时，它会一直做到时间到。他让模型在 6 小时内减少代码行数、不删功能，模型跑满 6 小时，删掉了 8 万行代码；对照的普通会话，他中途催了 3 次。",
+      "url": "https://x.com/thorstenball/status/2132006670649758088",
+      "tag": "Amp"
+    },
+    {
+      "title": "Gemini Notebook 换上 Gemini 4 推理模型",
+      "summary": "Google 官方博客说，Gemini Notebook 换上最新的 Gemini 4 推理模型。Google 称，幻觉总数减少了 93%，引用更准确，引用次数增加 21%；在覆盖日常工作和学习场景的评测 NotebookBench 上，Gemini 4 的回答近十次里有九次比 Gemini 3 更受偏好。回答完成速度快了 13%，复杂查询快了 33% 以上。它现在能一次处理最多 600 个来源，并根据表格里的数字做计算；如果回答到一半断网或关掉页面，也会在后台继续完成。新增的开关可以完全关掉网页搜索，让回答只依据上传的文件。这些升级面向 Google AI 订阅用户推出，关掉网页搜索的开关对所有人开放。",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/better-quality-speed-gemini-notebook/",
+      "tag": "Google"
+    },
+    {
+      "title": "GitHub Copilot 公测程序化调用决策模型",
+      "summary": "GitHub 更新日志说，GitHub Copilot 的软件开发工具包（SDK）和各个客户端，现在可以在公测中程序化调用决策模型。这类模型一次回答结构化的是非、多选或打分问题，并给出各选项的概率，适合分类和路由。通过 SDK 的 decisions.ask，一次请求最多可以就同一段上下文问 32 个问题；命令行可以用 copilot -p 加上 --decision 选项调用。所有 Copilot 方案都能用，但它们不会出现在交互式的模型选择列表里。",
+      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk/",
+      "tag": "GitHub"
+    },
+    {
+      "title": "Perplexity 和 Computer 上线 GPT-6.3 Astra",
+      "summary": "Perplexity 说，GPT-6.3 Astra 已在 Perplexity 和 Computer 上线，Max 和 Enterprise Max 订阅用户可在网页、手机和桌面端使用。Perplexity 称，它在自家 WANDR 基准上得 84.6%，每个任务 3.13 美元，比 GPT-6.2 Astra 高 6.7 分，成本不到一半。",
+      "url": "https://x.com/perplexity_ai/status/2131846009944994275",
+      "tag": "Perplexity"
+    },
+    {
+      "title": "Browser Use 发布浏览器 Agent 安全基准",
+      "summary": "Browser Use 发布 Browser Agent Security Bench，用假结账页测试 12 个浏览器智能体（Agent）会不会填入信用卡。他们说，Kimi K3.1 6 次全部照填，Grok 4.7 在 31% 的攻击里上当，Claude Opus 5.5、GPT-6.3 Astra 和 Gemini 4 Neon 一次都没上当。",
+      "url": "https://x.com/browser_use/status/2131930012542513257",
+      "tag": "Browser Use"
+    },
+    {
+      "title": "Meta 的 Mini-Frontier-Lab 基准测试 Agent 能否自动做 AI 研究",
+      "summary": "alphaXiv 介绍 Meta 的新基准 Mini-Frontier-Lab，用 29 个真实的 AI 研究任务测试智能体（Agent），包括大规模模型训练、强化学习和在 8 张 GPU 上的推理优化。其中还有一条完整流程，要求智能体从头训练一个大语言模型，依次经过预训练、中间训练、监督微调、强化学习和基于人类反馈的强化学习（RLHF），中途没有人工介入。8 个前沿智能体里，最好的在这 29 道任务上通过率只有 3.4%。",
+      "url": "https://www.alphaxiv.org/abs/2612.17333",
+      "tag": "Meta"
+    },
+    {
+      "title": "badlogicgames 谈 Agent 时代的系统设计",
+      "summary": "badlogicgames 说，最近两个月他做的系统设计决定比以往任何时候都多。他认为当前最强的模型给出的设计初看还行，但项目只要超出增删改查的规模，就会堆出互相纠缠的代码。他找到的办法是认真设计系统的基础构件，并强制模型使用这些构件。他也反对事先写大量设计文档把一切规划好，主张快速迭代、失败后再重新设计。",
+      "url": "https://x.com/badlogicgames/status/2131828873130279236",
+      "tag": "工具"
+    },
+    {
+      "title": "T3 Code 发布 0.1.16",
+      "summary": "Theo 汇总了 T3 Code 0.1.16 的改动，说 4 天里有 1,306 处改动，143 位贡献者参与。新增的功能包括跨项目和机器的线程分组、独立窗口、子智能体（Agent）面板，以及 Codex、Claude、Pi 和 OpenCode 的后台压缩；他说在 Codex 测试里，压缩造成的停顿从 7 到 8 秒降到约 20 毫秒。GPT-6.3 Astra 成为默认的 Codex 模型。",
+      "url": "https://x.com/theo/status/2131866365023965508",
+      "tag": "工具"
+    },
+    {
+      "title": "Grok Bot 能看到餐厅的实时空位",
+      "summary": "Grok Bot 官方账号说，Grok Bot 现在能看到餐厅的实时空位，可以查看照片、评价和营业时间，并一键订位。",
+      "url": "https://x.com/bot/status/2131832930519711874",
+      "tag": "Grok Bot"
+    }
+  ]
+}
