@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-14",
+  "title": "DeepSeek 发布 DeepSeek-V4.1-Flash-1214，Claude Code 的 VS Code 插件能查看终端输出",
+  "summary": "今天没有 OpenAI、Anthropic 或 Google 的新模型发布。DeepSeek 把 V4.1 Flash 更新到 1214 版，网页端、App 和 API 同步切换，价格不变，权重以 MIT 许可证开放。SemiAnalysis 实测 GPT-6.3 Astra 的可用额度确实是早期 Astra 的 3 倍。Claude Code 的 VS Code 插件可以直接查看集成终端里最近的命令和输出。",
+  "items": [
+    {
+      "title": "DeepSeek 发布 DeepSeek-V4.1-Flash-1214",
+      "summary": "DeepSeek 更新日志说，V4.1 Flash 更新到 DeepSeek-V4.1-Flash-1214，官方网页端、App 和应用程序接口（API）已同步换成新模型，API 调用方式和价格不变，仍用 deepseek-flash 访问。官方说新版全面提升智能体（Agent）能力，重点加强长程复杂任务。模型卡写，Terminal-Bench 4.1 从上一版 1017 的 39.2 升到 61.1，OSWorld V2.1 从 74.9 升到 83.3。在总输出长度与前代相近的情况下，新模型靠并行工具调用减少等待工具返回的次数，缩短完成任务的总耗时。自动电脑操作（Computer Use）能力可以在 DeepSeek Harness、Codex、Claude Code 和 OpenCode 等框架里调用。权重以 MIT 许可证放在 Hugging Face。",
+      "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+      "tag": "DeepSeek"
+    },
+    {
+      "title": "SemiAnalysis 实测 GPT-6.3 Astra 的可用额度是早期 Astra 的 3 倍",
+      "summary": "SemiAnalysis 说，OpenAI 称 GPT-6.3 Astra 的用量是早期 Astra 模型的 3 倍，他们实测下来确实是 3 倍。按应用程序接口（API）价格折算，200 美元的 ChatGPT Pro 月额度现在约值 10,474 美元的 GPT-6.3 Astra，是订阅价的 52 倍；用 GPT-6.2 Astra 时约 3,538 美元。他们把这个数和 Google AI Ultra 用 Gemini 4 Neon 的约 10,436 美元、Claude Ultra 用 Opus 5.5 的约 11,726 美元放在一起比较。12 月 12 日的公开新闻报过 OpenAI 说用量提到 3 倍，这次是第三方实测。",
+      "url": "https://x.com/SemiAnalysis_/status/2132309660434571639",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "Claude Code 的 VS Code 插件可以查看集成终端",
+      "summary": "Claude 更新日志说，在 VS Code 扩展里，现在可以问 Claude 集成终端里最近运行的命令及其输出，以及标签页里打开了哪些文件。问一句构建为什么失败，就不用再把报错复制进提示词。在默认的 Auto、Plan 或 Bypass permissions 模式下，Claude 查询时可能不先询问；在 Manual 或 Accept edits 模式下会先询问。可以用权限规则要求每次查询都先经用户批准，也可以关掉对终端命令或打开标签页的访问。第三方提供商或关闭遥测等部分环境不能用。",
+      "url": "https://claude.com/changelog/vs-code-reads-terminal-and-tabs",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Antigravity CLI 的后台任务日志会每秒整份重写",
+      "summary": "Google 的 Antigravity CLI 仓库里，Issue #1641 报告，后台运行的命令输出文件不是往末尾追加，而是大约每秒被截断并整份重写一次。报告者在 1.5.11 版、Linux 上测到，一个 25 MB 的日志在约 3.5 小时里写出了 287 GB。这个 Issue 于 11 月 18 日打开，目前仍未关闭；今天有人在 X 上讨论它，并提到社区做的临时防护插件。",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
+      "tag": "Google"
+    },
+    {
+      "title": "MiniMax 的订阅都能用 DeepSeek Flash",
+      "summary": "MiniMax Code 官方账号说，DeepSeek Flash 已加入所有 MiniMax 订阅。在 MiniMax Code 里，可以让 M4 负责协调，让 Flash 做具体的活。官方称，常规开发任务的结果接近只用 M4，token 成本低 72%。",
+      "url": "https://x.com/MiniMax_Code/status/2132124901347909763",
+      "tag": "MiniMax"
+    },
+    {
+      "title": "Amp 复盘一次数据库负载过高导致的故障",
+      "summary": "Amp 发布故障复盘说，前一天的一次部署带了数据库迁移，给一个尚未发布的功能加了触发器，但这个触发器挂在正在使用的表上，效率不高，当时没有出问题。今天北京时间 17:29，欧洲用户带来的负载上升时，又来了一批由智能体（Agent）触发的数据库密集请求，数据库负载越过临界点，连接开始堆积。北京时间 18:05，工程师改进了这个触发器的性能，积压很快清空，几分钟后服务恢复正常。",
+      "url": "https://x.com/AmpCode/status/2132431531033428218",
+      "tag": "Amp"
+    },
+    {
+      "title": "xQc 对着摄像头做了一个翻滚，让 Codex 把动作放进游戏",
+      "summary": "alexmichael 发帖说，xQc 对着摄像头录下自己做闪避翻滚的样子，让 Codex 把这个动作放进他的游戏，几分钟后游戏里的骑士就会翻滚了。poteto 在回复里说这招很聪明，想学过来用。",
+      "url": "https://x.com/alexmichael/status/2132327486491156502",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "Thariq 和 poteto 对怎么用 Agent 做复杂新项目意见不同",
+      "summary": "Thariq 说，用智能体（Agent）做复杂新项目，他会先写详细的规格说明，让模型反过来提问，再做覆盖核心流程的交互式 HTML 原型，然后把这些上下文交给 Agent 一块块实现；如果偏离太多，就推倒重来。他认为从规格说明甚至一句提示词直接一次做完，事后通常会后悔。poteto 回复说，自己喜欢不写规格说明，边做边调整，因为做的过程中才会更清楚自己要什么，所以会尽快做出能实际操作、能给出反馈的东西。",
+      "url": "https://x.com/trq212/status/2132202069406994826",
+      "tag": "工具"
+    },
+    {
+      "title": "HiTw93 用 6 台机器组成家里的 Agent 机群",
+      "summary": "HiTw93 说，过去一个月他把旧笔记本、一台新 Mac mini、ThinkPad 和 NAS 等 6 台机器分工，分别负责交互式编程和评审、全天运行的构建和巡检、界面和真机测试、真实 x64 Windows 测试、Linux 持续集成（CI）等。他说，GitHub Actions 在最初 6 天花了 14.51 美元，原因是私有 macOS runner 按 10 倍分钟计费；把 macOS 和 Linux 的 CI 搬回家以后，之后 3 天只花了 1.68 美元。为了避免多台机器互相冲突，他定了三条规则，比如邮件和 GitHub 只让 Mac mini 一台去碰。",
+      "url": "https://x.com/HiTw93/status/2132134802128355726",
+      "tag": "工具"
+    },
+    {
+      "title": "Vercel 的 zerolang 让 Agent 直接写十六进制机器码",
+      "summary": "Vercel Labs 的 zerolang 仓库写，它是一套开发系统，程序本身就是 x86-64 机器码，直接用十六进制字节编写，没有源语言、编译器、汇编器和链接器。它的前提是整个程序都由智能体（Agent）读写，每次改动都由一个校验器检查整个程序镜像，通过后才接受。目标平台是 Linux x86-64。",
+      "url": "https://github.com/vercel-labs/zerolang",
+      "tag": "工具"
+    },
+    {
+      "title": "Armin Ronacher 谈 Agent 为 Agent 写编程语言",
+      "summary": "Armin Ronacher 在文章 A Language For Nobody 里说，今年早些时候他写过面向智能体（Agent）的编程语言会是什么样，十个月后已经有很多人在尝试这类语言，而且进展快到 Agent 已经开始为 Agent 写语言。他还谈到最近大量代码转向 Rust：Rust 的类型系统和借用检查让 Agent 写出的代码得到更多验证，但编译慢、占用磁盘大的问题，也给更多高并发的 Agent 工作流带来麻烦。",
+      "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+      "tag": "工具"
+    },
+    {
+      "title": "Simon Willison 发布 shot-scraper video",
+      "summary": "Simon Willison 介绍 shot-scraper 命令行工具里的 shot-scraper video 命令，用 YAML 格式描述对网站的一连串操作，同时录下视频。他说，这个格式方便智能体（Agent）先读 shot-scraper video --help 学会写法，再自己编写。",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/",
+      "tag": "工具"
+    }
+  ]
+}
