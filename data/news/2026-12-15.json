@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-15",
+  "title": "OpenAI 发布实时电脑操作功能 Skydive，Google 推出新版 Gemini agent",
+  "summary": "OpenAI 发布 Skydive，可以在 Mac 上用语音或文字实时操作电脑，官方称响应速度比原有的电脑操作功能快 17 到 26 倍。同一天，ChatGPT 把 Chat 和 Work 合并成一个对话界面，Google 推出把问答和后台任务放进一条连续对话的新版 Gemini agent，Claude 上线手机主屏小组件，Claude Code 新增用过去的拉取请求（PR）评测代码评审的 /eval-builder。",
+  "items": [
+    {
+      "title": "OpenAI 发布 Skydive，用语音或文字实时操作 Mac",
+      "summary": "OpenAI 发布 Skydive，在 ChatGPT 和 Codex 的 macOS 桌面版里，用语音或文字告诉它要做什么，它就在电脑上点击、输入和操作应用，过程中可以随时插话调整或叫停。OpenAI 介绍页说，过去的电脑操作是截一张图、做一步、再截一张图，Skydive 改为持续接收整个桌面的实时视频，语音也直接以音频形式输入模型。官方测的是模型看到屏幕变化后做出点击的响应时间，Skydive 比同一模型（GPT-6.1 Terra）配合原有电脑操作快 17 倍（Default 档）或 26 倍（Fastest 档）。在桌面任务基准 OSWorld 2.1 上，两者准确率相近，Skydive 每个任务约 2 分钟，原来约 11 分钟。目前开放给欧洲经济区、英国和瑞士以外的 Pro 用户，以及所有 Business Premium 用户，Windows 版官方说会尽快推出。额度从 ChatGPT 和 Codex 的共用额度里扣，Pro 100 美元档如果全部用在它身上，每周约 5 小时。",
+      "url": "https://openai.com/index/meet-skydive/",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "ChatGPT 把 Chat 和 Work 合并成一个对话界面",
+      "summary": "ChatGPT 官方账号说，Chat 和 Work 合并成一个界面。在同一个对话里，可以从随口提问切换到建网站、做幻灯片或在网上办事。Instant 模式下，遇到较复杂的任务，ChatGPT 会自动提高推理强度，也可以用滑块选择想得有多深；提高推理强度后，任何模型都能用 ChatGPT 内置的浏览器，并在云端创建或编辑文件。ChatGPT 和 Codex 从此共用一份额度，Instant 的文字聊天不限量，也不计入额度。今天先推给 Pro 用户，Plus 和 Business 用户本周晚些时候跟上。",
+      "url": "https://x.com/ChatGPT/status/2132537083780825269",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "Google 推出新版 Gemini agent，问答和后台任务放在一条连续对话里",
+      "summary": "Google 博客说，新版 Gemini agent 在 Gemini 左侧菜单新增 Agent 标签，随口问的问题、进行中的计划和交给它后台处理的事情都在同一条连续对话里。它每天早上会在对话里发一份简报，汇总当天的重点、日程冲突和收件箱里的更新，平时只在有要紧事时提醒，比如未付的账单或重复预订。它可以一次接手多项任务，比如查价格、给商家打电话、用 Google Pay 结账，用户能实时看到进度并随时接手。Gemini Live 也能边聊边处理多项任务，挂断后交代的任务会继续执行。新 agent 今天起在美国、加拿大、澳大利亚和韩国的手机、网页、macOS 和 Windows 上免费推送；Gemini Live 的新功能在 Android 和 iOS 上面向全球推送，支持 70 多种语言。",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+      "tag": "Google"
+    },
+    {
+      "title": "Claude Code 新增 /eval-builder，用过去的 PR 评测代码评审",
+      "summary": "Claude Code 文档说，/eval-builder 会从仓库的 Git 历史里找出引入了 bug、后来又被修复的拉取请求（PR），存成测试集，再对这些 PR 按合并时的样子运行 /code-review，看评审能抓到哪些 bug。如果评审漏了 bug，可以往 REVIEW.md 加一条规则再跑一遍，看规则有没有起作用。它也能测试 Claude Approvals 的自定义分类器。目前是公测，需要 Claude 订阅，不支持应用程序接口（API）密钥，需要 Claude Code v2.1.346 或更新版本。",
+      "url": "https://code.claude.com/docs/en/eval-builder",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Claude 可以按描述生成手机主屏小组件",
+      "summary": "Claude 官方文章说，在 iPhone、iPad 和 Android 上，可以告诉 Claude 想在主屏上看到什么、长什么样，由它生成小组件，比如下一个会议的要点、发布倒计时和剩下的待办。小组件可以用一个已连接到 Claude 的应用或用户批准的网站，通常每 15 到 60 分钟刷新一次；如果 7 天没打开 Claude 应用，更新会暂停。在 Android 上，还可以在小组件里滚动列表、直接输入。目前在 Pro、Max 和 Ultra 套餐里以测试版提供，需要 iOS 26.4 或更新版本，或 Android 12 或更新版本。小组件还不能分享。",
+      "url": "https://claude.com/resources/articles/make-widgets",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Claude Code 本地会话的自动压缩改为在后台提前开始",
+      "summary": "Claude Code 开发者账号说，本地会话的自动压缩现在会在后台提前开始：Claude 在上下文写满之前就先写好摘要，需要压缩时通常已经准备好，等待时间短很多。这样可能会稍微多用一些套餐额度。如果某一轮内容特别多、一次写满上下文，仍然会像以前一样等待。终端和桌面应用里，Pro、Max、Ultra 和 Team 默认开启，可以在 /config 里关闭；云端会话暂时还不支持。",
+      "url": "https://x.com/ClaudeDevs/status/2132513194094846332",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Cognition 推出 Devin Outcomes，让 Devin Bot 自主负责可量化的目标",
+      "summary": "Cognition 官方账号说，Devin Outcomes 是交给 Devin Bot 自主负责的可量化目标。官方举例，给了持续降低云成本的目标后，Devin 当天找出每年 780 万美元不必要的开支。Cognition 还列出几个内部例子：把持续集成（CI）时间控制在 5 分钟以内，从 13 分钟降到 4 分钟；让 Devin Review 更便宜，每次评审成本降到原来的五分之一。Outcomes 面向 Max 和 Teams 账户开放。",
+      "url": "https://x.com/cognition/status/2132539722706956389",
+      "tag": "Cognition"
+    },
+    {
+      "title": "Grok Bot 1.11.3 可以从聊天里构建和发布网页应用",
+      "summary": "Grok Bot 更新日志说，1.11.3 于 12 月 14 日发布。Bot 可以在聊天里构建和发布网页应用，带有发布卡片、应用密钥卡片，资料库里也新增了应用栏目。同一版本里，已连接的 Outlook 邮箱收到新邮件时可以启动例行任务，也可以连接 OneNote，让 Bot 读写笔记本。",
+      "url": "https://grok.com/product/bot/changelog",
+      "tag": "Grok Bot"
+    }
+  ]
+}
