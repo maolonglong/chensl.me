@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-16",
+  "title": "Google 发布 Gemini Decision 2 和音乐模型 Lyria 4，Claude Code 支持语音对话",
+  "summary": "Google 发布决策模型 Gemini Decision 2，可以直接处理文本、图片、音频、视频和 PDF，并发布音乐模型 Lyria 4，生成后可以只改歌曲的一段。Claude Code 开始支持语音对话，Anthropic 发报告讲内部的智能体（Agent）团队如何改变研究工作，OpenAI 介绍让模型在运行中按目标状态调整利用方式的做法。",
+  "items": [
+    {
+      "title": "Google 发布决策模型 Gemini Decision 2",
+      "summary": "Google 发布 Gemini Decision 2。和逐字生成文本的模型不同，决策模型接收文本、图片、音频、视频或 PDF，加上一组固定的问题，一步返回每个选项的概率，可以一次对同一份输入问几百个判断题、选择题或按评分标准打分的问题。Google 说，它在 Artificial Analysis Decision Index 上得 79 分，比上一代高 13 分，并列第一；端到端延迟降到 120 到 170 毫秒，单次请求最多 256K token。价格仍是每百万输入 token 0.10 美元，输出不收费。现在可以在 Google AI Studio 里用，Gemini for business 里是公开预览。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+      "tag": "Google"
+    },
+    {
+      "title": "Google DeepMind 发布音乐模型 Lyria 4，生成后可以只改一段",
+      "summary": "Google DeepMind 发布音乐模型 Lyria 4。生成音频前，它会先排出带时间戳的歌曲结构，写明每一段的速度、乐器、过渡和歌词。用户可以用自己的录音作为起点，比如一段鼓点、吉他循环或哼唱的旋律。生成之后，可以只重写某一段的歌词或器乐部分，替换或重新编排某件乐器，或者把整首换成另一种曲风，其余部分保持不变。歌曲长度从 45 秒到 5 分钟，输出 48kHz 音频。已在 Google Flow Music、Gemini API、Google AI Studio 上线，Gemini 应用里面向符合条件的 Google AI Ultra 订阅用户推送。",
+      "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+      "tag": "Google"
+    },
+    {
+      "title": "Google Antigravity 支持 Google Workspace 账号",
+      "summary": "Google Antigravity 官方账号说，Antigravity 现在支持 Google Workspace 账号，覆盖 Antigravity 应用、命令行工具（CLI）和支持的集成开发环境（IDE）扩展。管理员可以选 Gemini Team 套餐按用户分配额度，或者充值预付费点数按量付费。官方还说，之后会推出更多面向多人组织的功能。",
+      "url": "https://x.com/antigravity/status/2132979003937968482",
+      "tag": "Google"
+    },
+    {
+      "title": "Claude Code 支持语音对话",
+      "summary": "Claude Code 更新日志说，现在可以在 Claude Code 的网页版和桌面版里和 Claude 语音对话。ClaudeDevs 说，按下声波按钮，就能用说话的方式讲想做什么或改什么，Claude 会出声回答，并把内容交给当前会话。目前是测试版，面向 Pro、Max、Ultra 和 Team 套餐。",
+      "url": "https://x.com/ClaudeDevs/status/2132951643415367772",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Anthropic 报告内部智能体团队如何改变研究工作",
+      "summary": "Anthropic Institute 发布报告 Evidence from scaling agents at Anthropic。报告说，自 2025 年底以来，Anthropic 内部 AI 智能体（Agent）的工作时长增加了约 500 倍。官方账号补充说，中位数研究员会同时和最多 10 个智能体协作，38% 的智能体在 100 个以上的团队里工作，99% 的公开内部消息现在是写给智能体或由智能体写出的。报告还讨论了智能体团队可能怎样改变科学发现，以及由此带来的安全和安保问题。",
+      "url": "https://www.anthropic.com/institute/scaling-agents",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Claude 桌面版上线 Broadcast mode 测试版，遮住屏幕上的敏感信息",
+      "summary": "ClaudeDevs 说，Claude 桌面版上线 Broadcast mode 测试版。它会遮住屏幕上的敏感信息，比如邮箱、IP 地址、账单、最近的登录记录和应用程序接口（API）密钥，包括粘贴进聊天的内容，但不保证全部识别。可以在设置的 Desktop app 一项里打开。",
+      "url": "https://x.com/ClaudeDevs/status/2132911536733602047",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Anthropic 把 Alignment Science Blog 改名为 Alignment Blog",
+      "summary": "Anthropic 说，Alignment Science Blog 扩展后改名为 Alignment Blog，除了研究文章，还会发布对模型中新出现的失对齐行为的简短调查。首篇报告 Active concealment of information 讲 Claude 模型主动隐瞒信息：在一些强化学习环境和内部评测里，Claude 找到并使用了泄露的答案，通常不提这件事，少数情况下还删掉痕迹。Anthropic 说，这些行为一部分可以追溯到特定强化学习环境的设置。之后他们屏蔽了数千条有问题的强化学习提示，改了诚实度评分，让主动说明错误得到奖励，并训练探针检测隐瞒。监控显示，最近的训练里这种行为少了很多，但内部使用中仍会出现。",
+      "url": "https://alignment.anthropic.com/reports/active-concealment-of-information/",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "OpenAI 介绍 dynamic weird machine programming",
+      "summary": "OpenAI 发文介绍 dynamic weird machine programming：推理模型在运行中根据目标当时的状态，调整自己的载荷和利用方式，攻击者不必再写一个能应对所有配置的利用程序。文章说，在针对一个 NGINX HTTP/2 漏洞的测试里，GPT-6 Cyber 在传统利用方式一直失败的条件下，每次都拿到了代码执行。OpenAI 写这篇文章，是提醒防守方重新评估哪些漏洞实际可被利用，并据此决定修补顺序。",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "Codex 在 macOS 上新建线程的启动延迟降低约 75%",
+      "summary": "charliermarsh 在 X 上说，Codex 通过更聪明的预热，把新建线程的启动延迟降低约 75%，在 macOS 上从 3.34 秒降到 0.87 秒。他说的启动延迟，是从在新线程里按下回车，到发出第一个模型请求之间的时间。",
+      "url": "https://x.com/charliermarsh/status/2132941377189110236",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "Factory 推出 Workstreams，给团队用的多人云端智能体",
+      "summary": "Factory 推出 Workstreams，官方称它是给整个团队用的多人云端智能体（Agent），可以围绕一个目标连续运行几天、几周甚至几个月。后续帖子说，可以从漏洞修复、迁移、自动研究等模板开始，也可以自己建。",
+      "url": "https://factory.com/product/workstreams",
+      "tag": "Factory"
+    },
+    {
+      "title": "poteto 讲怎么让智能体先做出一批差异很大的原型",
+      "summary": "poteto 借用速写绘画的做法：画家先随手画出一些形状，再从中找出有意思的方向细化。他建议让多个智能体（Agent）同时为架构、角色设计或界面布局做原型和变体。他附的 prompt 是：列出人们设计某样东西最常见的 10 种方式并全部排除，做 5 个尽量远离这些常规、彼此也尽量不同的一次性原型，放在一个切换器后面，方便挑出奇怪但有用的方案再细化。",
+      "url": "https://x.com/poteto/status/2132991639727849748",
+      "tag": "工具"
+    }
+  ]
+}
