@@ -1,46 +1,77 @@
 /*
-  Visual design follows the default theme of Bear Blog by Herman Martinus
-  (https://bearblog.dev). This stylesheet was written from scratch.
+  Layout follows Bear Blog by Herman Martinus (https://bearblog.dev).
+  Color palette follows Flexoki by Steph Ango (https://stephango.com/flexoki), MIT License.
 */
 
 :root {
   color-scheme: light dark;
   --width: 720px;
-  --font-main: Verdana, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Noto Sans SC", "Microsoft YaHei", sans-serif;
-  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
-  --background-color: #fff;
-  --heading-color: #222;
-  --text-color: #444;
-  --link-color: #3273dc;
-  --visited-color: #8b6fcb;
-  --mark-background-color: #fef08a;
-  --code-background-color: #f2f2f2;
-  --code-color: #222;
-  --blockquote-color: #222;
-  --scrollbar-thumb: #8a8a8a;
+  --font-main: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial,
+    "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Noto Sans SC",
+    "Source Han Sans SC", "Microsoft YaHei", sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, "Cascadia Mono", Consolas, "Liberation Mono", monospace;
+
+  /* Flexoki Light */
+  --color-bg: #FFFCF0;
+  --color-bg-2: #F2F0E5;
+  --color-ui: #E6E4D9;
+  --color-ui-2: #DAD8CE;
+  --color-ui-3: #CECDC3;
+  --color-tx: #100F0F;
+  --color-tx-2: #6F6E69;
+  --color-tx-3: #B7B5AC;
+
+  --color-re: #AF3029;
+  --color-or: #BC5215;
+  --color-ye: #AD8301;
+  --color-gr: #66800B;
+  --color-cy: #24837B;
+  --color-bl: #205EA6;
+  --color-pu: #5E409D;
+  --color-ma: #A02F6F;
+
+  --color-action: var(--color-cy);
+  --color-mark: #F6E2A0;
+  --color-selection: rgb(187 220 206 / 0.35);
+
+  --scrollbar-thumb: var(--color-tx-3);
   --scrollbar-track: transparent;
   --scrollbar-width: thin;
 }
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background-color: #01242e;
-    --heading-color: #eee;
-    --text-color: #ddd;
-    --link-color: #8cc2dd;
-    --visited-color: #a58fe0;
-    --mark-background-color: #423805;
-    --code-background-color: #000;
-    --code-color: #ddd;
-    --blockquote-color: #ccc;
-    --scrollbar-thumb: #5e7a84;
+    /* Flexoki Dark */
+    --color-bg: #100F0F;
+    --color-bg-2: #1C1B1A;
+    --color-ui: #282726;
+    --color-ui-2: #343331;
+    --color-ui-3: #403E3C;
+    --color-tx: #CECDC3;
+    --color-tx-2: #878580;
+    --color-tx-3: #575653;
+
+    --color-re: #D14D41;
+    --color-or: #DA702C;
+    --color-ye: #D0A215;
+    --color-gr: #879A39;
+    --color-cy: #3AA99F;
+    --color-bl: #4385BE;
+    --color-pu: #8B7EC8;
+    --color-ma: #CE5D97;
+
+    --color-action: var(--color-cy);
+    --color-mark: #3A2D04;
+    --color-selection: rgb(30 95 91 / 0.35);
+
+    --scrollbar-thumb: var(--color-tx-3);
   }
 }
 
 @media (prefers-contrast: more) {
   :root {
-    --scrollbar-thumb: var(--heading-color);
-    --scrollbar-track: var(--background-color);
+    --scrollbar-thumb: var(--color-tx);
+    --scrollbar-track: var(--color-bg);
     --scrollbar-width: auto;
   }
 }
@@ -54,21 +85,31 @@ html {
   scrollbar-width: var(--scrollbar-width);
 }
 
+::selection {
+  background-color: var(--color-selection);
+}
+
 body {
   font-family: var(--font-main);
   margin: auto;
-  padding: 20px;
+  padding: 2rem 1.25rem 3rem;
   max-width: var(--width);
   text-align: left;
-  background-color: var(--background-color);
-  color: var(--text-color);
-  line-height: 1.5;
+  background-color: var(--color-bg);
+  color: var(--color-tx);
+  line-height: 1.6;
   overflow-wrap: break-word;
+  line-break: strict;
   text-autospace: normal;
+  text-spacing-trim: normal;
+  -webkit-font-smoothing: antialiased;
 }
 
 h1, h2, h3, h4, h5, h6 {
-  color: var(--heading-color);
+  color: var(--color-tx);
+  font-weight: 600;
+  letter-spacing: -0.015em;
+  line-height: 1.35;
   text-wrap: balance;
 }
 
@@ -76,26 +117,43 @@ p, blockquote, li {
   text-wrap: pretty;
 }
 
+/* stephango.com-style links: primary ink with underline, cyan on hover/focus. */
 a {
-  color: var(--link-color);
-  text-decoration: none;
-}
-
-a:hover {
-  text-decoration: underline;
-  text-underline-offset: 2px;
+  color: var(--color-tx);
+  text-decoration: underline solid var(--color-tx-2) max(1px, 0.06em);
+  text-decoration-color: color-mix(in srgb, currentColor 45%, transparent);
+  text-underline-offset: 0.2em;
   text-decoration-skip-ink: all;
 }
 
+@media (hover: hover) and (pointer: fine) {
+  a {
+    transition: color 120ms ease, text-decoration-color 120ms ease;
+  }
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--color-action);
+  text-decoration-color: currentColor;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--color-action);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
 strong, b {
-  color: var(--heading-color);
+  color: var(--color-tx);
+  font-weight: 600;
 }
 
 mark {
-  padding-inline: 2px;
-  background-color: var(--mark-background-color);
-  color: var(--heading-color);
-  border-radius: 2px;
+  padding-inline: 0.2em;
+  background-color: var(--color-mark);
+  color: var(--color-tx);
+  border-radius: 3px;
 }
 
 sup {
@@ -106,38 +164,80 @@ summary {
   cursor: pointer;
 }
 
-.title:hover {
+header {
+  margin-bottom: 1.5rem;
+}
+
+.title {
+  text-decoration: none;
+}
+
+.title:hover,
+.title:focus-visible {
   text-decoration: none;
 }
 
 .title h1 {
-  font-size: 1.5em;
+  font-size: 1.5rem;
+  margin-top: 0;
+  margin-bottom: 0.5rem;
+}
+
+.title:hover h1,
+.title:focus-visible h1 {
+  color: var(--color-action);
+}
+
+nav p {
+  margin: 0;
 }
 
 nav a {
-  margin-right: 8px;
+  color: var(--color-tx-2);
+  text-decoration: none;
+  margin-right: 0.875rem;
+}
+
+nav a[aria-current] {
+  color: var(--color-tx);
+  font-weight: 500;
+}
+
+nav a:hover,
+nav a:focus-visible {
+  color: var(--color-action);
+  text-decoration: none;
 }
 
 main {
-  line-height: 1.75;
+  line-height: 1.8;
 }
 
 .post-title {
-  line-height: 1.5;
+  line-height: 1.35;
+  margin-bottom: 0.35rem;
 }
 
 time {
   font-family: var(--font-mono);
-  font-size: 0.9375rem;
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-tx-2);
+}
+
+ul li::marker,
+ol li::marker {
+  color: var(--color-tx-3);
 }
 
 code {
   font-family: var(--font-mono);
   font-size: 0.875em;
-  padding: 2px;
-  background-color: var(--code-background-color);
-  color: var(--code-color);
-  border-radius: 3px;
+  padding: 0.1em 0.3em;
+  background-color: var(--color-bg-2);
+  color: var(--color-tx);
+  border: 1px solid var(--color-ui);
+  border-radius: 4px;
   text-autospace: no-autospace;
 }
 
@@ -145,83 +245,155 @@ pre {
   font-family: var(--font-mono);
   font-size: 0.875em;
   font-style: normal;
-  line-height: 1.25;
+  line-height: 1.5;
   tab-size: 4;
   text-autospace: no-autospace;
+  margin-block: 1.25em;
+  padding: 1rem 1.125rem;
+  background-color: var(--color-bg-2);
+  color: var(--color-tx);
+  border: 1px solid var(--color-ui);
+  border-radius: 6px;
+  overflow-x: auto;
+  scrollbar-width: var(--scrollbar-width);
 }
 
 pre code {
   font: inherit;
   padding: 0;
   background: none;
+  border: 0;
   border-radius: 0;
 }
 
 .highlight {
-  margin-block: 1em;
-  background-color: var(--code-background-color);
-  color: var(--code-color);
-  border-radius: 3px;
+  margin-block: 1.25em;
+  background-color: var(--color-bg-2);
+  color: var(--color-tx);
+  border: 1px solid var(--color-ui);
+  border-radius: 6px;
 }
 
 .highlight pre {
   margin: 0;
-  padding: 15px;
+  padding: 1rem 1.125rem;
+  background: none;
+  border: 0;
   border-radius: inherit;
-  overflow-x: auto;
-  scrollbar-width: var(--scrollbar-width);
 }
 
 blockquote {
-  font-style: italic;
-  padding-left: 20px;
-  border-left: 1px solid #999;
-  border-left-color: color-mix(in srgb, var(--blockquote-color) 50%, transparent);
-  color: var(--blockquote-color);
+  margin-inline: 0;
+  padding-left: 1.25rem;
+  border-left: 2px solid var(--color-ui-3);
+  color: var(--color-tx-2);
 }
 
-@media (max-width: 40em) {
-  blockquote {
-    margin-inline: 0;
-  }
+blockquote > :first-child {
+  margin-top: 0;
+}
+
+blockquote > :last-child {
+  margin-bottom: 0;
 }
 
 blockquote.alert {
-  margin-inline: 0;
-  font-style: normal;
+  border-left-color: var(--color-ui-3);
 }
 
 blockquote.alert .alert-title {
-  margin-bottom: 0.25em;
+  margin-bottom: 0.35em;
+}
+
+blockquote.alert .alert-title + * {
+  margin-top: 0;
+}
+
+blockquote.alert-note {
+  border-left-color: var(--color-bl);
+}
+
+blockquote.alert-note .alert-title strong {
+  color: var(--color-bl);
+}
+
+blockquote.alert-warning {
+  border-left-color: var(--color-or);
+}
+
+blockquote.alert-warning .alert-title strong {
+  color: var(--color-or);
+}
+
+blockquote.alert-tip {
+  border-left-color: var(--color-gr);
+}
+
+blockquote.alert-tip .alert-title strong {
+  color: var(--color-gr);
+}
+
+blockquote.alert-caution {
+  border-left-color: var(--color-re);
+}
+
+blockquote.alert-caution .alert-title strong {
+  color: var(--color-re);
+}
+
+blockquote.alert-important {
+  border-left-color: var(--color-pu);
+}
+
+blockquote.alert-important .alert-title strong {
+  color: var(--color-pu);
 }
 
 hr {
   border: 0;
-  border-top: 1px dashed;
+  border-top: 1px solid var(--color-ui);
+  margin-block: 2rem;
 }
 
 img {
   max-width: 100%;
   height: auto;
+  border-radius: 4px;
 }
 
 figure {
-  margin: 1em 0;
+  margin: 1.25em 0;
 }
 
 figcaption {
-  font-size: small;
+  font-size: 0.875rem;
+  color: var(--color-tx-2);
   text-align: center;
+  margin-top: 0.5rem;
 }
 
 .table-wrapper {
   overflow-x: auto;
-  margin-block: 1em;
+  margin-block: 1.25em;
   scrollbar-width: var(--scrollbar-width);
 }
 
 table {
   width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9375em;
+  font-variant-numeric: tabular-nums;
+}
+
+th, td {
+  padding: 0.5rem 0.75rem 0.5rem 0;
+  border-bottom: 1px solid var(--color-ui);
+}
+
+th {
+  font-weight: 600;
+  color: var(--color-tx);
+  border-bottom-color: var(--color-ui-2);
 }
 
 .align-left {
@@ -237,33 +409,55 @@ table {
 }
 
 footer {
-  padding: 25px 0;
+  margin-top: 3rem;
+  padding: 1.5rem 0 0;
+  border-top: 1px solid var(--color-ui);
+  color: var(--color-tx-2);
+  font-size: 0.875rem;
   text-align: center;
+}
+
+footer a {
+  color: var(--color-tx-2);
 }
 
 /* CJK fallback fonts can make the bear's eyes full-width. */
 footer [lang="en"] {
-  font-family: Verdana, sans-serif;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
 }
 
 ul.blog-posts {
   list-style-type: none;
   padding: unset;
-  line-height: 1.6;
+  line-height: 1.7;
 }
 
 ul.blog-posts li {
   display: flex;
+  align-items: baseline;
+  gap: 0.5rem;
+  padding-block: 0.15rem;
 }
 
 ul.blog-posts li span {
-  flex: 0 0 7rem;
+  flex: 0 0 6.5rem;
 }
 
 ul.blog-posts a {
   min-inline-size: 0;
+  text-decoration: none;
+}
+
+ul.blog-posts a:hover,
+ul.blog-posts a:focus-visible {
+  text-decoration: underline solid currentColor max(1px, 0.06em);
 }
 
 ul.blog-posts li a:visited {
-  color: var(--visited-color);
+  color: var(--color-tx-2);
+}
+
+ul.blog-posts li a:visited:hover,
+ul.blog-posts li a:visited:focus-visible {
+  color: var(--color-action);
 }

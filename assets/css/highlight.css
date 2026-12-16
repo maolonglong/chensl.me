@@ -1,69 +1,69 @@
-/* Bear Blog's token hues, nudged for contrast against each code background. */
-:root {
-  --syntax-contrast: black 5%;
-}
+/*
+  Flexoki syntax highlighting for Hugo Chroma (MIT License, https://stephango.com/flexoki).
+  Uses the Flexoki semantic tokens defined in main.css (600 in light, 400 in dark).
+  Comments use --color-tx-2 instead of --color-tx-3 for WCAG AA contrast on --color-bg-2.
+*/
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --syntax-contrast: white 2%;
-  }
-}
-
-.chroma :is(.c, .c1, .ch, .cm, .cpf, .cs, .go, .o, .w, .ln, .lnt) {
-  color: color-mix(in srgb, #747474, var(--syntax-contrast));
-}
-
-.chroma :is(.k, .kd, .kn, .kp, .kr, .cp, .ow, .sa) {
-  color: color-mix(in srgb, #a552b8, var(--syntax-contrast));
-}
-
-.chroma :is(.s, .s1, .s2, .sb, .sc, .sd, .sh, .sx, .dl, .gi) {
-  color: color-mix(in srgb, #258531, var(--syntax-contrast));
-}
-
-.chroma :is(.m, .mb, .mf, .mh, .mi, .mo, .il, .na, .se, .gp) {
-  color: color-mix(in srgb, #b85900, var(--syntax-contrast));
-}
-
-.chroma :is(.kt, .nb, .bp, .nc, .nn, .sr) {
-  color: color-mix(in srgb, #008089, var(--syntax-contrast));
-}
-
-.chroma :is(.nf, .fm, .gt) {
-  color: color-mix(in srgb, #3475c5, var(--syntax-contrast));
-}
-
-.chroma :is(.kc, .no, .ni, .si, .ss) {
-  color: color-mix(in srgb, #c24f40, var(--syntax-contrast));
-}
-
-.chroma :is(.nd, .nv, .vc, .vg, .vi, .vm, .gu) {
-  color: color-mix(in srgb, #686ac7, var(--syntax-contrast));
-}
-
-.chroma :is(.err, .ne, .gd, .gr) {
-  color: color-mix(in srgb, #cb4644, var(--syntax-contrast));
-}
-
-.chroma :is(.nl, .gh) {
-  color: color-mix(in srgb, #007ab6, var(--syntax-contrast));
-}
-
-.chroma .nt {
-  color: color-mix(in srgb, #008551, var(--syntax-contrast));
-}
-
-.chroma .err {
-  border: 1px solid;
-}
-
-.chroma :is(.c, .c1, .ch, .cm, .cpf, .cs, .ge, .ges, .sd) {
+/* Comments, punctuation, generic output, line numbers */
+.chroma :is(.c, .c1, .ch, .cm, .cs) {
+  color: var(--color-tx-2);
   font-style: italic;
 }
 
-.chroma :is(.k, .kc, .kd, .kn, .kr, .cs, .ges, .gh, .gp, .gs, .gu,
-            .nc, .nd, .ne, .ni, .nl, .nn, .nt, .ow, .se) {
-  font-weight: bold;
+.chroma :is(.p, .o, .w, .go, .gp, .gu, .ln, .lnt) {
+  color: var(--color-tx-2);
+}
+
+/* Keywords & diff insertions */
+.chroma :is(.k, .kd, .kp, .kr, .ow, .gi) {
+  color: var(--color-gr);
+}
+
+/* Imports, escapes, errors & diff deletions */
+.chroma :is(.kn, .se, .err, .ne, .gd, .gr, .gt) {
+  color: var(--color-re);
+}
+
+/* Functions, classes & attributes */
+.chroma :is(.nf, .fm, .nc, .na) {
+  color: var(--color-or);
+}
+
+/* Constants & preprocessor */
+.chroma :is(.kc, .no, .cp) {
+  color: var(--color-ye);
+}
+
+/* Strings & regular expressions */
+.chroma :is(.s, .s1, .s2, .sa, .sb, .sc, .sd, .sh, .si, .sr, .sx, .dl) {
+  color: var(--color-cy);
+}
+
+/* Types, builtins, variables, namespaces, tags & headings */
+.chroma :is(.kt, .nb, .nn, .nv, .vc, .vg, .vi, .vm, .nt, .nl, .gh) {
+  color: var(--color-bl);
+}
+
+/* Numbers */
+.chroma :is(.m, .mb, .mf, .mh, .mi, .mo, .il) {
+  color: var(--color-pu);
+}
+
+/* Language features: pseudo builtins (self/this), decorators, symbols */
+.chroma :is(.bp, .nd, .ni, .ss) {
+  color: var(--color-ma);
+}
+
+.chroma .err {
+  border: 1px solid var(--color-re);
+}
+
+.chroma :is(.ge, .ges, .sd) {
+  font-style: italic;
+}
+
+.chroma :is(.ges, .gh, .gs, .gu) {
+  font-weight: 600;
 }
 
 .chroma :is(.ln, .lnt) {
@@ -74,5 +74,5 @@
 
 .chroma .hl {
   display: block;
-  background-color: rgb(255 200 0 / 0.2);
+  background-color: color-mix(in srgb, var(--color-ye) 18%, transparent);
 }
