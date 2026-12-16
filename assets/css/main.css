@@ -162,6 +162,34 @@ sup {
 
 summary {
   cursor: pointer;
+  color: var(--color-tx-2);
+}
+
+summary:hover,
+summary:focus-visible {
+  color: var(--color-action);
+}
+
+summary:focus-visible {
+  outline: 2px solid var(--color-action);
+  outline-offset: 2px;
+  border-radius: 2px;
+}
+
+.footnote-ref,
+.footnote-backref {
+  color: var(--color-tx-2);
+  text-decoration: none;
+  padding-inline: 0.1em;
+}
+
+.footnotes {
+  font-size: 0.875rem;
+  color: var(--color-tx-2);
+}
+
+:where(.footnotes) a {
+  color: var(--color-tx-2);
 }
 
 header {
@@ -386,7 +414,7 @@ table {
 }
 
 th, td {
-  padding: 0.5rem 0.75rem 0.5rem 0;
+  padding: 0.5rem 0.75rem;
   border-bottom: 1px solid var(--color-ui);
 }
 
