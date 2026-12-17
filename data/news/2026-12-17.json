@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-17",
+  "title": "Google 发布网络安全模型 Gemini Titanium 和实时语音模型 Gemini Live 1、Gemini Live Duplex 1",
+  "summary": "Google 发布网络安全模型 Gemini Titanium，目前只通过新设的 Fairwind Beacon 层级开放给经审核的合作方，并发布实时语音模型 Gemini Live 1 和 Google 第一个全双工模型 Gemini Live Duplex 1。Claude Code 团队发文重新整理最佳实践，Codex 桌面版把「Approve for me」设为默认审批方式，Replit 宣布收购开源编程智能体（Agent）Cline。",
+  "items": [
+    {
+      "title": "Google 发布网络安全模型 Gemini Titanium",
+      "summary": "Google 发布 Gemini Titanium，称它是面向网络防御的前沿网络安全模型。Google 说，它能发现漏洞、通过实际利用验证漏洞、做渗透测试和写补丁，并新增了三项此前没有训练进 Gemini 模型的能力：逆向分析恶意软件、协助企业安全运营，以及给 AI 系统做红队测试。Chrome 安全团队用它在 Chromium 里找出 140 个此前未知的漏洞；Google 把 Titanium 交给五组安全研究员使用 48 小时，他们报告了 100 多个零日漏洞，所有发现都在走负责任披露流程。目前它通过新设的 Fairwind Beacon 层级开放，只面向经审核的关键基础设施运营方、盟友政府和获授权的红队与安全研究机构。价格是每百万输入 token 6 美元、输出 30 美元。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+      "tag": "Google"
+    },
+    {
+      "title": "Google 发布实时语音模型 Gemini Live 1 和全双工模型 Gemini Live Duplex 1",
+      "summary": "Google 发布两款实时音视频对话模型。Gemini Live Duplex 1 是 Google 第一个全双工模型，能同时看、听和说：用户说话时，它会用「嗯」「对」这类短回应表示在听，也会中途插话纠正错误或反驳，说话时还会继续看摄像头或共享的屏幕。Gemini Live 1 面向大规模运行的语音智能体（Agent），支持 70 多种语言和 2000 多种声音；Google 说，它在 Sierra Tau-Bench 3.0 Voice 上的任务完成率从上一款模型的 79.2% 升到 88.0%。Google 称，在 Artificial Analysis 的语音对话指数上，Duplex 1 首次上榜排第一，Live 1 升到第三。两款模型都能在 Google AI Studio 试用，Live 1 也在推送到 Gemini 手机应用。12 月 11 日的公开新闻报过语音转文字模型 Gemini Transcribe 1 和 Gemini Transcribe Live 1，这次是不同的对话模型。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "tag": "Google"
+    },
+    {
+      "title": "Gemini Mac 应用更新：电脑操作免费，可连接 Apple 邮件等应用",
+      "summary": "Gemini 官方账号说，Gemini Mac 应用有三项更新。电脑操作（Computer use）改为免费，可以在后台替用户点击、输入和填表，处理文件、应用和网页。Gemini 现在可以连接 Apple 邮件、备忘录、提醒事项、日历和信息，未经用户批准不会发送或保存内容。文件会在聊天旁边的标签页里打开，可以把连接的文件夹、笔记、CSV 或 PDF 整理成文档、幻灯片、表格或网页应用，再保存到桌面。三项更新都免费，从发布当天开始推送。官方说明，个人账号（18 岁以上）的电脑操作目前提供英语版本，覆盖美国、印度、日本和韩国；Apple 应用连接目前提供英语版本，覆盖美国，其他国家之后跟上。",
+      "url": "https://x.com/GeminiApp/status/2133238511910396355",
+      "tag": "Google"
+    },
+    {
+      "title": "Claude Code 团队重新整理最佳实践，重点从写提示词转到搭环境",
+      "summary": "Claude Code 团队成员 Lydia Hallie 在 claude.dev 博客发文说，今年 Claude Code 的最佳实践从写提示词转向了环境配置。模型现在能连续工作几个小时，团队成员同时开很多会话，过去靠人逐步盯着、逐条批准的做法不再可行，于是改由模型、Claude Code 本身或运行环境来接手。建议包括：用 /doctor prompt-audit 找出 CLAUDE.md 里给旧模型写的多余指令；用 auto mode 让另一个模型审批命令；对出错后无法挽回的操作设 deny 规则，并放进沙箱运行；给长会话加上必须通过的检查，放进 hook 或持续集成（CI）；让一个会话去启动其他会话。",
+      "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Claude 平台的 OpenTelemetry 追踪正式可用",
+      "summary": "Claude 更新日志说，Claude 平台的 OpenTelemetry 追踪正式可用，包括 Claude Platform on AWS 和 Google Cloud 上由 Anthropic 托管的 Claude 模型。Messages API、Claude Managed Agents 和 Claude Code 的调用追踪可以发送到用户已有的监控工具。这项功能于北京时间 10 月 15 日开始公测。",
+      "url": "https://x.com/ClaudeDevs/status/2133260745257234890",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Anthropic 的 Rust SDK 进入公开测试",
+      "summary": "ClaudeDevs 说，Anthropic 的 Rust SDK 进入公开测试，可以在 Rust 里调用完整的 Messages API 和 Claude Managed Agents，安装命令是 cargo add anthropic。Claude 更新日志说，它提供带类型的请求和响应。GitHub 上的 anthropic-sdk-rust 仓库说明也写着公开测试。",
+      "url": "https://x.com/ClaudeDevs/status/2133275978743087178",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Codex 桌面版把「Approve for me」设为默认审批方式",
+      "summary": "OpenAI 开发者账号说，从发布当天起，Codex 桌面版的默认审批设置改为「Approve for me」。如果用户或 ChatGPT Business、Enterprise 管理员已经选过审批设置，设置不变。OpenAI 文档说，在这个设置下，由另一个 AI 审查员检查操作会做什么、是否符合用户的请求、工作区策略是否允许；审查员批准后 Codex 继续，拒绝时 Codex 可以改用更安全的做法，或停下来询问用户。用 ChatGPT 登录时，符合条件的自动审查不计入用量。",
+      "url": "https://x.com/OpenAIDevs/status/2133268232807358505",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "Replit 收购开源编程智能体 Cline",
+      "summary": "Replit 官方账号宣布收购 Cline，称这是 Replit 迄今最大的一笔收购。Replit 说，财富 500 强中 86% 的公司有团队在用 Replit 构建应用，每天有超过 10 万名开发者使用 Cline。Replit 还说，合并后可以为企业提供云端和本地部署的智能体（Agent），支持闭源模型或开放权重模型。",
+      "url": "https://x.com/Replit/status/2133233042080883161",
+      "tag": "Replit"
+    },
+    {
+      "title": "LangChain 发布评估智能体运行轨迹的模型 raven-1",
+      "summary": "LangChain 发布 raven-1，称它是专门评估智能体（Agent）运行轨迹的模型，LangChain 称之为 Trajectory Model。运行轨迹是一次智能体会话中按时间排列的消息和工具调用记录。LangChain 说，在它的内部基准上，raven-1 达到 Opus 5.5 评估准确率的 90%，成本低约 450 倍；它会标出支撑评估结果的具体消息和工具调用。它可以分析长达数百万 token 的轨迹，一次回答多个评估问题。上线时在 LangSmith 在线评估器和 OpenRouter 上免费，LangChain 博客说免费到 2026 年 12 月 31 日。",
+      "url": "https://www.langchain.com/blog/raven-1-evaluating-agent-trajectories",
+      "tag": "LangChain"
+    },
+    {
+      "title": "GitHub PR 新增 Artifacts 标签页，进入公开预览",
+      "summary": "GitHub 更新日志说，拉取请求（PR）新增 Artifacts 标签页，进入公开预览。人和智能体（Agent）可以在这里附上 Markdown 或 HTML 附件，Markdown 可以包含图片和视频，HTML 可以做成可交互的报告，比如前后对比截图、性能分析和代码导览；每个附件可以关联到具体的提交。发布方式包括 REST API、GitHub CLI 扩展 gh pr-artifact，以及 GitHub MCP Server v2.3.0 或更新版本。使用前需要在账号的 Feature Preview 里打开「Pull Request Artifacts」。",
+      "url": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview/",
+      "tag": "GitHub"
+    },
+    {
+      "title": "Vercel 发布 Agent Plugins 1.1，插件可以带上跨客户端通用的 hooks",
+      "summary": "Vercel 更新日志说，Agent Plugins 1.1 已发布。Agent Plugins 是一种在兼容的智能体（Agent）客户端之间通用的插件打包格式，1.1 新增 hooks，也就是在智能体工作的特定节点运行的处理程序，可以和 skills、MCP 服务器配置打包在一起。比如团队可以分发一个插件，在智能体编辑文件后自动运行项目的代码检查工具，把发现的问题交回给智能体。1.1 引入通用工具描述，让 hook 在不同客户端里用同一种方式识别文件编辑等操作。发布时支持 ChatGPT 和 Codex、GitHub Copilot、Google Antigravity、Grok Build 和 Kiro。Google DeepMind 加入了 Agent Plugins 技术指导委员会。",
+      "url": "https://vercel.com/changelog/agent-plugins-1-1-brings-portable-hooks-to-agents",
+      "tag": "Vercel"
+    }
+  ]
+}
