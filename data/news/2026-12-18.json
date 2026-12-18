@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-18",
+  "title": "Google 发布开源生物医学嵌入模型 EmbeddingGemma for Biomedicine，Anthropic 公开 Claude Conjectures",
+  "summary": "Google 发布基于 Gemma 4 的开源生物医学嵌入模型 EmbeddingGemma for Biomedicine，Anthropic 公开数百条 Claude 提出的生物学猜想，并提供最多 1 亿美元资助供科学家验证。Mistral 发布两款开放权重模型 Mistral 5 Nano 和 Flash 的预览版，Claude Code 桌面版可以在任务进行中回复消息，Claude 桌面版推出在其他应用里语音输入的 quick write 测试版。",
+  "items": [
+    {
+      "title": "Google 发布开源生物医学嵌入模型 EmbeddingGemma for Biomedicine",
+      "summary": "Google 发布 EmbeddingGemma for Biomedicine，一个面向健康领域开发者和研究者的开源嵌入模型，基于 Gemma 4 架构。它把医学影像、临床文本和单细胞基因表达数据映射到同一个向量空间，可以在医院服务器、本地工作站或完全离线的设备上做检索、分类和聚类。配合 MedGemma 2 等开源模型，可以在本地做检索增强生成（RAG），敏感病历不必离开机构内部。Google 说，在模型卡列出的 33 项主要生物医学基准中，它在 32 项上超过对照模型；在影像和临床文本的 27 项任务里，有 26 项超过体量约为它两倍的 MedSigLIP。上下文窗口为 8192 token，压缩后的端侧版本不到 200 MB。权重已在 Hugging Face、Kaggle 和 Gemini 平台提供，可以用 Ollama、llama.cpp 等工具运行。",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "tag": "Google"
+    },
+    {
+      "title": "Anthropic 公开 Claude Conjectures，并提供最多 1 亿美元资助供科学家验证",
+      "summary": "Anthropic 发布 Claude Conjectures。过去两个月，Anthropic 的分子生物学团队和数千个 Claude 智能体（Agent）一起分析公开的基因组和蛋白质数据，得到数万个候选发现，这次从中挑出几百条做成公开目录，研究者可以查看每条背后的证据。Anthropic 所说的猜想，是有较强证据支持、但还没有经过实验确认的说法，例如按八个字母一组读取的遗传密码、人类大脑中一个此前被忽略的基因，以及可能解释鲨鱼嗅觉为何敏锐的新一类嗅觉受体。Anthropic 自己的实验室已经开始验证，对其中四条拿到了初步支持证据。资助面向隶属于学术或非营利机构、并获得机构批准的研究者，每个入选项目可获得 12 万美元现金（含最多 2 万美元间接费用）和 10 万美元 Claude 额度，每条猜想只资助一个项目。申请今天开放，没有固定截止日期。",
+      "url": "https://www.anthropic.com/conjectures",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Claude Code 桌面版可以在任务进行中回复消息",
+      "summary": "ClaudeDevs 说，Claude Code 桌面版现在可以在任务还在进行时回复用户的消息。用户询问进度或追加要求时，Claude 会较快回复，同时不打断正在做的任务。官方说这项功能正在推送，需要更新应用。",
+      "url": "https://x.com/ClaudeDevs/status/2133656801111679125",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Claude 桌面版推出 quick write 测试版，在其他应用里用语音输入",
+      "summary": "Claude 推出 quick write 测试版，可以在电脑上几乎所有应用或网站里用说话代替打字。先点到要输入的位置，比如一封邮件，再按住快捷键说话，文字会直接出现在那里；Claude 还会整理口述内容，比如把「三点见，不对，改成四点」变成「四点见」。用另一个快捷键，可以让 Claude 起草回复，或者改写选中的文字。官方说，quick write 只在按住快捷键时收音，不截屏；如果需要读取窗口里没有选中的文字，会先询问。它支持 Mac、Windows 和 Linux，在终端和密码框里不能用。测试版面向 Free、Pro、Max 和 Ultra 套餐，Team 和 Enterprise 暂不支持。同一篇文章还介绍了手机上的实时翻译测试版。",
+      "url": "https://claude.com/resources/articles/talk-instead-of-type",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Google AI Studio 新增 Managed Agents 面板，可以管理和查看托管智能体",
+      "summary": "Google AI Studio 官方账号说，现在可以在 Google AI Studio 里管理和查看 Gemini API 的托管智能体（Managed Agents）。通过 Gemini API，一次调用就能启动一个托管的 Linux 沙箱，智能体可以在里面写代码并执行、管理文件、搜索网页，也可以创建触发器并按计划运行。Google 文档说，Managed Agents 面板可以修改智能体的模型、系统指令和工具，管理定时和 Webhook 触发器，查看每次运行的状态、token 用量和工具调用，浏览沙箱里的文件。",
+      "url": "https://x.com/GoogleAIStudio/status/2133673008145498177",
+      "tag": "Google"
+    },
+    {
+      "title": "Mistral 发布开放权重模型 Mistral 5 Nano 和 Flash 预览版",
+      "summary": "Mistral 发布 Mistral 5 Nano 和 Mistral 5 Flash 的预览版，官方称它们为 NemoChonks。两款都与 NVIDIA 在 Nemotron Coalition 中联合预训练，再由 Mistral 做后训练。Nano 总参数 95B、激活 7B，官方说单张 NVIDIA Hopper GPU 就能运行。Flash 总参数 422B、激活 24B，官方说它在 Artificial Analysis 智能指数上得 40.4 分，能力接近 DeepSeek、GLM 和 Qwen 的最新模型，体积明显更小。接口（API）价格是 Flash 每百万输入 token 0.21 美元、输出 0.60 美元，Nano 为 0.105 美元和 0.30 美元。许可证是修改过的 MIT，官方说模型托管服务商和大公司需要另外谈商业授权。权重可在 Hugging Face 下载，也可以通过 Mistral API 和 OpenRouter 使用。",
+      "url": "https://mistral.ai/news/mistral-5/",
+      "tag": "Mistral"
+    },
+    {
+      "title": "Thinking Machines 发布实时交互模型 Inkling Interaction",
+      "summary": "Thinking Machines 发布 Inkling Interaction，属于 Inkling 2 系列，总参数约 410B、激活约 11.6B。它会持续接收画面和声音，根据情况判断何时插话、何时保持安静。对话进行中，它可以分出多路任务去调用工具、搜索或构建内容，做完再把结果并回对话，期间继续听和说。目前先开放网页试用，面向美国 18 岁以上用户，需要验证付款方式，每天最多 15 个会话，每个最长 6 分钟，免费。面向开发者的 Interaction API 目前只向少数设计合作方开放预览，其他人可以加入候补名单。",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "tag": "Thinking Machines"
+    },
+    {
+      "title": "Perplexity 推出编程智能体 Perplexity for Engineering",
+      "summary": "Perplexity 推出 Perplexity for Engineering，一个可以在本地开发环境、远程机器和云端运行的编程智能体（Agent）。官方博客说，工程师可以在 Mac 应用或 Perplexity 命令行工具（CLI）里，从一个工作区调度多家厂商的前沿模型；同一个任务中途也能换成另一家的模型，并保留之前的上下文，还可以让一个模型写代码、另一个模型审查。通过 Connected Devices，笔记本、工作站或远程的 Linux、GPU 服务器都能接入；持久智能体 Teammates 可以接手长期任务，合上笔记本后继续工作。Perplexity 文档说，可以从 Claude Code 和 Codex 导入对话、Skills 和远程 MCP 服务器。它包含在带 Computer 的 Pro、Max 和 Enterprise 套餐里，用量计入 Computer 额度。",
+      "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+      "tag": "Perplexity"
+    },
+    {
+      "title": "OpenCode 桌面版 v2.6.0 弃用 Electron，改用 Rust 写的 Rune",
+      "summary": "更新：11 月 28 日的公开新闻报过 OpenCode 桌面端下一代早期版 Rune，这次它成为正式版桌面应用。OpenCode 更新日志说，v2.6.0 的桌面版和内嵌的网页界面不再使用 Electron，改为基于用 Rust 写的跨平台界面库 Rune，在 macOS、Windows 和 Linux 上都是原生应用。官方说新版最多快 100 倍，在 Windows 任务管理器里最低约占 40 MB 内存（CPU 渲染）或 90 MB（GPU 渲染），安装包最多小 40%，并能自动从 v2.5.1 迁移。同一套应用也能在浏览器里打开。原来基于 Electron 的图形界面插件需要更新才能继续使用。",
+      "url": "https://opencode.ai/changelog/v2.6.0",
+      "tag": "OpenCode"
+    },
+    {
+      "title": "Cognition 解释为什么让 Gemini 4 Neon 接手 Devin 的许多任务",
+      "summary": "Cognition 发布报告，解释为什么开始把 Google 的 Gemini 4 Neon 接入 Devin，处理许多原先交给 Opus 5.5 的任务。他们把一部分非企业用户的 Devin 会话随机分配给 Neon，之后随着信心增加提高了比例。报告说，Neon 的任务完成率高 4.8%，有合并拉取请求（PR）的会话多 4.4%，关于超出范围的抱怨少 22.1%。报告也说，Neon 并没有写出更好的代码：更多 Neon 会话能走到打开 PR，但 PR 打开后的合并率两者相同，彻底失败的会话比例也相同。Cognition 认为差别主要在协作方式，Neon 更常留在请求范围内，遇到阻碍时继续找办法，并让用户知道进度。报告还列出 Opus 仍占优势的地方，比如更常主动运行本地测试，在前端和界面工作上也更好。",
+      "url": "https://x.com/lucaskamadakim/status/2133643515230085501",
+      "tag": "Cognition"
+    },
+    {
+      "title": "Raycast 推出独立的 Mac 应用 Raycast Agents",
+      "summary": "Raycast 发布 Raycast Agents，一个新的 Mac 应用，用来和 AI 一起写代码和处理其他工作。官方说它免费，不需要 Raycast 订阅，接入已有的 Claude 或 ChatGPT 订阅就能用。把它指向一个代码仓库后，它会新建一个 worktree，完成功能并给出改动供审查；它也可以使用浏览器、操作电脑和查看屏幕。团队成员之间可以共享智能体（Agent）做出的内容；共享项目里的对话对团队可见，这项功能目前是早期访问，团队需要申请。原来的 AI Chat、Quick AI 和 AI Commands 保持不变。",
+      "url": "https://raycast.com/blog/introducing-raycast-agents",
+      "tag": "Raycast"
+    },
+    {
+      "title": "Addy Osmani 讲怎么给编程智能体配好自动检查",
+      "summary": "Addy Osmani 发文说，提高编程智能体（Agent）表现最有效的办法，是让它能检查自己的工作，看到失败原因后自行纠正，这样一个人才能同时管理更多智能体。他认为检查应当能一步运行、明确给出通过或失败、在失败时说明原因、结果稳定，并且足够快，可以反复运行；类型检查、代码检查工具和构建已经满足这些条件，可以先打开。他建议让智能体写单元测试时直接给出输入和期望输出，并先让测试失败一次；修 bug 前先写能复现问题的测试。端到端测试的约定是不改测试，只让它通过。属性测试则写出「购物车总额永远不为负」这类始终成立的规则，由工具自动生成用例。",
+      "url": "https://x.com/addyosmani/status/2133821323004760171",
+      "tag": "工具"
+    }
+  ]
+}
