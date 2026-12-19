@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-19",
+  "title": "Google 发布快速低价模型 Gemini Helium，OpenAI 发布支持实时视频的语音模型 GPT-Live-1.2",
+  "summary": "Google 发布面向高频任务的 Gemini Helium，默认思考档就能达到 Gemini Hydrogen 最高的智能分数，输出 token 少 40% 以上。OpenAI 发布实时语音模型 GPT-Live-1.2，能在对话中同时听、说并看实时视频。Meta 发布可在本地运行的 30B 开放权重模型 Muse Glimmer 1.5，Anthropic 公开研究预览版编程语言 Rattle，并宣布从下一代 Opus 起拦截用 Claude 做大模型预训练研究的请求。",
+  "items": [
+    {
+      "title": "Google 发布快速低价模型 Gemini Helium",
+      "summary": "Google 发布 Gemini Helium，面向高频调用、并行子智能体（Agent）和复杂的日常任务。和 Gemini Hydrogen 相比，它在默认思考档就能达到 Hydrogen 最高的智能分数，同时输出 token 少 40% 以上；在 xhigh 档下，编程回合最多快 2 倍。Google 内部的实时编程测试里，开发者取消或回退它的修改的次数比 Hydrogen 少 40%，它擅自做的额外操作少了一半以上。Google 说，它在更新后的 Artificial Analysis 智能指数 v5.1 上以 xhigh 档得 55 分，Hydrogen 为 50 分，只落后于更大的前沿模型。价格为每百万输入 token 1.50 美元、输出 7.50 美元，与 Hydrogen 相同，上下文窗口 100 万 token。它已在 Gemini API、Google AI Studio、Google Antigravity、Gemini 应用等处上线，GitHub Copilot 和 Grok Build 也已接入。",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+      "tag": "Google"
+    },
+    {
+      "title": "OpenAI 发布支持实时视频的语音模型 GPT-Live-1.2",
+      "summary": "OpenAI 发布实时语音模型 GPT-Live-1.2，原生支持全双工视频。它把 GPT-Live-1 的全双工语音架构扩展到视频，对话中可以打开手机摄像头或共享手机屏幕，模型可以同时听、说、看，遇到复杂问题会交给前沿模型处理。Plus、Pro、Business 和 Enterprise 用户在 ChatGPT 里的语音对话默认改用它，iOS 和 Android 支持实时视频和屏幕共享；免费和 Go 用户默认改用 GPT-Live-1.2 Quip。它也驱动 Codex 的语音和与 dot 的通话。开发者可以在 OpenAI API 里使用它，包括全双工视频，API 新增 10 个声音。Amp 已把语音呼叫 Puck 换成这个模型，称打断变少，转交任务也更准确。",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "Anthropic 宣布从下一代 Opus 起拦截用 Claude 做大模型预训练研究的请求",
+      "summary": "Anthropic 联合创始人、负责安全扩展政策的 Sam McCandlish 发文说，从下一代 Opus 模型起，Anthropic 将拦截用 Claude 做大语言模型（LLM）预训练研究的请求，范围包括预训练数据、分词器、模型架构、优化器和规模扩展。拦截会对用户可见：在 Anthropic 的应用里，被拦截的工作会自动改由较早的 Claude 模型处理，API 开发者可以选择是否这样回退。自 Claude Fable 5.2 起，Anthropic 还调整了公开模型的训练方式，放慢它们在大模型研发上的进步速度，目标是让公开模型在这方面不明显超过 Opus 5.5。日常编程和针对非大语言模型的机器学习不在拦截范围内，Anthropic 内部的研究模型没有这些限制。",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Anthropic 公开研究预览版编程语言 Rattle，面向 AI 写出的可验证代码",
+      "summary": "Anthropic 在 GitHub 公开研究预览版编程语言 Rattle。Rattle 语法类似 Rust，函数可以用 requires 和 ensures 写明前置和后置条件，编译器会检查这些条件，并一直验证到生成的 x86 可执行文件。目标是调试构建比 Rust 快 10 倍，增量模式下从改代码到生成可执行文件不到 100 毫秒。仓库示例包括一个已验证的 zlib，官方说它在初步基准中解压整个文件的速度约为 libdeflate 的 1.5 倍，另有一个已验证的光线追踪器。仓库标明这是研究预览，不维护、不接受贡献，也没有做过安全审计。发布后，Modestas Valauskas 发文指出，它经过验证的解析器会误拒三类本应接受的程序，原因是作为验证依据的语法规范和作者本意不一致。",
+      "url": "https://github.com/anthropics/rattle",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "OpenAI 研究人类如何监督智能体参与的 AI 研究",
+      "summary": "OpenAI 发布研究报告，测量人类如何监督由智能体参与的 AI 研究。OpenAI 请内部研究员回答选择题，内容是他们最近一次 Codex 会话里智能体做了什么。在研究员自己认为最重要、最需要答对的决定上，他们答对的比例是 51%，随机作答的基线是 33%。OpenAI 用分类器分析了 4 月 1 日到 11 月 30 日的 15 万个内部上下文窗口，Codex 在 11 月做出的设计决定是 4 月的 16 倍；在研究人员的对话中，20% 至少包含一个由智能体做出的设计决定。",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "OpenAI 介绍 ChatGPT 的 Intelligent UI，为每个回答生成可交互界面",
+      "summary": "OpenAI 发文介绍 ChatGPT 的 Intelligent UI。这个系统让 ChatGPT 为每个回答生成专门的用户界面，例如画图解释一个概念，或做一个可以操作的小工具。回答格式类似 MDX，基于 Markdown、JSX 和 JavaScript，并使用 OpenAI 自己的组件库。为此 OpenAI 新做了服务端编译器、客户端运行时和各平台原生渲染器，官方称这是 ChatGPT 上线以来回答系统最大的几次改动之一。模型写出的代码在隔离的沙箱里运行，再把界面更新交给渲染器。",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "Skydive 支持 Windows，Plus 和 Business Standard 用户可每周免费试用一小时",
+      "summary": "ChatGPT 官方账号说，实时电脑操作功能 Skydive 进入 Windows 版 ChatGPT 桌面应用。12 月 15 日报道 Skydive 发布时，它用于在 Mac 上用语音或文字实时操作电脑。从今天起，Plus 和 Business Standard 用户在 Windows 和 Mac 上都可以每周免费试用 Skydive 最多 1 小时，直到 1 月 2 日，用量包含在内。",
+      "url": "https://x.com/ChatGPT/status/2134029835479499198",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "Meta 发布开放权重模型 Muse Glimmer 1.5，30B 参数，可在本地运行",
+      "summary": "Meta 发布 Muse Glimmer 1.5，一个 30B 参数的稠密多模态语言模型，可在 Mac 或配备单张消费级 GPU 的 PC 上运行。它和 Muse Glimmer 1.0 用同一种架构，官方称它的智能体和编程能力达到过去需要上千亿参数才能做到的水平。官方评测表中，DeepSWE v1.1 从 1.0 的 4.4 升到 74.1，Terminal-Bench 4.1-AA 从 0.5 升到 34.9。许可证是 Apache 2.0。Meta 同时开源本地推理包 muse-inference，权重在 Hugging Face 提供完整精度和两种量化版本，也可以用 llama.cpp、vLLM 等运行。",
+      "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
+      "tag": "Meta"
+    },
+    {
+      "title": "Bun 1.5 发布，新增提前编译命令 bun compile",
+      "summary": "Bun 发布 1.5。新增的 bun compile 把 JavaScript 和 TypeScript 提前编译成机器码，生成原生可执行文件，npm 包也能一起编译。官方说，编译后的 Express 服务器启动速度是 Bun 即时编译（JIT）的 3.5 倍，内存少 39%；Claude Code 改用提前编译后，内存和 CPU 用量都降低 40%。Bun 现在内置类型检查 bun check、代码检查 bun lint 和格式化 bun fmt，空闲服务器的 CPU 占用降低 71% 到 91%，Bun.serve() 支持 HTTP/2。Bun 1.5 有不兼容变更，例如 Bun.serve() 和 bun build 默认改为生产模式。",
+      "url": "https://bun.com/blog/bun-v1.5",
+      "tag": "Bun"
+    },
+    {
+      "title": "Grok Build 的云端 Agent 可以在 Mac 上运行",
+      "summary": "Grok Build 官方账号说，云端 Agent 现在可以在 Mac 上运行，并在各种操作系统上并行运行。它们可以用 Xcode 构建 iOS 应用，在模拟器里测试，并为 PR 录制演示。",
+      "url": "https://x.com/build/status/2133990381687918854",
+      "tag": "Grok Build"
+    },
+    {
+      "title": "Capy 发布 Capy Swarms，让数百个编程智能体协作",
+      "summary": "Capy 发布 Capy Swarms，官方说为此重建了编程智能体的运行框架，支持多智能体协作。官方列出的能力包括：共享状态比 git 快 400 倍，每个人类回合可以运行 400 次以上智能体，支持任意模型、数千台云虚拟机和可调整的花费上限。用法是先设定 /goal，再运行 /swarm，只在确实需要人决定时介入。",
+      "url": "https://x.com/capydotai/status/2133972355907309693",
+      "tag": "Capy"
+    },
+    {
+      "title": "aidenybai 发布 TLA-ts，为 TypeScript 提供形式化验证",
+      "summary": "aidenybai 发布 TLA-ts，为 TypeScript 提供形式化验证。他称用它在开源项目里找出了 1000 多个 bug。",
+      "url": "https://x.com/aidenybai/status/2133966772025901418",
+      "tag": "工具"
+    }
+  ]
+}
