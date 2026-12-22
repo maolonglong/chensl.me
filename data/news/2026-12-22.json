@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-22",
+  "title": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，OpenAI 推出 Voyager 计划并提供 GPT-Ada",
+  "summary": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，价格与上一代相同，并在假期把符合条件的付费方案用量提高到最多 2 倍。OpenAI 推出 Voyager 计划，首个模型是 GPT-Ada，同时发布网络安全模型 GPT-6.2 Cyber。Kimi 发布面向日常工作的 Kimi K3.2 Flash。",
+  "items": [
+    {
+      "title": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6",
+      "summary": "Anthropic 于 12 月 21 日发布 Claude Opus 5.6 和 Claude Sonnet 5.6，用于编程、分析和设计。Opus 5.6 比 Opus 5.5 更会核对来源和检查自己的结果，视觉和空间能力提升明显，更适合做模拟、可视化、前端和 3D 模型。Sonnet 5.6 成为 claude.ai 免费方案的默认模型。Anthropic 公布的 FrontierCode 2.0 上，Opus 5.6 在 xhigh 档得 57.6%，Sonnet 5.6 得 52.1%，GPT-6.3 Astra 为 44.1%。价格与上一代相同：Opus 每百万输入 token 4 美元、输出 20 美元，Sonnet 为 2 美元和 10 美元。两个模型都加了防护，覆盖生物、网络安全、密码学，以及大模型预训练这一小块 AI 研究，相关请求多数会转到更早的模型。12 月 21 日到 1 月 3 日，符合条件的 Pro、Max、Ultra、Team 和按席位的 Enterprise 方案用量最多提高到 2 倍。",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "OpenAI 推出 Voyager 计划，首个模型是 GPT-Ada",
+      "summary": "OpenAI 推出 Voyager 计划，让合作的公司和科研机构提前用上下一代 AI 能力，并一起开发新能力。首个通过该计划提供的模型是 GPT-Ada。OpenAI 说，GPT-Ada 在内部改进了已经高度优化的软件，一名工程师用两天写出一个 JavaScript 引擎，目前在内部使用，并准备用于生产。在从零设计 64 位乱序 RISC-V 处理器核心的评测里，最高推理强度下 90% 的设计满足全部三项标准，通过的设计平均估计吞吐量是参考核心的 5.0 倍，GPT-6.3 Astra 为 2.1 倍。SemiAnalysis 的芯片设计基准 GDPx 上，GPT-Ada 在 persistent 模式得 37.1 分。目前只面向受邀合作方，GitHub 说 GPT-Ada 已在 GitHub Copilot 向少量客户做私有预览。",
+      "url": "https://openai.com/index/voyager",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "物理学家用 GPT-Ada 推进两个研究了几十年的问题",
+      "summary": "OpenAI 介绍，物理学家在两篇新预印本里用 Voyager 计划的首个模型 GPT-Ada 推进了长期未解的问题。一篇由 G. Bruno De Luca、Eva Silverstein 和 Gonzalo Torroba 撰写，结合此前关于卡西米尔力的工作和多组研究者的成果，给出目前最简单的、在 M 理论中描述宇宙加速膨胀的模型。另一篇提出一种随时间模拟构成物质的基本粒子的方法，同时避免多余粒子干扰模拟，让实时模拟标准模型中所有粒子的相互作用更近一步。",
+      "url": "https://openai.com/index/gpt-ada-physics",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "OpenAI 发布网络安全模型 GPT-6.2 Cyber，并扩大 Daybreak 访问",
+      "summary": "OpenAI 发布 GPT-6.2 Cyber，用于发现漏洞利用、修补相关缺陷，并检查补丁是否经得住攻击，即使没有源代码也能分析编译后的软件和固件。在测试能否利用已知漏洞在 Chrome 渲染进程中执行任意代码的 ExploitBench Plus 上，GPT-6.2 Cyber 在 82.7% 的案例中做到任意代码执行，Gemini Titanium 为 63.5%，输出 token 比后者少 5 倍以上。该模型先提供给部分 Daybreak Red 客户，也可通过 Amazon Bedrock 使用。所有 Daybreak Red 客户还能用上拒绝更少的 GPT-6.3 Astra，但它仍限制部分进攻性安全任务。Daybreak Blue 则邀请更多个人和公司测试拒绝更少的 GPT-6 Astra 和 GPT-6.1 Sol。",
+      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "Kimi 发布面向日常工作的 Kimi K3.2 Flash",
+      "summary": "Kimi 发布 Kimi K3.2 Flash，这是它第一个 Flash 模型，侧重速度和成本。上下文窗口 100 万 token，原生支持图片和视频输入，覆盖编程、推理和智能体任务。Kimi 说，在自家模型里，K3.1 Pro 在更难的任务上仍更强，K3.2 Flash 与其他前沿模型之间也还有差距。它已在 Kimi Work、Kimi Code、Kimi.ai 和 Kimi 应用陆续上线，API 和开放权重会在随后几周推出。计划中的 API 价格为每百万输入 token 0.30 美元、输出 1.20 美元，缓存输入每百万 token 0.006 美元。",
+      "url": "https://kimi.ai/blog/kimi-k3-2-flash",
+      "tag": "Kimi"
+    },
+    {
+      "title": "Anthropic 公布一次为期 14 天的 AI 自我改进限速试点",
+      "summary": "Anthropic 公布一次限速试点的结果。11 月 30 日它宣布，新的前沿模型在 14 天内可以用于安全等工作，但不能用于做出能力更强的模型。试点对象是 12 月 3 日完成训练的内部模型 Model 8。初步结果显示，这 14 天里该模型 0.3% 的用量直接用于试点要暂停的能力研究，上一个前沿模型在投入使用的前 14 天约为 12%。Anthropic 说会继续改进做法，并希望这些经验能给考虑类似等待期的实验室和政策制定者参考。",
+      "url": "https://www.anthropic.com/news/piloting-a-speed-limit",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Claude Code 更新 /doctor prompt-audit，找出新模型不再需要的说明",
+      "summary": "Claude Code 开发者账号说，最新版更新了 /doctor prompt-audit。在 Opus 5.6 或 Sonnet 5.6 上运行它，可以找出 CLAUDE.md 和 skills 里新模型已经不需要的说明。在 API 上开发时，还可以用 /claude-api migrate 把代码改到适配新模型，用 /claude-api prompt-audit 找出提示词里过时的说明。",
+      "url": "https://x.com/ClaudeDevs/status/2135116572239057194",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Anthropic 发布更新后的 Claude 宪法",
+      "summary": "Anthropic 发布 Claude 宪法的第 2 版。这份文件描述训练 Claude 时希望它具备的品格和行为。Anthropic 说，新版在内容和思路上与 2026 年 1 月发布的第 1 版大体相近，更新不意味着 Claude 的日常行为会有明显变化。多数修改是把表述写清楚，并更明确地处理一些情况，比如 Claude 如何与其他 AI 智能体协作。宪法以 CC0 1.0 许可发布，任何人都可以自由使用。",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Google Antigravity 推出 Android 和 iOS 原生应用",
+      "summary": "Google Antigravity 的官方账号说，原生移动应用当天开始在 Android 和 iOS 陆续推出，用来随时启动和管理智能体。不用电脑也能启动远程智能体，也可以和桌面版、命令行版的 Antigravity 配合，查看实时进度，审阅计划和代码差异，并随时调整智能体。",
+      "url": "https://x.com/antigravity/status/2135071849931559109",
+      "tag": "Google"
+    },
+    {
+      "title": "Grok Build 命令行可以在终端里启动云端智能体",
+      "summary": "Grok Build 的官方账号说，现在可以在终端里启动运行于 macOS、Windows 或 Linux 虚拟机的云端智能体。在 Grok Build 命令行里，提示词以 & 开头就会在云端运行，输入 /project 可以让一组云端智能体并行工作。关掉终端后，它们会继续运行。12 月 19 日的公开新闻写过 Grok Build 的云端智能体可以在 Mac 上运行，这次新增的是从终端启动，并支持 Windows 和 Linux 虚拟机。",
+      "url": "https://x.com/build/status/2135142326679019936",
+      "tag": "Grok Build"
+    },
+    {
+      "title": "Grok Bot 在 Slack 里可以像队友一样协作",
+      "summary": "Grok Bot 的官方账号说，Bot 现在能在 Slack 里像队友一样工作：找到该标记的人，知道谁不在，并在你没有回复时跟进。在任意 Slack 话题里标记 @Bot，你自己的 Bot 会用自己的名字和头像回复。更新日志日期为 12 月 20 日，需要桌面版 1.14.0 或更新版本。Bot 在 Slack 里会写较短的回复，在大频道里除非被标记否则保持安静，也能听语音片段，并发现消息被编辑。",
+      "url": "https://grok.com/product/bot/changelog",
+      "tag": "Grok Bot"
+    }
+  ]
+}
