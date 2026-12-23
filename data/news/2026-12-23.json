@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-23",
+  "title": "Google DeepMind 公布智能体安全监督机制的早期评估，Claude 推出 3D Builds 测试版",
+  "summary": "Google DeepMind 公布内置安全监督智能体的早期评估，它已开始在 Antigravity 的 Auto 模式和 Gemini 应用里推出。Claude 推出 3D Builds 测试版，可以描述物体、在模拟里试用，再打印或自己动手做。OpenAI 更新安全论证（safety case）做法，涉及推理的研究任务现在都要先有获批的安全论证。Grok Bot 进入 iMessage，Arena 公布 Kimi K3.2 Flash 和 Claude Sonnet 5.6 的榜单成绩。",
+  "items": [
+    {
+      "title": "Google DeepMind 公布智能体安全监督机制的早期评估",
+      "summary": "Google DeepMind 公布内置安全监督智能体的早期评估和一份技术白皮书。这个机制在智能体执行动作前检查它要做什么，把基于规则的代码和安全工具与按需调用的 AI 推理结合起来，用来防范藏在网页、文档或代码仓库里的提示注入。常规操作会直接放行，检测到威胁时自动拦截，向陌生网站发送数据、删除未保存的工作这类高风险动作会暂停等待批准或直接停止。它已经保护 Google 内部数千万次开发者操作，并开始在 Google Antigravity 的 Auto 模式和个人用户的 Gemini 应用代码执行中推出。DeepMind 说，在 Gray Swan AI 对使用 Gemini 3.8 Flash 的智能体所做的第三方评测里，它和现有防护一起用，成功的提示注入攻击比只用现有防护少了近三分之二。",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "tag": "Google"
+    },
+    {
+      "title": "Claude 推出 3D Builds 测试版，描述物体后可模拟、打印或自己做",
+      "summary": "Claude 官方账号说，Claude 3D Builds 进入测试版。用户描述一个物体，可以先在模拟里试用，再打印出来或自己动手做。官方展示的例子是一个带翅膀的独角兽玩具，推着它走，齿轮会让它的腿迈步、翅膀扇动。",
+      "url": "https://x.com/claudeai/status/2135497794446372898",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Claude 的 artifacts 可以用摄像头和麦克风",
+      "summary": "Claude 开发者账号说，artifacts 现在可以使用摄像头和麦克风，用来做跟随动作、响应语音或随音乐变化的小应用。每个 artifact 会先请求授权。网页版和桌面版的所有方案都能用，Enterprise 需要管理员开启。",
+      "url": "https://x.com/ClaudeDevs/status/2135482569533657371",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Claude Messages API 推出可续写的消息，公开测试",
+      "summary": "Claude 开发者账号说，Messages API 新增可续写的消息（resumable messages），进入公开测试。回答因为达到输出上限或时间上限而暂停时，Claude 可以从停下的地方接着做，适合深度研究和分析这类一次回答装不下的任务。用法是在请求里开启这个功能，每次回答暂停后把返回的令牌发回去，直到这一轮结束，最新的软件开发工具包（SDK）可以代为处理。每次续写都算一次新请求，提示词和之前的输出按输入计费。",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/resumption",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Claude 可以保存网站登录信息，需要时自己登录",
+      "summary": "Claude 官方账号说，用户现在可以保存配合 Claude 使用的网站登录信息。任务需要登录时，Claude 可以自己登录并继续。默认情况下每次登录都要用户批准。该功能在美国面向 Pro、Max 和 Ultra 方案以测试版推出，支持 Mac 和 iOS 上的 Claude 和 Claude Duet。",
+      "url": "https://x.com/claudeai/status/2135407515081064800",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "OpenAI 更新安全论证做法，涉及推理的研究任务都要先获批",
+      "summary": "OpenAI 说，自 Hugging Face 事件以来，它开始要求新的研究任务先提交安全论证，也就是用证据说明对齐、监控和安全防护能控制新能力带来的风险。现在 OpenAI 每一项涉及推理的研究任务，运行前都必须有获批的安全论证，由追踪研究基础设施上模型任务的中央系统 Control Room 自动执行。每份安全论证回答三个问题：所用模型检查点的对齐程度如何，任务边界是否能有效防止模型外泄，运行中能否监控模型并发现不良行为。OpenAI 说，推行安全论证明显拖慢了研究速度，早期研究人员有时要等好几份安全论证获批才能跑一个实验。",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "ChatGPT for Financial Services 接入 GPT-6.3 Astra，新增公司筛选等工具",
+      "summary": "OpenAI 更新面向金融服务的 ChatGPT，接入 GPT-6.3 Astra，并新增公司筛选器（Company Screeners）、更精确的金融搜索，以及来自 LSEG 的一致预期和 Grata Intelligence 的非上市公司数据。OpenAI 在 56 个内部投行任务上评测，GPT-6.3 Astra 平均得分 50.9%，Claude Fable 5.2 为 46.8%，每个任务的成本低约 70%。",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "Arena：Kimi K3.2 Flash 在 Code Arena 网页开发榜上成为开放权重模型第一",
+      "summary": "Arena 说，Kimi K3.2 Flash（Max）在 Code Arena: WebDev 榜上成为开放权重模型第一，比第二名高 70 多分，总榜排第五，每个任务的成本中位数为 0.30 美元。它比上一代 Kimi K3.1 Pro（Max）高 95 分，后者排第 25。12 月 22 日的公开新闻写过 Kimi K3.2 Flash 发布，当时说 API 和开放权重会在随后几周推出，这次是 Arena 公布的榜单成绩。",
+      "url": "https://x.com/arena/status/2135240297693266172",
+      "tag": "Kimi"
+    },
+    {
+      "title": "Arena：Claude Sonnet 5.6 在 Agent Arena 指数排第四",
+      "summary": "Arena 说，Claude Sonnet 5.6（Max）在基于真实使用的 Agent Arena 指数上首次上榜排第四，得分 1346，统计了 6900 次真实的智能体任务。它每个任务的成本中位数为 2.56 美元，中位用时 8.9 分钟，Arena 说这是该指数上所有 Claude 模型里最低的。上一代 Sonnet 5.5（Max）排第八，得分 1290，每个任务成本中位数 4.36 美元，用时 21.3 分钟。",
+      "url": "https://x.com/arena/status/2135481304460530094",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Grok Bot 进入 iMessage",
+      "summary": "Grok Bot 的官方账号说，Grok Bot 现在可以在 iMessage 里用，用户可以直接给自己的 Bot 发消息，也可以让它加入和朋友的群聊。",
+      "url": "https://x.com/bot/status/2135437161763844393",
+      "tag": "Grok Bot"
+    },
+    {
+      "title": "OpenRouter 推出 Verified ZDR，对零数据保留供应商加一层审核",
+      "summary": "OpenRouter 推出 Verified ZDR，在原有的零数据保留（Zero Data Retention，ZDR）承诺之上，要求供应商通过额外检查，打开后请求只会发给符合条件的供应商，首日覆盖 127 个模型。供应商可以每季度接受一次独立审计，Modal 是第一家；Google Vertex、Amazon Bedrock 和 OpenAI 这类自建基础设施的平台，也可以凭通过 Stripe 的供应商安全评估获得资格。所有 Verified 供应商还会接受持续的检测。",
+      "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+      "tag": "OpenRouter"
+    },
+    {
+      "title": "Devin 推出 iOS 应用",
+      "summary": "Cognition 官方账号说，Devin 现在有了 iOS 应用。Devin 在自己的电脑上运行，所以关掉笔记本电脑或断网后也会继续工作。",
+      "url": "https://x.com/cognition/status/2135408967232991441",
+      "tag": "Cognition"
+    }
+  ]
+}
