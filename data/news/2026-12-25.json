@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-25",
+  "title": "腾讯混元开放 Hy4.1 flash 权重，Mistral 更新 Vibe 的编程智能体框架",
+  "summary": "今天没有 OpenAI、Anthropic 或 Google 的新模型发布。腾讯混元在 12 月 24 日发布 Hy4.1 flash 并开放权重，前几期公开新闻没有写过，12 月 25 日又说它在 OpenCode 和 WorkBuddy 上免费。Mistral 为编程工具 Vibe 更新了运行框架。yetone 以 MIT 协议开源 Alma。Arena 公布 Claude Opus 5.6 在 3D 榜上排第二。vLLM 发布 v0.36.0。",
+  "items": [
+    {
+      "title": "腾讯混元发布 Hy4.1 flash，并开放权重",
+      "summary": "腾讯混元官方账号在 12 月 24 日发布 Hy4.1 flash，称它比 Hy4 flash 有明显提升。模型卡写明，它共有 2200 亿参数，其中含 640 亿 Engram 参数，每个 token 激活约 120 亿参数；原生接受文本和图片输入，上下文最长 100 万 token。官方说，它更擅长改幻灯片、处理文档和表格，也能用一条提示生成更好的前端，尤其是 SVG、二维动画和 Code2Img。腾讯报告，它在 OSWorld 2.1 电脑操作评测上的任务成功率为 74.9%，比 Hy4 flash 高 6.8 个百分点。权重已在 Hugging Face 放出，许可证是腾讯 Hy 自定义协议，发布当天就支持 vLLM 和 SGLang。12 月 25 日，腾讯 AI 新闻账号说，Hy4.1 flash 现在可以在 OpenCode 和 WorkBuddy 上免费使用。前几期公开新闻没有写过这次发布。",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "tag": "腾讯"
+    },
+    {
+      "title": "Mistral 为 Vibe 发布更好的编程智能体运行框架",
+      "summary": "Mistral 官方账号说，Mistral 5 发布一周后，他们为编程工具 Vibe 放出了更好的运行框架（harness）。按 Artificial Analysis 的编程智能体指数（Coding Agent Index），Mistral 5 Nano 从 31 分升到 42 分，Flash 从 43 分升到 47 分。",
+      "url": "https://x.com/MistralAI/status/2136113685974421903",
+      "tag": "Mistral"
+    },
+    {
+      "title": "yetone 开源 Alma",
+      "summary": "yetone 说，Alma 已经开源，桌面端、iOS、Android 和服务端的代码都以 MIT 协议放出。GitHub 仓库 yetone/alma 的说明把它写成 AI 智能体运行框架，以及 herdr 在 macOS、Windows、Linux、iPhone 和 Android 上的图形界面客户端。",
+      "url": "https://github.com/yetone/alma",
+      "tag": "工具"
+    },
+    {
+      "title": "Arena：Claude Opus 5.6 在 3D 榜上排第二",
+      "summary": "Arena 说，Anthropic 的 Claude Opus 5.6（High）在 Arena 3D 榜上排第二，得分 1960，比 Claude Fable 5.2（xHigh）高 55 分。Opus 5.6 进入 3D 的帕累托前沿，每项任务的成本中位数为 3.57 美元，比 Fable 的 12.23 美元低 71%。和上一代 Opus 5.5（Max）相比，它高 68 分，每项任务的成本中位数从 8.94 美元降到 3.57 美元，低 60%。",
+      "url": "https://x.com/arena/status/2136120887032074706",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Google DeepMind 展示 Antigravity 的人机交互插件",
+      "summary": "Google DeepMind 说，Gemini Helium 为四个小机器人编排了一场现场节日舞蹈。用 Google Antigravity 里新的人机交互（Human-Robot Interaction）插件，可以把音频变成和节拍同步的动作。",
+      "url": "https://x.com/GoogleDeepMind/status/2136144985380864079",
+      "tag": "Google"
+    },
+    {
+      "title": "Antigravity 桌面应用支持 30 种语言",
+      "summary": "Google Antigravity 官方账号说，Antigravity 应用现在支持 30 种语言。桌面应用启动时会自动匹配系统语言，包括日语、韩语、西班牙语、葡萄牙语、简体中文、繁体中文、法语、德语、印地语和越南语等。之后可以在设置、外观、语言里随时切换，不用重启。",
+      "url": "https://x.com/antigravity/status/2136339492994711864",
+      "tag": "Google"
+    },
+    {
+      "title": "vLLM 发布 v0.36.0",
+      "summary": "vLLM 官方账号发布 v0.36.0，称这一版有 427 位贡献者的 1055 个提交，其中 107 人是第一次贡献。发布说明列出的新模型支持包括 Qwen4 MoE（支持 NVIDIA、ROCm 和 XPU）、Amazon-FMR Ergo、Molmo3、Cohere Transcribe 2.0 和 SigLIP2 NaFlex。这一版还加入 Hopper SM90 上基于 FlashAttention 4 的原生 FP8 KV 注意力，以及 Rust 前端对 Anthropic /v1/messages 的支持。",
+      "url": "https://x.com/vllm_project/status/2136421760413389225",
+      "tag": "vLLM"
+    }
+  ]
+}
