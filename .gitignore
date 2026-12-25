@@ -2,6 +2,8 @@
 /resources/_gen/
 /tmp/
 .hugo_build.lock
+/node_modules/
+/.cloudflare/
 .wrangler/
 .DS_Store
 /designs/

@@ -1,0 +1,8 @@
+{
+  "name": "chensl.me",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "cf": "1.4.0"
+  }
+}
