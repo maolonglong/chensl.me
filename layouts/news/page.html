@@ -1,6 +1,6 @@
 {{ define "main" }}
   <h1 class="post-title">{{ .Title }}</h1>
-  <p>{{ partial "date.html" .Date }}</p>
+  <p class="post-date">{{ partial "date.html" .Date }}</p>
   <p>{{ .Params.summary }}</p>
   {{ partial "news-items.html" .Params.items }}
 {{ end }}

@@ -1,5 +1,5 @@
 {{ define "main" }}
   <h1 class="post-title">{{ .Title }}</h1>
-  <p>{{ partial "date.html" .Date }}</p>
+  <p class="post-date">{{ partial "date.html" .Date }}</p>
   {{ .Content }}
 {{ end }}

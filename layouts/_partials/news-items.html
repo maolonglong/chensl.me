@@ -4,9 +4,12 @@
 {{- $items := . -}}
 {{- range $tags }}
 <h2>{{ . }}</h2>
-<ul>
+<ul class="news-items" role="list">
   {{- range where $items "tag" . }}
-  <li><a href="{{ .url }}">{{ .title }}</a>：{{ .summary }}</li>
+  <li>
+    <p class="news-item-title"><a href="{{ .url }}">{{ .title }}</a></p>
+    <p class="news-item-summary">{{ .summary }}</p>
+  </li>
   {{- end }}
 </ul>
 {{- end }}

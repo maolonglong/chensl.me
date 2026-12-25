@@ -5,7 +5,7 @@
 
 :root {
   color-scheme: light dark;
-  --width: 720px;
+  --width: 44rem;
   --font-main: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial,
     "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Noto Sans SC",
     "Source Han Sans SC", "Microsoft YaHei", sans-serif;
@@ -76,6 +76,12 @@
   }
 }
 
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
@@ -108,9 +114,48 @@ body {
 h1, h2, h3, h4, h5, h6 {
   color: var(--color-tx);
   font-weight: 600;
-  letter-spacing: -0.015em;
-  line-height: 1.35;
+  line-height: 1.3;
   text-wrap: balance;
+}
+
+main h1 {
+  font-size: 1.625rem;
+  line-height: 1.25;
+  letter-spacing: -0.01em;
+  margin: 0 0 0.75rem;
+}
+
+main h2 {
+  font-size: 1.25rem;
+  line-height: 1.3;
+  letter-spacing: -0.005em;
+  margin: 2.25rem 0 0.5rem;
+}
+
+main h3 {
+  font-size: 1.0625rem;
+  line-height: 1.35;
+  margin: 1.75rem 0 0.4rem;
+}
+
+main h4,
+main h5,
+main h6 {
+  font-size: 1rem;
+  line-height: 1.4;
+  margin: 1.5rem 0 0.35rem;
+}
+
+main > :first-child {
+  margin-top: 0;
+}
+
+main :is(h1, h2, h3, h4, h5, h6) + * {
+  margin-top: 0;
+}
+
+main h2 + h3 {
+  margin-top: 0.75rem;
 }
 
 p, blockquote, li {
@@ -193,7 +238,7 @@ summary:focus-visible {
 }
 
 header {
-  margin-bottom: 1.5rem;
+  margin-bottom: 2rem;
 }
 
 .title {
@@ -242,8 +287,12 @@ main {
 }
 
 .post-title {
-  line-height: 1.35;
   margin-bottom: 0.35rem;
+}
+
+.post-date {
+  margin: 0 0 1.75rem;
+  line-height: 1.4;
 }
 
 time {
@@ -490,4 +539,28 @@ ul.blog-posts li a:visited {
 ul.blog-posts li a:visited:hover,
 ul.blog-posts li a:visited:focus-visible {
   color: var(--color-action);
+}
+
+main h2 + ul.news-items {
+  margin-top: 0.875rem;
+}
+
+ul.news-items {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem;
+}
+
+ul.news-items li + li {
+  margin-top: 1.5rem;
+}
+
+.news-item-title {
+  margin: 0 0 0.25rem;
+  font-weight: 600;
+  line-height: 1.45;
+}
+
+.news-item-summary {
+  margin: 0;
 }
