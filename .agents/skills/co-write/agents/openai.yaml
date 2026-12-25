@@ -1,0 +1,5 @@
+interface:
+  display_name: "Co-write"
+  short_description: "Human-led writing workflow: frame claim and materials, build a beat sheet, review the draft, then polish."
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "write": {
+      "commit": "59f3ee707a24f1bfaa632f4c06c60dac91013278",
+      "computedHash": "d53633d79d601b0465c55c02eb895449982720c9d47a5c8249b0510d9d09aea1",
+      "skillPath": "skills/write/SKILL.md",
+      "source": "tw93/Waza",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
