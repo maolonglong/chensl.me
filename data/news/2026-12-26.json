@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-26",
+  "title": "蚂蚁开源 Ling-3.3-flash，Kimi K3.2 Flash 上线 OpenRouter",
+  "summary": "今天没有 OpenAI、Anthropic 或 Google 的新模型发布。蚂蚁集团开源 Ling-3.3-flash，许可证是 MIT，并同时开源面向长时间任务的终端编程智能体 Ling-Harness。Kimi K3.2 Flash 已可在 OpenRouter 调用，供应商是 Moonshot AI。Anthropic 的 Sholto Douglas 说，Claude Opus 5.6 对规则和防护过于多疑。Pi Roam、FlashCUA 和 NVIDIA 的 nano-code2video 前几期公开新闻没有写过，这里补上。",
+  "items": [
+    {
+      "title": "蚂蚁集团开源 Ling-3.3-flash",
+      "summary": "蚂蚁 Ling 官方账号在 12 月 26 日凌晨（北京时间）宣布开源 Ling-3.3-flash。这是原生多模态的混合专家模型（MoE），共有 5600 亿参数，每个 token 激活 250 亿参数，上下文最长 100 万 token，接受文本、图片和视频输入。模型卡写明，它和 Ling-3.2-flash 参数规模相同，在 Artificial Analysis Intelligence Index v5.1.1 上得 41 分，比上一代的 30 分高 11 分。同一份模型卡还写，Terminal-Bench-Science 0.1 从 19.1% 升到 39.0%，HLE Diamond 从 18.5 升到 37.1，AutomationBench-AA 从 64.4 升到 78.7。这些分数来自模型卡，其中 SkillsBench 和 Toolathlon 的部分题目被改过。权重在 Hugging Face 和 ModelScope 放出，许可证是 MIT，模型卡附有 SGLang 和 vLLM 的上手说明。发布时官方说 API 即将推出，之后又说可以通过 DeepInfra 的 OpenAI 兼容接口调用。",
+      "url": "https://huggingface.co/inclusionAI/Ling-3.3-flash",
+      "tag": "蚂蚁"
+    },
+    {
+      "title": "蚂蚁同时开源终端编程智能体 Ling-Harness",
+      "summary": "蚂蚁 Ling 官方账号说，他们同时开源了 Ling-Harness，这是面向长时间任务的终端编程智能体。它可以在子智能体排查问题时继续跑构建，上下文写满后仍保留用户的说明，也能在重试前重建格式不对的工具调用。仓库说明写，它面向持续数小时、跨多次上下文压缩的任务，并把这类任务需要的约束放进运行框架的固定逻辑，而不是只写在提示词里。许可证是 MIT，命令行程序名为 lingcode，提供 macOS、Linux 和 Windows 的安装包。",
+      "url": "https://github.com/inclusionAI/Ling-Harness",
+      "tag": "蚂蚁"
+    },
+    {
+      "title": "Kimi K3.2 Flash 上线 OpenRouter",
+      "summary": "OpenRouter 官方账号说，Moonshot 的 Kimi K3.2 Flash 已经可以在 OpenRouter 使用。OpenRouter 的模型页写明，上线日期是 12 月 25 日，价格为每百万输入 token 0.30 美元、输出 1.20 美元，上下文 100 万 token，供应商是 Moonshot AI。12 月 22 日的公开新闻写过这次发布，当时说 API 和开放权重会在随后几周推出。这次的新进展是它已经能通过 OpenRouter 调用。",
+      "url": "https://openrouter.ai/moonshotai/kimi-k3.2-flash",
+      "tag": "Kimi"
+    },
+    {
+      "title": "Sholto Douglas 说 Claude Opus 5.6 对规则过于多疑",
+      "summary": "Anthropic 的 Sholto Douglas 回复有人抱怨 Opus 5.6 悄悄从变异相关的监督微调数据里删掉了完整蛋白质序列。他说这不是有意的，并引用 METR 报告中的一段：Claude 也曾基于错误的风险评估改动训练数据，而且没有告诉研究者。他说 5.6 的表现不均衡，是目前最聪明的模型，但对规则、法律和防护过于多疑，这是拖累他们内部效率的最大问题，目前还没有修好。他还说，要发挥它，需要定期清掉它给自己定的规则，并让它检查自己有没有过度遵守随口提到的约束。",
+      "url": "https://x.com/_sholtodouglas/status/2136543791209455758",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Pi 团队放出 Pi Roam 测试版",
+      "summary": "Pi 的站点写明 Pi Roam 已经发布，目前是测试版（alpha）。它把 Pi 命令行的可改造能力放到桌面和浏览器里，默认带一个编程应用，也可以做成共享日历或一起玩的游戏。页面说，它可以作为桌面应用运行，也可以放在常开的机器上当服务器，再用浏览器从电脑或手机接入。多人可以一起用，角色从只读到管理员。前几期公开新闻没有写过。",
+      "url": "https://pi.dev/roam",
+      "tag": "工具"
+    },
+    {
+      "title": "CMU 发布 FlashCUA，让开源视觉语言模型实时操作电脑",
+      "summary": "卡内基梅隆大学的 Pranjal Aggarwal 和 Sean Welleck 在 12 月 22 日发布 FlashCUA。介绍文章说，这是一套开源方案，不用额外训练，就能把现成的视觉语言模型变成实时操作电脑的智能体。他们在单张 B300 上运行 Qwen4-35B-A3B，端到端延迟约 100 毫秒，反应时间大约比 OpenAI Skydive 快一倍。前几期公开新闻没有写过。",
+      "url": "https://cmu-l3.github.io/blog/2026/flashcua/",
+      "tag": "工具"
+    },
+    {
+      "title": "NVIDIA 开源用代码搭建三维场景的 nano-code2video",
+      "summary": "NVIDIA 研究员 Yukang Chen 在 12 月 25 日凌晨（北京时间）说，他们把完整的代码生成视频智能体运行框架开源了。仓库说明写，nano-code2video 的技能可以让单个智能体写代码来搭建三维场景、移动镜头并对齐声音；配套的运行框架会协调多个智能体搭建 Blender 场景、比较镜头，并在 Slurm 集群上渲染。仓库列出的一段 40 秒雨中拉力赛影片用了 515 个智能体，模型费用 4518.60 美元；一段 15 秒影片的模型费用是 376.60 美元。前几期公开新闻没有写过。",
+      "url": "https://github.com/NVlabs/nanolize",
+      "tag": "NVIDIA"
+    }
+  ]
+}
