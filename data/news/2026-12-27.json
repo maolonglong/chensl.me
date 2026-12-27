@@ -1,0 +1,49 @@
+{
+  "date": "2026-12-27",
+  "title": "OpenAI 公开完整 Birch 和 Swinnerton-Dyer 猜想的手稿，Antigravity 可直接发布网页应用",
+  "summary": "今天没有 OpenAI、Anthropic 或 Google 的新模型发布。OpenAI 的数学仓库在 12 月 25 日加入一组手稿，称证明了数域上阿贝尔簇的完整 Birch 和 Swinnerton-Dyer 猜想，Greg Brockman 在 12 月 27 日转发了这次更新。Google Antigravity 可以从云端智能体把网页应用发布到 Cloud Run。Pi Roam 增加了在 Mac 和 Windows 上后台操作应用的插件。蚂蚁 inclusionAI 放出把多个 Qwen4 专家模型合成一个的 Uni-Merge。",
+  "items": [
+    {
+      "title": "OpenAI 数学仓库加入完整 Birch 和 Swinnerton-Dyer 猜想的手稿",
+      "summary": "OpenAI 的数学仓库 history.md 在 12 月 25 日的更新里加入八篇手稿。仓库写明，对每个数域上的阿贝尔簇，他们证明 L 函数在 1 处的首项系数正好是 Birch 和 Swinnerton-Dyer 猜想给出的值，零点的阶等于 Mordell-Weil 秩。同一页回顾 12 月 19 日的结果时说，当时对有理数域上椭圆曲线的秩猜想，一般情况下还没有确定首项系数。仓库说明这些手稿由一个未具名的内部模型产出，应看作原始研究数据，而不是已经定稿的论文；它也说，并非所有结果都有 Lean 形式化。Lean 形式化目录列出了这次的主论文。Dan Roberts 在 12 月 27 日说仓库做了一次迟到的更新，Greg Brockman 随后写道，这是完整 Birch 和 Swinnerton-Dyer 猜想的证明，并包含一些相关理论。前几期公开新闻没有写过这组结果。",
+      "url": "https://github.com/openai/math/blob/main/history.md#december-25-2026",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "Antigravity 可以从云端智能体发布网页应用",
+      "summary": "Google Antigravity 官方账号说，用户可以从托管在 Google Cloud 上的远程智能体直接发布完整的网页应用，得到一个 .cloud.run 网址，托管、Firestore 和登录由 Google Cloud 处理。文档写明，这项功能叫 Antigravity Apps，只在远程智能体里可用，本地会话不行；面向个人 Google AI Pro 和 Google AI Ultra 账号，符合条件的账号可以用免费的 Google Cloud Starter Tier，最多 10 个在线应用，不需要信用卡。配套博客的日期是 12 月 24 日，官方账号在北京时间 12 月 27 日凌晨发帖介绍。前几期公开新闻没有写过。",
+      "url": "https://antigravity.google/blog/holiday-virtual-fireplace-with-antigravity-apps/",
+      "tag": "Google"
+    },
+    {
+      "title": "Pi Roam 增加后台操作 Mac 和 Windows 应用的插件",
+      "summary": "Pi 的作者 Mario Zechner 在北京时间 12 月 26 日晚上说，接到 Pi Roam 的机器除了可以通过 shell 使用，现在还能在 Windows 和 macOS 上做完整的电脑操作，同时用户可以继续做自己的事，另外还有类似远程桌面的控制。仓库说明写，这是一个实验性插件：智能体在后台读取窗口、点击按钮、输入文字和截图，指针不动，窗口也不会被提到前面；人也可以从浏览器或手机看到并控制那台电脑的屏幕。说明还写，它在作者自己的环境里可用，系统和 Pi 更新后可能失效，Windows 部分比 Mac 更新，只在一台虚拟机上试过。12 月 26 日的公开新闻写过 Pi Roam 测试版，当时没有写这个插件。",
+      "url": "https://github.com/badlogic/pi-roam-computer-use",
+      "tag": "工具"
+    },
+    {
+      "title": "蚂蚁 inclusionAI 放出 Uni-Merge 融合模型",
+      "summary": "Hugging Face 上 inclusionAI 的仓库在 12 月 27 日更新。模型卡写明，Uni-Merge-Qwen4-35B-A3B-General-10in1 把 10 个基于 Qwen4-35B-A3B 的开源专家模型合成一个稀疏混合专家模型，其中 3 个是完整的 BF16 权重，7 个是 LoRA 或局部适配器，方法叫 CalibFlow，不做重新训练，也不增加推理开销。模型卡给出的官方自评是，19 项核心基准的平均分从 75.13 升到 77.64。许可证是 Apache-2.0，仓库同时提供 BF16 权重和 GGUF。同一天还更新了几个基于 Qwen3.5 的融合模型。",
+      "url": "https://huggingface.co/inclusionAI/Uni-Merge-Qwen4-35B-A3B-General-10in1",
+      "tag": "蚂蚁"
+    },
+    {
+      "title": "Armin Ronacher 回顾这一年智能体编程的变化",
+      "summary": "Armin Ronacher 在 12 月 27 日发表 Endings and Beginnings。他写道，今年 1 月他还认为模型能力已经见顶，现在看法变了。他年初说过人成了瓶颈，年底则认为人正在越来越多地离开这个循环，拖慢进度的是验证太慢的系统。他还提到，Blood 这门语言有 150 万行代码，两个月写成，他认为不能因为它写得快就当成劣质产物。Simon Willison 当天把它列为推荐阅读。",
+      "url": "https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/",
+      "tag": "工具"
+    },
+    {
+      "title": "Thariq 分享一个让模型列出设计决定的提示词",
+      "summary": "Thariq 在北京时间 12 月 27 日凌晨分享一个他最近在用的提示词：实现过程中，把提示词里没有写明、但实际碰到的品味和设计决定记下来，结束时一并列出，并写上每一项考虑过的其他选项。他说，模型现在能同时处理多件事，半年前他还试过让模型这样做，当时做不到。",
+      "url": "https://x.com/trq212/status/2136923689232855137",
+      "tag": "工具"
+    },
+    {
+      "title": "Boris Cherny 分享一个给大型旧代码库用的检查提示",
+      "summary": "Anthropic 的 Boris Cherny 在北京时间 12 月 27 日早上转发了他前一天的一条回复，并说这是一个可以在大型旧代码库上试的提示。原回复写的做法是：查看过去的每一个 bug 和回归，补上本来能拦住它们的持续集成检查，尽量用类型和 lint 规则这类简单检查，并确认这些修复不会很快再次退化；目标是找到能拦住九成过去故障的防护。他说 Claude 很难做到九成，但在 Claude Code 的代码库上跑了一夜，比较容易做到大约三到四成。",
+      "url": "https://x.com/bcherny/status/2136639215517786301",
+      "tag": "Anthropic"
+    }
+  ]
+}
