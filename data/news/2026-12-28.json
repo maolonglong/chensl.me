@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-28",
+  "title": "Google DeepMind 给 Gemini 加上限制密码分析的防护，蚂蚁放出 Duo 1.2 权重",
+  "summary": "今天没有 OpenAI、Anthropic 或 Google 的新模型发布。Google DeepMind 在 12 月 27 日说，已开始在 Gemini Carbon 和 Neon 上推出防护，限制用模型破解广泛使用的密码方案。Anthropic 的 Addy Osmani 确认，Claude Desktop 曾在部分账号上测试设备检查，这项测试已经关闭。蚂蚁 inclusionAI 放出全双工音视频交互模型 Duo 1.2 的权重，并开源文档识别模型 DT-OCR-1.0。",
+  "items": [
+    {
+      "title": "Google DeepMind 开始限制 Gemini 协助破解广泛使用的密码方案",
+      "summary": "Google DeepMind 在 12 月 27 日发布说明，日期为当天。文章说，他们会更新生成式人工智能禁止使用政策，更明确地禁止用模型降低广泛使用的密码方案的安全性。配合这次更新，他们已开始在最新的 Gemini 模型上推出防护，目前是 Carbon 和 Neon，用来阻止用 Gemini 破解这些方案、削弱密码学所依赖的困难性假设，或以影响密码学的方式缩小计算复杂性类别之间的差距。文章说，防御方仍可用 Gemini 把代码迁移到后量子密码，或用密码库保护软件；教学和教科书式的密码学、密码分析学习也仍可使用。他们承认这类防护偶尔会误拒，并说会继续减少误拒。前几期公开新闻没有写过这项防护。",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "tag": "Google"
+    },
+    {
+      "title": "Anthropic 确认 Claude Desktop 曾测试设备检查，现已关闭",
+      "summary": "Anthropic 的 Addy Osmani 在北京时间 12 月 28 日凌晨回复说，这是在部分 Claude Desktop 账号上做的测试，用来发现账号农场和转售 Claude 访问权限的人，后者违反他们的政策。他说测试没有读取聊天内容，并且已经关闭；如果以后决定把它纳入滥用防护，会再说明做法。开源项目 LiteLoaderCC 在 12 月 25 日的分析里写，这个模块叫 umber-finch，出现在 Windows 桌面端；他们在离线环境里运行后，记录到 153 次系统查询，并生成一份 136 个字段的报告。报告也写明，这份离线结果不等于真实客户端当时上报的内容。前几期公开新闻没有写过这件事。",
+      "url": "https://x.com/addyosmani/status/2137276318526148657",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "蚂蚁 inclusionAI 放出全双工音视频模型 Duo 1.2 的权重",
+      "summary": "inclusionAI 的 Duo 仓库把 2026 年 12 月 28 日写成 Duo v1.2 权重的预定发布日，并列出基础版、蒸馏版和量化版。仓库说，Duo 是能同时看、听并实时回应的全双工多模态世界模型，支持自然轮流说话和中途打断。v1.2 的说明写，视频质量明显提高，可以持续生成而不随时间明显变差，对话轮次更自然，也能回答画面里有什么这类问题。Hugging Face 上的基础版模型卡写，这是 Duo 1.2 的因果基础权重；蒸馏版是四步蒸馏。模型卡标注的许可证是 minimax-h3-community-license，不是 Apache。前几期公开新闻没有写过 Duo 1.2。",
+      "url": "https://github.com/inclusionAI/Duo",
+      "tag": "蚂蚁"
+    },
+    {
+      "title": "蚂蚁数科开源 0.8B 文档识别模型 DT-OCR-1.0",
+      "summary": "Hugging Face 上 inclusionAI 的 DT-OCR-1.0 仓库创建于北京时间 12 月 28 日下午。模型卡写明，这是蚂蚁数科开发的轻量文档光学字符识别模型，从 Qwen3.5 微调而来，用来识别印刷文字、把公式转成 LaTeX，并还原复杂表格。参数量是 0.8B。可以直接对裁好的文字、表格或公式图片做识别，也可以配合 PP-DocLayoutV4 做整页解析，导出 Markdown 和结构化 JSON。模型卡给出的自评是，在 OmniDocBench v1.6 上总分 97.83，在所列对比中排第一；在 Real5-OmniDocBench 上总分 94.07，在 18 个对比模型中排第二。许可证是 Apache-2.0。技术报告写着即将发布。",
+      "url": "https://huggingface.co/inclusionAI/DT-OCR-1.0",
+      "tag": "蚂蚁"
+    }
+  ]
+}
