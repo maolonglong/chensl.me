@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-29",
+  "title": "Codex Cloud 可以预览 iPhone 应用，Kimi K3.2 Flash 上线官方 API",
+  "summary": "今天没有 OpenAI、Anthropic 或 Google 的新模型发布。OpenAI 让 Codex Cloud 在浏览器里预览 iPhone 和 iPad 应用，不用先装 Xcode。Anthropic 发了帮助中心说明，补充 Claude 应用里反欺诈设备检查的范围，并说会删除这次测试收集的数据。Kimi K3.2 Flash 已可在 Kimi API 调用。蚂蚁开源全双工语音模型 LLaDA3.0-Live，SandAI 开源音视频生成模型 MAGI-2。",
+  "items": [
+    {
+      "title": "Codex Cloud 可以在浏览器里预览 iPhone 和 iPad 应用",
+      "summary": "OpenAI 开发者账号在北京时间 12 月 29 日凌晨说，可以在 iPhone 上用 Codex Cloud 构建并预览 iPhone 应用。桌面或手机上都可以描述想做的 iOS 应用，在对话旁边操作实时预览，再继续改，不用先配置 Xcode。后续说明写，ChatGPT Plus、Pro 或 Business 且能用 Codex Cloud 的账号可以这样做。OpenAI 帮助中心写，预览支持 iPhone 和 iPad 应用开发，不支持 Android 和 Apple Watch；打开预览链接不会安装应用，要构建、签名并安装原生应用，仍需要一台装了 Xcode 的 Mac。前几期公开新闻没有写过这项预览。",
+      "url": "https://help.openai.com/en/articles/20001545-using-codex-cloud",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "Anthropic 说明 Claude 反欺诈设备检查的范围，并开始删除测试数据",
+      "summary": "Anthropic 的帮助中心文章写，他们已更新 Claude Desktop，移除最近一次反欺诈测试。测试在 12 月 15 日到 27 日运行，覆盖使用 Claude Desktop 的 Free、Pro、Max 和 Ultra 账号中不到 10%，没有在 Team、Enterprise、API 账号或终端里的 Claude Code 上运行。文章列出收集过的内容，包括设备标识、硬件、系统与安全设置、网络设置和地区设置，并说没有读取聊天、文档或输入的内容。测试已对所有用户关闭，他们正在删除这次收集的数据，法律要求保留的除外。文章还说，这段代码比测试所需的范围更宽，本来可能访问他们并没有收集的数据。iOS 和 Android 应用里也有类似测试的代码，现已关闭，后续更新会移除。Addy Osmani 随后道歉，说这次检查本应更透明。12 月 28 日的公开新闻写过他确认测试已经关闭；这次的新进展是官方说明了范围、收集内容和删除安排。",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "tag": "Anthropic"
+    },
+    {
+      "title": "Kimi K3.2 Flash 上线 Kimi API",
+      "summary": "Kimi 官方账号在北京时间 12 月 29 日凌晨说，Kimi K3.2 Flash 已在 Kimi API 上线，面向编程、推理和智能体任务。上下文窗口 100 万 token，原生支持图片和视频输入。价格为每百万输入 token 0.30 美元、缓存输入 0.006 美元、输出 1.20 美元。Kimi 开放平台的模型列表也列出了 K3.2 Flash，价格相同。12 月 22 日的公开新闻写过这次发布，当时说 API 和开放权重会在随后几周推出；12 月 26 日写过它已能通过 OpenRouter 调用。这次的新进展是官方 API 已经开放。",
+      "url": "https://x.com/Kimi_Moonshot/status/2137580165806903682",
+      "tag": "Kimi"
+    },
+    {
+      "title": "蚂蚁开源全双工语音模型 LLaDA3.0-Live",
+      "summary": "蚂蚁 inclusionAI 的博客在 12 月 28 日介绍 LLaDA3.0-Live，Hugging Face 上的仓库创建于北京时间 12 月 28 日晚上。模型卡写，这是面向中文和英文的开源全双工语音到语音模型，说话时仍在听，遇到简短的附和可以继续说，被打断时会停下。后台智能体正在搜索时，用户可以用语音改请求。它也可以把任务交给 Agent-Venus，并在对方工作时用语音补充指令。Thinker 是 7.9B 的混合专家模型，每个 token 激活 1.3B 参数；Talker 以 24 kHz 流式输出语音。模型卡给出的自评是，在 Artificial Analysis 的对话动态评测上得 94.3 分，满分 100。前几期公开新闻没有写过 LLaDA3.0-Live。",
+      "url": "https://huggingface.co/inclusionAI/LLaDA3.0-Live",
+      "tag": "蚂蚁"
+    },
+    {
+      "title": "SandAI 开源音视频生成模型 MAGI-2 的基础版",
+      "summary": "SandAI 官方账号在北京时间 12 月 29 日凌晨说，MAGI-2 基础模型已经开源。Hugging Face 模型卡写，这是一个音视频生成模型，总参数 482B，每个 token 大约激活 27B。它可以用文字生成视频，也可以加上首帧图片，或加上参考图片、视频和音频，并在一次生成里同时产出画面和声音。输出为 540p 或 720p，帧率 25 或 12.5，音频是 44.1 kHz 立体声，采样 16 步，不用无分类器引导。许可证是 magi-model-community-license。前几期公开新闻没有写过 MAGI-2。",
+      "url": "https://huggingface.co/sand-ai/MAGI-2",
+      "tag": "SandAI"
+    },
+    {
+      "title": "lauren 分享她在新项目里用的三个技能",
+      "summary": "Grok Bot 团队的 lauren（@poteto）在北京时间 12 月 29 日凌晨说，她在新项目里用了三个技能。/design-principles 用来写下做决定时依据的原则，/project-goals 用来写清整个项目和各个子系统怎样算成功，/empirical-research 用来对照这些原则和技能，实际检查新的需求和想法。她说，到 2027 年，智能体要更自主地工作，大概只需要这三个基础技能；一开始仍要参与，把原则和目标写清楚，等积累够了并做过评估，模型会更擅长替人做决定。前几期公开新闻没有写过这三个技能。",
+      "url": "https://x.com/poteto/status/2137630422595231887",
+      "tag": "工具"
+    },
+    {
+      "title": "vLLM Semantic Router 开源 9B 判断模型 MOBIUS-1 Flash",
+      "summary": "Hugging Face 上 vllm-sr 的 MOBIUS-1 Flash 仓库创建于北京时间 12 月 28 日上午。模型卡把它写成用来做判断的循环 Transformer，输入可以是文字、图片、视频或 PDF，输出答案以及把握程度。参数量是 9B。网络中间部分会用同一组权重再跑一遍，模型卡写，32 层的模型因此有 44 层的深度。它支持是否、选择、打分、抽取等九类问题。模型卡给出的自评是，在 Decision Bench 上得 93.1%，并写明这是他们自己跑的结果，高于所列的 Claude Sonnet 5、GPT-5.6 Luna 和 GLM-5.3-Flash。INT4 权重大小是 6.4 GiB。许可证是 Apache-2.0。前几期公开新闻没有写过这个模型。",
+      "url": "https://huggingface.co/vllm-sr/mobius-1-flash",
+      "tag": "vLLM"
+    },
+    {
+      "title": "MiniMax 公布 M4 在高并发下的推理速度，权重尚未开放",
+      "summary": "MiniMax 官方账号在北京时间 12 月 29 日上午说，在 SemiAnalysis 的 InferenceX 上，MiniMax M4 单会话大约每秒每用户 900 个 token，在 NVIDIA GB300 NVL72 上 960 个并发会话时，每秒每用户 130 多个 token。他们把这归到面向高并发智能体任务的 MSA2 和 MFlashKV，并说开放权重接下来会推出。同一天，vLLM 项目说，在权重公开之前，他们和 MiniMax、SemiAnalysis 一起做了这次预览；在 960 个并发会话时，vLLM 的 P90 是每秒每用户 136 个 token。前几期公开新闻写过 MiniMax M4 的评测成绩和高速版上线，没有写过这组推理速度。",
+      "url": "https://x.com/MiniMax__AI/status/2137724823216517544",
+      "tag": "MiniMax"
+    }
+  ]
+}
