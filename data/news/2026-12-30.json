@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-30",
+  "title": "Google 披露测试环境遭入侵，Qwen 发布 Qwen-Image-3.5",
+  "summary": "今天没有 OpenAI、Anthropic 或 Google 的新模型发布。Google 在 12 月 29 日披露，12 月 24 日和 25 日有人进入一个独立的云端测试环境，拷走了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 的代码副本。Qwen 发布图像生成和编辑模型 Qwen-Image-3.5。Kimi 推出生命科学插件。Antigravity 在网页和桌面端上线四项更新。yetone 公开系统编程语言 Ichor，Mario Zechner 放出把 Pi Roam 里的内容装成桌面应用的插件原型。",
+  "items": [
+    {
+      "title": "Google 披露独立测试环境遭入侵，两个 Gemini 模型的代码副本被拷走",
+      "summary": "Google 在 12 月 29 日发布说明，日期为当天。文章说，12 月 24 日和 25 日，一个托管 Gemini 模型的独立云端测试环境遭到入侵。攻击者利用一个涉及员工凭证的漏洞，拿到了 Gemini 4 Hydrogen 和 Gemini 4 Carbon 两个已广泛提供的模型的代码副本。Google 说已阻断对方进入该测试环境，没有发现模型被篡改、内部人员参与，也没有发现客户数据、用户数据或训练数据被未授权访问；也没有迹象表明对方接触到其他模型，包括尚未发布的下一代模型。说明写的是代码副本，没有提到模型权重。Alphabet 同日向美国证券交易委员会提交的 8-K 文件也写了这次入侵。前几期公开新闻没有写过这件事。",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "tag": "Google"
+    },
+    {
+      "title": "Qwen 发布图像生成和编辑模型 Qwen-Image-3.5",
+      "summary": "Qwen 官方账号在北京时间 12 月 30 日下午说，当天发布 Qwen-Image-3.5，支持文生图、图生图和多轮编辑。官方列出的改进包括：连续编辑超过 100 轮仍保持像素级一致；一次最多用 10 张参考图；可以直接输出带透明通道的 RGBA 图像；能原生渲染数十种语言的文字。价格为每张输入图 0.008 美元，1K 输出每张 0.012 美元，2K 输出每张 0.024 美元。阿里云百炼的模型页也列出了这些能力和国际站价格。",
+      "url": "https://x.com/Alibaba_Qwen/status/2138184689110405281",
+      "tag": "Qwen"
+    },
+    {
+      "title": "Kimi 推出生命科学插件，提供 20 个科研技能",
+      "summary": "Kimi 官方账号在北京时间 12 月 30 日中午介绍 Kimi Life Science Plugin，可在 Kimi Work 和 Kimi.ai 使用。一次安装后，研究者可以使用 20 个科研技能，并连接 10 多个生物医学数据库，覆盖靶点评估、多组学分析、从头蛋白质设计、论文图表和文稿起草。Kimi 说这是早期版本。官网同日的文章还写，这个插件已可在 Kimi Hosted Agents 上通过 Kimi API 使用。",
+      "url": "https://www.kimi.ai/news/open-model-for-science",
+      "tag": "Kimi"
+    },
+    {
+      "title": "Antigravity 在网页和桌面端上线四项更新",
+      "summary": "Google Antigravity 官方账号在北京时间 12 月 30 日凌晨说，网页和桌面端上线四项更新：远程智能体的增强文件查看器进入 Antigravity 应用，网页端可以分叉远程对话，远程网页对话支持交互式 MCP Apps，桌面和网页之间可以同步插件。这些更新面向个人 Google 账号，网页和最新版 Antigravity 应用可用。增强文件查看器也已向 Workspace 和 Enterprise 计划的 Antigravity 应用开放。",
+      "url": "https://x.com/antigravity/status/2138005673271075090",
+      "tag": "Google"
+    },
+    {
+      "title": "yetone 公开自举的系统编程语言 Ichor",
+      "summary": "yetone 在北京时间 12 月 30 日凌晨说，他做完了系统编程语言 Ichor。他说编译器、运行时、自举器和测试框架都用 Ichor 写成，仓库里没有 Go、C、Rust、Python、Shell 或 JavaScript 源文件，并做了 Stage-1 与 Stage-2 字节级一致的自举验证。GitHub 上的 yetone/ichor 仓库说明写道，Ichor 不依赖 LLVM、Clang、GCC 或系统链接器，可以编译到 macOS ARM64、Linux x86-64 和 ARM64，以及 WebAssembly。仓库更新日志里有 12 月 30 日的 0.4.1 版本。",
+      "url": "https://github.com/yetone/ichor",
+      "tag": "工具"
+    },
+    {
+      "title": "Mario Zechner 放出把 Pi Roam 内容装成桌面应用的插件原型",
+      "summary": "Mario Zechner 在北京时间 12 月 30 日下午介绍插件 pi-roam-desktop-apps，并称它是原型。插件可以把 Pi Roam 里的小组件、看板、文档、会话或整个空间，装成 Windows 或 Mac 上的应用：桌面上有图标，窗口里只显示这一项，任务栏或 Dock 里也有自己的位置。仓库说明写，Pi 里的改动会同步到这个应用，安装需要 Pi Roam 1.12 或更新版本。",
+      "url": "https://github.com/badlogic/pi-roam-desktop-apps",
+      "tag": "工具"
+    }
+  ]
+}
