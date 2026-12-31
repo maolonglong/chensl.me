@@ -1,0 +1,43 @@
+{
+  "date": "2026-12-31",
+  "title": "Qwen 发布 Qwen-Audio-4 系列，Grok 5 向少数用户开放测试",
+  "summary": "今天没有 OpenAI、Anthropic 或 Google 的新模型发布。Qwen 发布语音系列 Qwen-Audio-4，包括实时对话、语音识别和语音合成三个模型。马斯克说 Grok 5 已向少数用户开放测试。OpenAI 的 Tibo 为 12 月发布节奏和用量额度重置的说明道歉，并说已经安排了下一次重置。yetone 把演化搜索做进 Alma，Unsloth 推出可在本地生成图像、音频和视频的 Creative Studio，Mario Zechner 公开用一个 Pi Roam 会话汇总用户反馈的做法。",
+  "items": [
+    {
+      "title": "Qwen 发布 Qwen-Audio-4 系列，覆盖实时对话、语音识别和语音合成",
+      "summary": "Qwen 官方账号在北京时间 12 月 31 日上午说，当天发布 Qwen-Audio-4 系列，包含三个模型。Live 是原生全双工模型，用于实时语音交互和智能体协作，可以同时听和说，对话和执行任务并行进行。自动语音识别模型 ASR 支持 153 种语言，带多模态上下文增强，可实时区分说话人、利用视觉上下文，并按要求整理识别出的文字。文本转语音模型 TTS 支持 138 种语言，音色和说话风格可以分开控制。官方随后说，第三方评测机构 Artificial Analysis 把 Qwen-Audio-4-TTS 排在两个英语语音竞技场榜单的第一，把 Qwen-Audio-4-ASR 排在语音转文字的 AA-WER Index 第一，词错误率为 1.58%；Qwen-Audio-4-Live 在 Artificial Analysis 的语音对话指数上排第五，在 τ-Voice 2.0 上排第一。这些名次来自该评测机构和 Qwen 的转述。12 月 30 日的公开新闻写过 Qwen-Image-3.5，没有写过这个语音系列。",
+      "url": "https://x.com/Alibaba_Qwen/status/2138470285439598687",
+      "tag": "Qwen"
+    },
+    {
+      "title": "马斯克说 Grok 5 已向少数用户开放测试",
+      "summary": "马斯克在北京时间 12 月 31 日上午说，新的 Grok 模型在部分真实的 Tesla 和 SpaceX 工程基准上超过了所有已公开发布的前沿模型，并且还在变好，因此适合叫 Grok 5。他说 Grok 5 测试版已向少数用户开放，用来收集还需要改进的地方。帖子没有给出这些基准的具体分数，也没有说公开开放的时间。前几期公开新闻没有写过 Grok 5。",
+      "url": "https://x.com/elonmusk/status/2138440381725319215",
+      "tag": "xAI"
+    },
+    {
+      "title": "OpenAI 的 Tibo 为 12 月的发布说明道歉，并说已安排下一次额度重置",
+      "summary": "OpenAI 负责 Codex 和 ChatGPT 的 Tibo 在北京时间 12 月 31 日中午发帖道歉。他说，12 月接连发布 GPT-6.3 Astra、原生音频和视频理解、Codex 的 Persistent mode、Skydive、GPT-Live-1.2 和 GPT-Ada，本应更透明地说明情况。他说团队给了 Astra 三倍用量，后来发现这个数字在使用中下降，他多次介入。他也说，用量限制何时重置由人决定，这次是他本人；查看日志后，他认为限制一直按设计工作，直到他把它关掉。他还说，宣布这是今年最后一次重置时，他已经安排了另一次重置，并写了明天见。帖子没有写明这次重置的具体时刻。",
+      "url": "https://x.com/thsottiaux/status/2138488687654748540",
+      "tag": "OpenAI"
+    },
+    {
+      "title": "yetone 把演化搜索做进 Alma 的看板和 Legion",
+      "summary": "yetone 在北京时间 12 月 31 日早上说，受 Karpathy 的软件工厂思路启发，把演化搜索做进了 Alma v0.4.3210 的看板和 Legion。做法是由人定目标和边界，多个编程智能体，包括 Claude Code、Codex 和 OpenCode，在各自独立的 worktree 里并行尝试；由宿主机上的实际校验和独立代码审查决定去留，更好且更简单的结果留下，失败的回退并归档到 Git 引用，主分支保持不被改动。他说看板自动驾驶和 Legion 小队都可以用自然语言描述验收目标，由模型阅读仓库后推导检查，并在宿主机上先跑一遍。桌面端、服务端、命令行、iOS 和 Android 已同步更新。12 月 25 日的公开新闻写过 Alma 开源，当时没有这项工作流。",
+      "url": "https://x.com/yetone/status/2138421135159230594",
+      "tag": "工具"
+    },
+    {
+      "title": "Unsloth 推出可在本地生成图像、音频和视频的 Creative Studio",
+      "summary": "Unsloth 官方账号在北京时间 12 月 30 日晚上介绍 Unsloth Creative Studio，说可以完全在本地生成图像、音频和视频，并且开源。它支持 Mac、Windows 和 Linux，列出的模型包括 FLUX 3、Qwen-Image、MiniMax-H3 和 Kokoro。官方还说用了定制内核来加快推理和训练，并可以部署后从别处访问。链接指向 GitHub 上的 unslothai/unsloth 仓库。",
+      "url": "https://x.com/UnslothAI/status/2138283930663149622",
+      "tag": "工具"
+    },
+    {
+      "title": "Mario Zechner 公开用一个 Pi Roam 会话汇总用户反馈的做法",
+      "summary": "Mario Zechner 在北京时间 12 月 31 日早上说，有人问他怎样做一个接近实时的看板，跟踪大家在 X、Reddit、Hacker News 和 Pi 的 Discord 服务器里怎样使用 Pi Roam。他说这是一个 Pi Roam 会话，配合他的自动化、Discord 插件和抓取脚本。他把完整设置放在 GitHub 仓库 badlogic/pi-roam-feedback。仓库说明写，这个会话会收集、整理并发布别人对项目的说法。他也说这套做法比较拼凑，但省事，出了问题同一个会话会自己修好。",
+      "url": "https://github.com/badlogic/pi-roam-feedback",
+      "tag": "工具"
+    }
+  ]
+}
